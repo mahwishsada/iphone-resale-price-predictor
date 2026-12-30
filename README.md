@@ -5,7 +5,7 @@ An educational notebook that explores and compares regression models for estimat
 ## Project files
 
 - `iPhoneResalePricePredictor.ipynb` — the exploration, model comparison, and sample quotes.
-- `used_phones_class.csv` — the dataset used by the notebook. The notebook describes this as simulated data; no external source or dataset license was provided.
+- `used_phones_class.csv` — the dataset used by the notebook. The notebook describes this as simulated data; it is included with the owner's permission.
 - `phone_validation.py` — reusable validation for prices and quote inputs.
 - `tests/` — focused tests for the validation behavior.
 
@@ -31,3 +31,7 @@ Upload the notebook, CSV, and `phone_validation.py` into the same Colab working 
 The notebook uses a held-out 30% test split (`random_state=42`) to compare a one-feature baseline, linear regression, a decision tree, and a random forest. Missing battery health is imputed using the training split's median. The quote range is a simple fixed-width range based on the decision tree's test-set MAE; it is not a calibrated confidence interval.
 
 This is a teaching example, not a production pricing service. Its results depend on the included simulated dataset and should not be used as real market guidance.
+
+## License
+
+This project, including the included dataset, is distributed under the MIT License. See `LICENSE`.
