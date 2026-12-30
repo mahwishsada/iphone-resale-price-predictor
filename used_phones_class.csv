@@ -1,0 +1,2631 @@
+listing_id,brand,model,segment,processor,ram_gb,storage_gb,age_years,battery_health_pct,condition,accessories_included,resale_price_inr
+L01423,Nova,Nova A,Budget,Fast,4,64,2.3,87.0,Like New,No,9300
+L01880,Nova,Nova A,Budget,Basic,4,64,2.0,86.0,Poor,Yes,5600
+L01697,Zenith,Zenith Plus,Mid-range,Fast,8,128,5.3,80.0,Good,Yes,10100
+L01912,Nova,Nova Edge,Mid-range,Fast,6,128,3.4,82.0,Fair,Yes,14800
+L02306,Pulse,Pulse X,Mid-range,Fast,4,128,5.2,82.0,Fair,Yes,5800
+L00483,Nova,Nova A,Budget,Basic,4,64,2.6,81.0,Fair,Yes,6600
+L01663,Vertex,Vertex Go,Budget,Fast,3,128,5.0,82.0,Fair,No,2200
+L02214,Nova,Nova S,Premium,Pro,8,512,4.5,76.0,Fair,Yes,25000
+L00265,Vertex,Vertex Go,Budget,Basic,4,128,1.2,100.0,Good,Yes,6400
+L01065,Zenith,Zenith Z,Premium,Pro,8,128,1.6,90.0,Fair,Yes,40600
+L00801,Apex,Apex One,Premium,Pro,12,256,3.4,88.0,Poor,Yes,38400
+L00105,Pulse,Pulse Neo,Budget,Basic,4,64,4.6,76.0,Fair,Yes,2700
+L02478,Nova,Nova S,Premium,Pro,12,256,2.0,91.0,Like New,No,58500
+L00584,Apex,Apex One Max,Premium,Pro,12,128,4.2,76.0,Poor,No,29600
+L02460,Apex,Apex One,Premium,Pro,8,512,3.3,84.0,Fair,Yes,56500
+L02098,Pulse,Pulse Neo,Budget,Fast,6,128,2.6,90.0,Good,No,7400
+L00529,Nova,Nova A,Budget,Basic,4,64,0.8,97.0,Good,Yes,12300
+L00528,Vertex,Vertex Pro,Mid-range,Fast,8,64,3.1,90.0,Poor,Yes,7200
+L01449,Pulse,Pulse Max,Mid-range,Fast,6,128,3.8,84.0,Good,No,10500
+L02421,Apex,Apex Go,Budget,Basic,3,64,0.6,97.0,Good,Yes,28800
+L00919,Nova,Nova A,Budget,Basic,6,64,1.2,100.0,Like New ,Yes,12300
+L00394,Pulse,Pulse X,Mid-range,Fast,6,64,4.7,68.0,Poor,Yes,4300
+L00970,Pulse,Pulse Max,Mid-range,Fast,4,256,3.5,84.0,Like New,Yes,15200
+L00605,Nova,Nova S,Premium,Fast,8,256,2.8,93.0,Good,Yes,45700
+L02445,Pulse,Pulse X,Mid-range,Fast,8,256,1.6,90.0,Fair,Yes,16800
+L01437,Nova,Nova Edge,Mid-range,Fast,4,128,1.9,91.0,Fair,No,20400
+L01173,Pulse,Pulse Max,Mid-range,Pro,6,128,1.9,88.0,Good,No,17400
+L02173,Orbit,Orbit 7,Mid-range,Fast,6,256,1.6,90.0,Fair,No,16000
+L01083,Nova,Nova Edge,Mid-range,Fast,6,256,2.0,98.0,Good,Yes,28800
+L00817,Orbit,Orbit Lite,Budget,Basic,4,128,2.1,,Like New,Yes,7000
+L02315,Orbit,Orbit 9,Mid-range,Basic,8,64,4.2,77.0,Fair,Yes,8800
+L01750,Apex,Apex Go,Budget,Basic,3,128,3.2,85.0,Fair,Yes,14400
+L01258,Nova,Nova Edge,Mid-range,Fast,8,64,4.7,72.0,Good,Yes,11300
+L00060,Apex,Apex Go,Budget,Fast,6,64,0.7,91.0,Good,Yes,29600
+L02389,Orbit,Orbit Lite,Budget,Basic,4,64,0.5,95.0,Good,Yes,8900
+L01221,Pulse,Pulse X,Mid-range,Fast,8,128,4.1,85.0,Good,Yes,9200
+L00774,Orbit,Orbit 7,Mid-range,Fast,8,128,0.6,96.0,Poor,Yes,13300
+L01252,Apex,Apex Air,Mid-range,Fast,8,64,1.1,92.0,Poor,Yes,32900
+L00820,Apex,Apex Air,Mid-range,Fast,6,128,4.3,83.0,Good,No,23400
+L01369,Vertex,Vertex Go,Budget,Fast,3,128,0.8,100.0,Good,No,7000
+L01443,Pulse,Pulse Max,Mid-range,Pro,6,128,3.6,84.0,Good,Yes,12700
+L00073,Apex,Apex Air,Mid-range,Fast,8,256,0.9,97.0,Fair,No,56900
+L00932,Pulse,Pulse Max,Mid-range,Fast,8,256,4.6,82.0,Good,No,10400
+L01733,Vertex,Vertex Pro,Mid-range,Basic,6,64,4.4,85.0,Fair,Yes,5600
+L00179,Nova,Nova Edge,Mid-range,Fast,6,256,2.2,94.0,Fair,Yes,23400
+L01353,Pulse,Pulse X,Mid-range,Fast,4,64,4.5,74.0,Fair,Yes,5900
+L02433,Nova,Nova A,Budget,Basic,4,128,5.5,74.0,Good,No,4000
+L00177,Vertex,Vertex Go,Budget,Basic,4,128,4.6,70.0,Good,Yes,2300
+L02386,Zenith,Zenith Plus,Mid-range,Basic,4,256,3.9,85.0,Fair,No,12400
+L00732,Orbit,Orbit 7,Mid-range,Fast,4,256,2.1,94.0,Good,Yes,15900
+L01418,Orbit,Orbit 7,Mid-range,Fast,6,128,1.7,93.0,Fair,No,12800
+L01082,Apex,Apex One,Premium,Pro,8,256,3.9,,Good,Yes,46700
+L00588,Pulse,Pulse Max,Mid-range,Fast,8,64,1.2,94.0,Poor,Yes,11700
+L01483,Pulse,Pulse X,Mid-range,Fast,8,128,5.4,76.0,Good,Yes,5900
+L02124,Nova,Nova S,Premium,Pro,8,256,1.4,94.0,Like New,Yes,71700
+L02026,Orbit,Orbit 9,Mid-range,Basic,8,64,2.1,92.0,Fair,Yes,17300
+L01728,Vertex,Vertex Nano,Budget,Basic,3,64,3.9,79.0,Fair,Yes,1900
+L01613,Zenith,Zenith Z,Premium,Pro,12,512,5.1,80.0,Good,Yes,27000
+L01198,Zenith,Zenith Z,Premium,Pro,12,128,4.5,82.0,Fair,Yes,21100
+L02037,Zenith,Zenith Z,Premium,Pro,12,512,5.4,77.0,Good,No,22500
+L00118,Apex,Apex One Max,Premium,Fast,8,128,4.8,81.0,Good,Yes,37800
+L00014,Nova,Nova Edge,Mid-range,Fast,6,64,2.1,94.0,Good,No,22100
+L01229,Zenith,Zenith Plus,Mid-range,Fast,8,128,5.2,77.0,Fair,Yes,8600
+L01261,Vertex,Vertex Pro,Mid-range,Fast,4,256,4.3,77.0,Fair,Yes,6900
+L02461,Nova,Nova A,Budget,Basic,3,64,4.6,87.0,Fair,Yes,4000
+L00770,Orbit,Orbit 7,Mid-range,Basic,4,64,4.2,72.0,Poor,No,4000
+L00470,Apex,Apex One,Premium,Fast,8,256,2.6,100.0,Fair,Yes,56800
+L02008,Orbit,Orbit 9,Mid-range,Pro,4,64,4.7,80.0,Good,Yes,9200
+L00897,Apex,Apex One,Premium,Fast,12,128,3.3,,Good,Yes,51700
+L02355,Nova,Nova Edge,Mid-range,Pro,6,128,1.9,93.0,Good,Yes,29400
+L02500,Zenith,Zenith Plus,Mid-range,Fast,8,256,5.3,75.0,Good,Yes,10300
+L02007,Nova,Nova A,Budget,Basic,4,64,4.0,81.0,Good,Yes,5300
+L00599,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.9,100.0,Fair,Yes,24400
+L01523,Zenith,Zenith Plus,Mid-range,Pro,8,256,4.9,81.0,Fair,No,10800
+L00952,Vertex,Vertex Pro,Mid-range,Fast,4,256,1.7,, Fair,Yes,15500
+L02339,Apex,Apex Air,Mid-range,Fast,8,64,1.1,,Good,Yes,55900
+L01148,Orbit,Orbit Lite,Budget,Basic,3,128,3.5,85.0,Good,Yes,4100
+L02492,Orbit,Orbit 9,Mid-range,Fast,6,256,1.8,86.0,Like New,Yes,24600
+L01612,Zenith,Zenith Z,Premium,Pro,12,128,0.8,96.0,Like New,Yes,72000
+L01269,Orbit,Orbit 7,Mid-range,Fast,8,128,0.9,97.0,Like New,Yes,22900
+L00101,Apex,Apex Go,Budget,Basic,3,128,2.2,93.0,Good,No,21100
+L00870,Zenith,Zenith Flip,Premium,Fast,8,512,1.9,92.0,Good,Yes,71300
+L02268,Pulse,Pulse Max,Mid-range,Pro,4,128,3.9,80.0,Like New,Yes,11200
+L00091,Nova,Nova Edge,Mid-range,Basic,8,128,3.8,83.0,Poor,No,8400
+L01797,Pulse,Pulse Max,Mid-range,Fast,8,64,1.7,93.0,Like New,Yes,21600
+L01656,Vertex,Vertex Pro,Mid-range,Pro,6,128,3.3,85.0,Fair,No,9300
+L01627,Apex,Apex One Max,Premium,Pro,8,128,1.3,89.0,Like New,No,112500
+L00476,Pulse,Pulse Max,Mid-range,Fast,8,64,2.3,91.0,Fair,No,13000
+L00574,Apex,Apex One,Premium,Pro,12,256,4.2,86.0,Fair,No,44000
+L02119,Apex,Apex One Max,Premium,Pro,8,512,0.5,95.0,Like New,Yes,197700
+L00607,Apex,Apex One Max,Premium,Pro,6,256,1.9,96.0,Good,No,94500
+L02522,Apex,Apex One Max,Premium,Pro,6,128,4.1,87.0,Good,Yes,47200
+L01943,Pulse,Pulse Max,Mid-range,Pro,4,128,4.6,87.0,Good,Yes,9800
+L02366,Apex,Apex One Max,Premium,Pro,12,128,5.0,88.0,Fair,Yes,33500
+L01815,Nova,Nova A,Budget,Basic,3,64,3.4,85.0,Good,Yes,6200
+L02548,Orbit,Orbit 7,Mid-range,Basic,6,128,3.0,81.0,Good,Yes,10200
+L00642,Orbit,Orbit Lite,Budget,Basic,6,64,1.1,90.0,Good,Yes,7500
+L00980,Nova,Nova S,Premium,Pro,6,128,4.3,77.0,Good,Yes,23500
+L00555,Nova,Nova A,Budget,Basic,3,64,1.7,93.0,Poor,No,5300
+L01681,Nova,Nova Edge,Mid-range,Fast,6,256,4.4,79.0,Poor,Yes,9300
+L01413,Nova,Nova Ultra,Premium,Pro,8,128,4.6,81.0,Fair,Yes,35000
+L02544,Nova,Nova Edge,Mid-range,Fast,6,256,2.7,87.0, Good,No,23100
+L01338,Apex,Apex One,Premium,Pro,8,128,1.3,97.0,Like New,Yes,100400
+L02248,Pulse,Pulse Neo,Budget,Basic,6,128,1.4,84.0,Good,Yes,8500
+L00992,Nova,Nova A,Budget,Fast,6,64,2.7,79.0,Fair,No,6300
+L00570,Zenith,Zenith Z,Premium,Pro,8,512,4.8,75.0,Good,No,26700
+L00826,Apex,Apex Go,Budget,Fast,4,64,4.1,76.0,Fair,Yes,11200
+L00366,Apex,Apex One,Premium,Pro,6,256,1.7,93.0,Good,No,83100
+L00677,Nova,Nova Edge,Mid-range,Basic,6,128,2.0,91.0,Like New,No,25200
+L00788,Zenith,Zenith Plus,Mid-range,Fast,4,64,3.0,87.0,Poor,Yes,10800
+L01667,Pulse,Pulse Max,Mid-range,Basic,8,128,3.3,87.0,Good,Yes,13200
+L01911,Orbit,Orbit 7,Mid-range,Fast,4,128,3.0,89.0,Poor,No,7300
+L02228,Vertex,Vertex Pro,Mid-range,Fast,6,64,1.0,93.0,good,No,18700
+L01468,Apex,Apex One Max,Premium,Fast,8,256,4.0,,Like New,No,53500
+L01117,Vertex,Vertex Go,Budget,Basic,6,64,4.2,82.0,Fair,Yes,2300
+L00636,Vertex,Vertex Nano,Budget,Fast,6,64,3.8,86.0,Good,Yes,2800
+L00278,Vertex,Vertex Nano,Budget,Fast,3,64,3.5,83.0,Good,No,2600
+L02334,Zenith,Zenith Z,Premium,Fast,12,128,0.9,90.0,Good,Yes,61700
+L02350,Zenith,Zenith Z,Premium,Pro,8,256,3.1,89.0,Good,No,40400
+L02564,Vertex,Vertex Nano,Budget,Basic,6,128,0.6,100.0,Like New,No,7000
+L01532,Pulse,Pulse Max,Mid-range,Basic,6,128,3.5,73.0,Poor,No,6600
+L01135,Orbit,Orbit Lite,Budget,Basic,4,128,4.9,78.0,Good,Yes,3100
+L02579,Apex,Apex Go,Budget,Fast,4,64,1.7,88.0,Poor,No,14900
+L01873,Apex,Apex Go,Budget,Fast,6,64,4.0,79.0,Good,Yes,13100
+L01674,Nova,Nova Edge,Mid-range,Fast,6,256,3.7,87.0,Poor,Yes,11700
+L01752,Orbit,Orbit Lite,Budget,Basic,4,128,2.3,97.0,Fair,Yes,5500
+L01334,Zenith,Zenith Z,Premium,Fast,8,128,5.2,80.0,Poor,Yes,13300
+L02480,Apex,Apex One Max,Premium,Fast,8,512,4.3,78.0,Good,No,50200
+L01919,Nova,Nova S,Premium,Pro,12,128,3.4,76.0,Fair,No,26100
+L00716,Zenith,Zenith Plus,Mid-range,Basic,4,64,4.5,73.0,Fair,Yes,8100
+L02440,Orbit,Orbit 9,Mid-range,Fast,6,128,4.1,86.0,Fair,No,10200
+L01410,Apex,Apex Air,Mid-range,Fast,8,128,1.1,90.0,Like New,No,59100
+L00695,Apex,Apex One,Premium,Pro,8,128,2.2,100.0,Fair,No,59400
+L01336,Orbit,Orbit Lite,Budget,Basic,6,64,3.1,90.0,Good,Yes,5100
+L00396,Pulse,Pulse Neo,Budget,Basic,3,64,1.4,85.0,Like New,Yes,7700
+L00316,Pulse,Pulse Neo,Budget,Basic,4,128,1.8,90.0,Good,Yes,8200
+L00408,Vertex,Vertex Go,Budget,Basic,4,64,1.8,91.0,Good,Yes,4900
+L00786,Orbit,Orbit Lite,Budget,Basic,4,128,5.3,70.0,Fair,Yes,2200
+L00972,Apex,Apex Air,Mid-range,Basic,4,64,3.7,92.0,Fair,Yes,19400
+L00617,Zenith,Zenith Plus,Mid-range,Fast,4,256,2.6,95.0,Good,No,21700
+L01771,Vertex,Vertex Pro,Mid-range,Fast,6,64,3.1,90.0,Fair,No,8600
+L00079,Nova,Nova S,Premium,Pro,8,256,4.3,,Good,No,28200
+L01552,Orbit,Orbit 7,Mid-range,Fast,6,256,5.2,73.0,Fair,Yes,5700
+L00017,Pulse,Pulse X,Mid-range,Fast,8,256,3.3,83.0,Fair,No,10600
+L02290,Apex,Apex Air,Mid-range,Fast,6,128,5.3,74.0,Fair,Yes,14800
+L01521,Apex,Apex One,Premium,Pro,8,128,0.6,98.0, Good,Yes,106400
+L02137,Pulse,Pulse Neo,Budget,Basic,4,64,1.0,92.0,Like New,No,10100
+L00613,Apex,Apex Go,Budget,Basic,4,128,4.1,84.0,Poor,No,8900
+L02483,Zenith,Zenith Plus,Mid-range,Fast,6,256,3.4,81.0,Good,No,17200
+L01310,Orbit,Orbit 7,Mid-range,Basic,6,128,5.1,76.0,Fair,No,5500
+L01248,Pulse,Pulse Max,Mid-range,Fast,8,256,5.3,85.0,Fair,No,7400
+L01348,Apex,Apex Go,Budget,Basic,3,64,2.6,86.0,Like New,Yes,20400
+L01100,Apex,Apex Go,Budget,Basic,6,64,3.3,88.0,Good,Yes,16600
+L02453,Orbit,Orbit 9,Mid-range,Fast,4,256,3.8,80.0,Good,Yes,14400
+L01655,Zenith,Zenith Z,Premium,Fast,12,256,1.4,99.0,Good,Yes,65200
+L02295,Vertex,Vertex Nano,Budget,Basic,4,128,4.3,74.0,Fair,Yes,1800
+L00756,Zenith,Zenith Z,Premium,Pro,8,512,1.6,93.0,Like New,Yes,67900
+L01551,Apex,Apex Go,Budget,Basic,4,128,5.3,79.0,Good,Yes,10000
+L01062,Nova,Nova Ultra,Premium,Pro,8,256,5.4,77.0,Fair,Yes,26900
+L01305,Vertex,Vertex Go,Budget,Basic,3,64,3.3,87.0,Good,No,3100
+L01363,Vertex,Vertex Go,Budget,Basic,4,128,4.4,76.0,Poor,Yes,1500
+L02463,Pulse,Pulse X,Mid-range,Fast,6,256,1.6,92.0,Poor,Yes,12100
+L00175,Pulse,Pulse Neo,Budget,Basic,4,64,5.3,74.0,Like New,Yes,3100
+L01206,Pulse,Pulse Neo,Budget,Basic,4,64,4.6,76.0,Good,Yes,2800
+L00777,Orbit,Orbit Lite,Budget,Basic,3,128,1.6,94.0,Good,Yes,7100
+L00163,Zenith,Zenith Flip,Premium,Fast,12,128,3.0,85.0,Fair ,Yes,42900
+L01823,Nova,Nova Edge,Mid-range,Basic,6,128,4.3,82.0,Good,No,12800
+L00746,Orbit,Orbit 7,Mid-range,Basic,4,128,0.9,,Like New,Yes,21400
+L00737,Nova,Nova A,Budget,Basic,3,128,3.0,86.0,Good,No,7200
+L02590,Pulse,Pulse X,Mid-range,Fast,6,128,2.7,90.0,Like New,No,14000
+L01657,Pulse,Pulse X,Mid-range,Fast,6,128,0.5,99.0,Fair,No,18700
+L01874,Orbit,Orbit 7,Mid-range,Fast,8,64,3.6,83.0,Fair,Yes,8000
+L00147,Pulse,Pulse Neo,Budget,Fast,4,128,5.4,77.0,Good ,Yes,2900
+L01678,Pulse,Pulse Max,Mid-range,Fast,8,64,3.3,82.0,Fair,No,9000
+L00329,Orbit,Orbit 7,Mid-range,Fast,6,128,4.7,83.0,Good,No,6400
+L02186,Vertex,Vertex Pro,Mid-range,Fast,6,64,4.5,79.0,Fair,Yes,6200
+L00841,Orbit,Orbit 9,Mid-range,Fast,8,128,1.6,91.0,Good,Yes,22200
+L02413,Vertex,Vertex Go,Budget,Fast,6,128,0.7,95.0,Like New,No,8200
+L02589,Vertex,Vertex Pro,Mid-range,Fast,6,64,1.4,90.0,Like New,Yes,17900
+L02553,Orbit,Orbit Lite,Budget,Basic,4,64,1.4,96.0,Good,Yes,6800
+L01765,Apex,Apex One,Premium,Pro,8,512,1.5,96.0,Like New,Yes,116900
+L00317,Apex,Apex One,Premium,Fast,6,128,2.3,91.0,Like New,No,64100
+L01349,Pulse,Pulse Max,Mid-range,Pro,8,128,1.9,87.0,Good,Yes,19700
+L01245,Pulse,Pulse Neo,Budget,Basic,3,64,5.1,73.0,Good,No,2700
+L00840,Orbit,Orbit 7,Mid-range,Fast,6,64,3.1,94.0,Like New,No,11800
+L02049,Zenith,Zenith Plus,Mid-range,Fast,4,128,4.4,82.0,Fair,Yes,10100
+L02270,Apex,Apex One,Premium,Pro,12,512,2.1,93.0,Good,Yes,99700
+L01709,Nova,Nova A,Budget,Fast,6,128,4.2,76.0,Good,Yes,5600
+L00911,Pulse,Pulse X,Mid-range,Fast,6,256,2.7,88.0,Good,Yes,14400
+L00895,Nova,Nova Edge,Mid-range,Pro,6,256,4.9,85.0,Good,Yes,14500
+L01396,Zenith,Zenith Plus,Mid-range,Fast,8,128,0.7,100.0,Good,No,32900
+L01094,Orbit,Orbit 7,Mid-range,Basic,6,128,5.4,75.0,Poor,Yes,4000
+L00966,Pulse,Pulse X,Mid-range,Basic,8,64,5.4,82.0,Good,No,5100
+L00050,Vertex,Vertex Nano,Budget,Basic,4,64,5.1,70.0,Fair,Yes,1300
+L00780,Orbit,Orbit Lite,Budget,Fast,6,64,2.7,93.0,Good,No,5700
+L02081,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.4,93.0,Good,Yes,27700
+L01302,Orbit,Orbit 7,Mid-range,Fast,6,128,2.4,,Like New,No,14700
+L01527,Vertex,Vertex Pro,Mid-range,Fast,4,256,3.7,86.0,Good,Yes,10300
+L00508,Pulse,Pulse Neo,Budget,Basic,6,128,5.3,75.0,Poor,Yes,2000
+L02353,Vertex,Vertex Nano,Budget,Fast,6,128,3.2,84.0,GOOD,No,2900
+L02506,Nova,Nova Edge,Mid-range,Fast,4,128,2.1,87.0,Good,No,21900
+L01262,Orbit,Orbit Lite,Budget,Basic,4,128,3.8,77.0,Good,No,3800
+L00623,Zenith,Zenith Plus,Mid-range,Fast,6,128,4.1,80.0,Poor,Yes,9300
+L00059,Apex,Apex Air,Mid-range,Basic,8,128,4.2,93.0,GOOD,No,23400
+L00708,Vertex,Vertex Go,Budget,Basic,6,128,1.5,95.0,Like New,Yes,7300
+L00197,Orbit,Orbit 9,Mid-range,Pro,4,64,5.3,75.0,Fair,No,6500
+L02164,Zenith,Zenith Plus,Mid-range,Basic,6,256,1.8,,Good,Yes,26700
+L02138,Vertex,Vertex Nano,Budget,Fast,4,64,4.6,82.0,Fair,Yes,1800
+L01991,Apex,Apex Go,Budget,Basic,3,128,3.7,80.0,Fair,No,12500
+L01573,Orbit,Orbit Lite,Budget,Basic,6,64,3.5,84.0,Fair,Yes,3500
+L00531,Vertex,Vertex Pro,Mid-range,Fast,8,128,4.8,74.0,Good,Yes,6900
+L01421,Apex,Apex One Max,Premium,Pro,8,128,1.5,99.0,Like New,Yes,108600
+L01840,Pulse,Pulse Max,Mid-range,Basic,6,128,3.1,83.0,Fair,No,9700
+L00761,Nova,Nova Edge,Mid-range,Basic,8,256,3.1,86.0,Like New,No,22400
+L01936,Nova,Nova S,Premium,Pro,12,256,0.5,93.0,Like New,Yes,93300
+L00581,Orbit,Orbit Lite,Budget,Basic,3,64,5.5,77.0,Fair,Yes,2200
+L01563,Vertex,Vertex Go,Budget,Basic,3,64,1.9,94.0,Good,Yes,4700
+L01054,Vertex,Vertex Pro,Mid-range,Fast,4,128,4.0,86.0,Good,No,7600
+L00499,Pulse,Pulse X,Mid-range,Fast,8,128,1.8,91.0,Good,Yes,17500
+L01181,Pulse,Pulse X,Mid-range,Fast,4,128,5.2,80.0,Good,Yes,7100
+L02580,Orbit,Orbit 7,Mid-range,Fast,4,128,1.3,99.0,Like New,Yes,18800
+L01644,Orbit,Orbit 7,Mid-range,Pro,4,64,5.5,70.0,Good,No,4900
+L00173,Apex,Apex Go,Budget,Fast,6,64,2.3,92.0,Good,Yes,21700
+L01223,Orbit,Orbit 7,Mid-range,Fast,8,64,1.2,84.0,Like New,Yes,17400
+L00663,Orbit,Orbit 7,Mid-range,Fast,8,64,4.0,77.0,Poor,Yes,5000
+L00550,Nova,Nova A,Budget,Basic,4,128,3.2,84.0,Fair,No,5700
+L00884,Pulse,Pulse X,Mid-range,Pro,8,256,5.1,76.0,Good,Yes,7800
+L02374,Orbit,Orbit Lite,Budget,Fast,4,128,2.0,92.0,Poor,Yes,5000
+L00297,Zenith,Zenith Plus,Mid-range,Fast,4,64,0.6,87.0,Good,Yes,29600
+L00600,Orbit,Orbit Lite,Budget,Basic,3,64,2.1,90.0,fair,Yes,5400
+L01112,Apex,Apex One,Premium,Pro,6,256,2.5,86.0,Like New,No,80900
+L00331,Zenith,Zenith Z,Premium,Fast,12,256,1.4,94.0,Fair,No,55100
+L02410,Apex,Apex Go,Budget,Basic,4,64,4.5,70.0,Fair,Yes,8800
+L01685,Zenith,Zenith Z,Premium,Pro,6,128,2.4,89.0,Like New,Yes,46700
+L02032,Pulse,Pulse X,Mid-range,Fast,4,128,4.5,80.0,Good,No,6700
+L02087,Zenith,Zenith Plus,Mid-range,Pro,6,64,3.9,76.0,Poor,Yes,8700
+L02176,Vertex,Vertex Go,Budget,Basic,4,64,1.9,96.0,Good,Yes,4800
+L02572,Orbit,Orbit Lite,Budget,Fast,4,128,1.8,95.0,Good,Yes,6900
+L01022,Orbit,Orbit 9,Mid-range,Fast,6,128,0.9,98.0,Like New,No,31400
+L01671,Orbit,Orbit Lite,Budget,Basic,4,128,3.0,86.0,Fair,No,4000
+L00361,Pulse,Pulse X,Mid-range,Fast,8,64,1.9,93.0,Fair,Yes,11400
+L01698,Apex,Apex One,Premium,Pro,8,128,3.3,82.0,Poor,No,30600
+L00126,Orbit,Orbit Lite,Budget,Basic,6,128,4.0,81.0,Fair,No,3500
+L00300,Zenith,Zenith Z,Premium,Pro,8,128,4.1,86.0,Fair,No,24700
+L01164,Pulse,Pulse Max,Mid-range,Fast,8,64,1.8,91.0,Like New,Yes,21300
+L02321,Pulse,Pulse Neo,Budget,Basic,4,128,4.1,74.0,Poor,Yes,2400
+L00896,Nova,Nova A,Budget,Fast,4,128,0.9,94.0,Fair,No,10300
+L02021,Orbit,Orbit Lite,Budget,Basic,4,128,3.0,87.0,Good,Yes,5500
+L01510,Vertex,Vertex Nano,Budget,Fast,4,64,2.4,92.0,Good,No,3800
+L00595,Nova,Nova A,Budget,Fast,4,128,3.8,83.0,Poor,No,3700
+L00739,Zenith,Zenith Z,Premium,Pro,12,256,3.6,85.0,Good,No,37100
+L02377,Nova,Nova Ultra,Premium,Pro,8,256,4.6,80.0,Fair,Yes,34700
+L00344,Pulse,Pulse Neo,Budget,Fast,3,64,4.7,71.0,Fair,Yes,2900
+L00094,Orbit,Orbit 7,Mid-range,Fast,8,64,1.3,90.0,Like New,Yes,20400
+L02454,Pulse,Pulse X,Mid-range,Pro,4,128,2.6,82.0,Like New,Yes,14200
+L01114,Vertex,Vertex Go,Budget,Basic,4,64,1.6,97.0,Good,Yes,5400
+L01322,Nova,Nova A,Budget,Basic,6,64,5.2,76.0,Fair,No,3200
+L02435,Pulse,Pulse Neo,Budget,Basic,4,128,3.3,96.0,Good,Yes,5200
+L00944,Pulse,Pulse Max,Mid-range,Fast,6,128,1.7,89.0,Good,No,17400
+L00169,Apex,Apex Air,Mid-range,Fast,6,128,3.5,71.0,Good,Yes,28600
+L01718,Apex,Apex Go,Budget,Basic,4,128,2.4,93.0,Poor,Yes,15400
+L02474,Vertex,Vertex Go,Budget,Basic,3,64,2.3,91.0,Like New,No,4700
+L01390,Vertex,Vertex Go,Budget,Fast,4,64,3.6,96.0,Fair,No,3000
+L01620,Vertex,Vertex Nano,Budget,Basic,6,128,1.1,91.0,Like New,Yes,6700
+L00834,Apex,Apex Air,Mid-range,Fast,8,128,4.0,85.0,Poor,No,16200
+L01977,Pulse,Pulse Neo,Budget,Basic,6,64,1.2,100.0,Good,Yes,8100
+L01479,Nova,Nova Edge,Mid-range,Fast,6,128,1.9,96.0,like new,Yes,31600
+L00430,Orbit,Orbit Lite,Budget,Basic,4,128,1.3,92.0,Fair,No,6400
+L02055,Nova,Nova A,Budget,Basic,6,128,4.2,74.0,Poor,Yes,3400
+L01789,Pulse,Pulse Max,Mid-range,Fast,8,64,1.4,91.0,Like New,Yes,21000
+L01537,Apex,Apex Go,Budget,Basic,4,64,4.3,79.0,Poor,Yes,8000
+L02403,Zenith,Zenith Z,Premium,Pro,8,128,5.2,79.0, Good,Yes,20000
+L01235,Pulse,Pulse X,Mid-range,Fast,4,128,3.0,78.0,Poor,Yes,7400
+L00990,Apex,Apex Air,Mid-range,Fast,6,256,3.2,89.0,Good,No,30600
+L02042,Nova,Nova Ultra,Premium,Pro,8,128,1.0,92.0,Good,Yes,80000
+L01042,Nova,Nova A,Budget,Basic,4,128,0.9,98.0,Like New,No,14700
+L02083,Nova,Nova Edge,Mid-range,Pro,8,128,1.9,96.0,Good,Yes,33200
+L01168,Nova,Nova Ultra,Premium,Pro,8,512,1.4,96.0,Like New,No,119800
+L01015,Pulse,Pulse X,Mid-range,Fast,8,256,1.0,91.0,Fair,Yes,18700
+L00292,Orbit,Orbit 9,Mid-range,Fast,8,128,1.3,99.0,Fair ,No,24600
+L00452,Zenith,Zenith Plus,Mid-range,Fast,4,128,4.8,71.0,Fair,No,8100
+L01160,Pulse,Pulse X,Mid-range,Fast,4,64,2.2,89.0,Like New,Yes,14300
+L01197,Apex,Apex Air,Mid-range,Fast,6,256,5.4,76.0,Good,Yes,19100
+L02529,Orbit,Orbit 7,Mid-range,Fast,6,64,3.7,85.0,Fair,Yes,7000
+L00898,Apex,Apex Go,Budget,Basic,4,64,4.0,79.0,Good,No,11300
+L00578,Vertex,Vertex Nano,Budget,Fast,4,128,5.2,81.0,Good,Yes,2200
+L01985,Apex,Apex One Max,Premium,Pro,12,256,2.1,94.0,Good,No,100000
+L00697,Apex,Apex Go,Budget,Basic,6,128,4.7,78.0,Fair,Yes,10500
+L02351,Nova,Nova S,Premium,Fast,8,512,1.6,88.0,Good,Yes,62100
+L01568,Vertex,Vertex Go,Budget,Fast,4,64,2.9,85.0,Fair,Yes,3600
+L01955,Vertex,Vertex Pro,Mid-range,Fast,8,128,1.0,87.0,Like New,No,22600
+L02414,Nova,Nova Edge,Mid-range,Fast,6,64,0.8,92.0,Good,Yes,33600
+L02331,Orbit,Orbit 7,Mid-range,Fast,4,64,2.6,86.0,Good,Yes,11400
+L01409,Pulse,Pulse X,Mid-range,Pro,8,128,5.4,76.0,Good,Yes,6500
+L02330,Nova,Nova Edge,Mid-range,Fast,8,128,1.1,100.0,Good,Yes,32400
+L01104,Pulse,Pulse X,Mid-range,Fast,4,128,3.2,84.0,Poor,Yes,7100
+L00985,Pulse,Pulse X,Mid-range,Fast,4,128,2.0,87.0,Poor,No,8900
+L01676,Nova,Nova Ultra,Premium,Pro,12,128,3.0,85.0,Like New,Yes,62600
+L01586,Nova,Nova Edge,Mid-range,Fast,6,128,5.0,76.0,Poor,Yes,7700
+L00229,Nova,Nova Edge,Mid-range,Basic,8,256,3.2,88.0, Good,Yes,19400
+L02181,Vertex,Vertex Go,Budget,Basic,4,128,1.8,100.0,Like New,Yes,6600
+L01219,Pulse,Pulse Neo,Budget,Basic,3,64,3.0,,Good,Yes,4800
+L01458,Zenith,Zenith Plus,Mid-range,Fast,8,64,4.5,79.0,Good,No,11200
+L01239,Vertex,Vertex Nano,Budget,Basic,3,64,0.6,96.0,Fair,No,5000
+L00390,Orbit,Orbit Lite,Budget,Basic,4,128,0.7,100.0,Like New,Yes,11400
+L01419,Vertex,Vertex Go,Budget,Fast,4,64,0.9,98.0,Good,Yes,6200
+L01761,Pulse,Pulse X,Mid-range,Pro,6,256,3.4,87.0,Good,Yes,12800
+L02360,Nova,Nova Edge,Mid-range,Fast,6,64,2.7,88.0,Fair,Yes,15200
+L01136,Vertex,Vertex Go,Budget,Fast,3,128,1.3,96.0,Like New,Yes,7300
+L02054,Vertex,Vertex Nano,Budget,Fast,4,128,5.3,76.0,Like New,Yes,2200
+L00601,Vertex,Vertex Go,Budget,Basic,3,64,1.3,96.0,Good,Yes,5800
+L00573,Apex,Apex One,Premium,Pro,12,256,5.5,71.0,Good,No,31000
+L02284,Zenith,Zenith Flip,Premium,Pro,12,128,1.7,,Like New,Yes,85600
+L01548,Orbit,Orbit Lite,Budget,Basic,6,64,3.7,89.0,Fair,Yes,3700
+L00631,Vertex,Vertex Go,Budget,Basic,6,64,1.5,86.0,Good,No,5300
+L02538,Apex,Apex Go,Budget,Fast,4,128,1.8,90.0,Like New,Yes,28100
+L01947,Vertex,Vertex Go,Budget,Basic,6,128,3.8,82.0,Good,No,3100
+L01090,Orbit,Orbit Lite,Budget,Basic,4,128,2.0,92.0,Poor,Yes,4300
+L01427,Vertex,Vertex Go,Budget,Basic,6,64,1.4,100.0,Fair,No,5400
+L01830,Vertex,Vertex Nano,Budget,Fast,3,128,2.9,87.0,Like New,Yes,3900
+L01822,Orbit,Orbit 7,Mid-range,Fast,8,128,2.1,86.0,Good,Yes,14700
+L00836,Apex,Apex One,Premium,Fast,12,256,3.8,84.0,Good,Yes,43100
+L00359,Nova,Nova Edge,Mid-range,Fast,8,64,0.9,93.0,Like New,No,34900
+L01707,Pulse,Pulse Neo,Budget,Basic,4,64,2.9,87.0,Like New,Yes,6500
+L01205,Nova,Nova Edge,Mid-range,Basic,4,128,3.5,80.0,Fair,Yes,12400
+L01330,Apex,Apex Air,Mid-range,Fast,8,256,1.3,90.0,Fair,No,45600
+L01436,Apex,Apex One,Premium,Pro,8,128,2.9,93.0,Poor,Yes,39200
+L00679,Nova,Nova A,Budget,Basic,4,64,4.0,82.0,Fair,Yes,4200
+L01879,Nova,Nova A,Budget,Basic,3,128,1.5,100.0,Like New,Yes,12800
+L00371,Vertex,Vertex Nano,Budget,Fast,4,128,4.8,81.0,Poor,Yes,1200
+L02554,Orbit,Orbit 9,Mid-range,Fast,4,128,2.9,83.0,Fair,Yes,12300
+L01354,Vertex,Vertex Nano,Budget,Basic,4,128,4.2,83.0,Good,No,2500
+L02226,Zenith,Zenith Flip,Premium,Fast,6,128,2.6,98.0,Like New,Yes,57400
+L00724,Pulse,Pulse X,Mid-range,Fast,4,128,3.2,81.0,Good,Yes,10500
+L00217,Apex,Apex One Max,Premium,Pro,8,256,3.2,97.0,Good,Yes,77700
+L00782,Orbit,Orbit 9,Mid-range,Fast,4,128,3.2,84.0,Good,Yes,14700
+L00138,Apex,Apex One Max,Premium,Fast,8,128,4.0,80.0,Poor,No,28400
+L01557,Zenith,Zenith Plus,Mid-range,Fast,6,256,2.8,,Poor,No,13100
+L01658,Zenith,Zenith Flip,Premium,Pro,8,128,0.7,89.0,Like New,Yes,109600
+L00622,Apex,Apex One Max,Premium,Fast,8,256,1.1,90.0,Like New,No,118100
+L00398,Apex,Apex Air,Mid-range,Fast,6,128,0.8,92.0,Good,No,50800
+L00042,Nova,Nova S,Premium,Pro,6,128,5.4,80.0,Poor,Yes,13100
+L00987,Vertex,Vertex Pro,Mid-range,Pro,4,256,3.8,83.0,Like New,No,10700
+L00806,Orbit,Orbit 7,Mid-range,Fast,4,256,4.0,86.0,Good,Yes,9300
+L01800,Zenith,Zenith Z,Premium,Pro,8,128,3.2,83.0,Good,No,34200
+L01243,Nova,Nova Edge,Mid-range,Fast,4,256,1.7,92.0,Good,No,29100
+L00148,Nova,Nova Edge,Mid-range,Fast,4,64,1.4,91.0,Fair,No,22400
+L02035,Vertex,Vertex Go,Budget,Basic,6,128,2.6,,Good,Yes,4200
+L02212,Nova,Nova Edge,Mid-range,Fast,6,128,3.2,96.0,Fair,Yes,17200
+L00804,Orbit,Orbit Lite,Budget,Fast,4,64,5.4,78.0,Fair,Yes,2300
+L02455,Apex,Apex Air,Mid-range,Pro,8,128,2.7,79.0,Good,No,36100
+L01214,Pulse,Pulse X,Mid-range,Basic,8,64,5.3,,Good,No,5200
+L01732,Vertex,Vertex Pro,Mid-range,Basic,4,128,1.0,93.0,Good,Yes,17700
+L00487,Pulse,Pulse Max,Mid-range,Basic,8,64,1.3,100.0,Fair,Yes,16600
+L02544,Nova,Nova Edge,Mid-range,Fast,6,256,2.7,87.0, Good,No,23100
+L02201,Zenith,Zenith Z,Premium,Pro,12,512,2.8,86.0,Good,Yes,45900
+L00088,Apex,Apex One,Premium,Pro,6,512,3.9,78.0,Good,Yes,49900
+L01473,Nova,Nova S,Premium,Pro,12,512,0.6,97.0,Like New,No,94400
+L00969,Zenith,Zenith Plus,Mid-range,Fast,4,128,2.1,94.0,Good,Yes,23100
+L01969,Zenith,Zenith Plus,Mid-range,Fast,4,128,1.4,100.0,Good,Yes,26400
+L00478,Orbit,Orbit 9,Mid-range,Fast,6,64,0.8,98.0,Like New,Yes,30100
+L02384,Pulse,Pulse X,Mid-range,Fast,4,128,5.4,79.0,good,Yes,6100
+L00492,Orbit,Orbit Lite,Budget,Basic,3,64,1.9,97.0,Poor,Yes,4100
+L00286,Orbit,Orbit 7,Mid-range,Basic,4,256,4.1,81.0,Good,No,8100
+L02117,Apex,Apex Go,Budget,Basic,3,64,3.6,84.0,Good,Yes,14300
+L02231,Vertex,Vertex Nano,Budget,Basic,3,64,5.4,73.0,Fair,No,1300
+L01447,Nova,Nova Edge,Mid-range,Fast,8,64,2.0,86.0,Good,Yes,23300
+L00833,Zenith,Zenith Z,Premium,Pro,8,128,4.0,82.0,Good,No,28000
+L00210,Orbit,Orbit 9,Mid-range,Fast,6,64,0.9,100.0,Good,No,26100
+L00545,Orbit,Orbit Lite,Budget,Basic,4,64,5.4,78.0, Poor,Yes,1700
+L02044,Apex,Apex One,Premium,Pro,6,128,0.8,100.0,Like New,Yes,117900
+L01431,Apex,Apex One Max,Premium,Pro,12,256,0.7,100.0,Good,Yes,154400
+L00748,Pulse,Pulse Max,Mid-range,Basic,4,256,3.8,74.0,Good,Yes,9900
+L02080,Zenith,Zenith Flip,Premium,Pro,8,256,5.2,73.0,Fair,Yes,25800
+L02573,Pulse,Pulse X,Mid-range,Fast,4,128,4.6,82.0,Fair,Yes,6200
+L02407,Pulse,Pulse Max,Mid-range,Fast,4,128,3.8,89.0,Poor,No,7400
+L00646,Apex,Apex One,Premium,Pro,6,512,4.2,78.0,Good,Yes,40400
+L00648,Pulse,Pulse X,Mid-range,Fast,4,64,5.3,80.0,Good,No,5700
+L00340,Orbit,Orbit Lite,Budget,Fast,4,128,4.2,74.0,Fair,No,3100
+L01331,Nova,Nova Ultra,Premium,Fast,8,128,1.1,93.0,Like New,Yes,96900
+L01185,Orbit,Orbit Lite,Budget,Basic,6,128,1.1,83.0,Like New,No,8200
+L00419,Vertex,Vertex Pro,Mid-range,Fast,8,64,4.3,91.0,Good,Yes,8500
+L00119,Orbit,Orbit Lite,Budget,Basic,4,128,5.4,75.0,Good,No,2600
+L00974,Nova,Nova Edge,Mid-range,Fast,8,64,1.6,82.0,Good,Yes,25800
+L01942,Orbit,Orbit Lite,Budget,Basic,3,64,4.1,78.0,Fair,No,2900
+L01765,Apex,Apex One,Premium,Pro,8,512,1.5,96.0,Like New,Yes,116900
+L00958,Vertex,Vertex Go,Budget,Basic,6,128,1.6,,Like New,No,6200
+L00480,Nova,Nova Edge,Mid-range,Pro,6,64,1.4,90.0,Good,Yes,29700
+L02288,Pulse,Pulse Neo,Budget,Basic,6,128,3.3,83.0,Poor,Yes,3600
+L01362,Nova,Nova Ultra,Premium,Pro,12,256,4.1,80.0,Good,Yes,45200
+L01192,Apex,Apex Go,Budget,Basic,6,64,3.3,84.0,Fair,No,12600
+L01424,Nova,Nova Edge,Mid-range,Fast,6,128,0.5,98.0,Fair,No,27200
+L01808,Orbit,Orbit 9,Mid-range,Basic,6,256,2.4,87.0,Good,Yes,19000
+L01954,Pulse,Pulse X,Mid-range,Fast,4,256,5.3,69.0,Good,No,6800
+L01033,Zenith,Zenith Z,Premium,Pro,8,256,4.7,75.0,Good,Yes,26100
+L02243,Zenith,Zenith Plus,Mid-range,Fast,6,64,3.9,79.0,Like New,Yes,15900
+L00181,Nova,Nova A,Budget,Fast,4,128,1.7,95.0,Fair,No,9500
+L01903,Apex,Apex One,Premium,Pro,8,128,5.4,75.0,Fair,Yes,24600
+L01267,Nova,Nova Edge,Mid-range,Basic,6,256,5.1,71.0,Good,Yes,10900
+L01642,Pulse,Pulse X,Mid-range,Pro,8,128,1.2,92.0,Fair,Yes,18000
+L00609,Nova,Nova Ultra,Premium,Pro,12,128,1.1,93.0,Like New,Yes,97200
+L00742,Apex,Apex One,Premium,Pro,12,256,1.5,91.0,Like New,Yes,96600
+L02379,Apex,Apex Go,Budget,Fast,4,64,0.7,86.0,GOOD,Yes,32900
+L02218,Pulse,Pulse Neo,Budget,Fast,3,128,3.9,81.0,Good,Yes,4900
+L01340,Vertex,Vertex Go,Budget,Basic,6,64,0.8,89.0,Good,Yes,6100
+L02275,Vertex,Vertex Go,Budget,Basic,4,64,3.4,86.0,Poor,Yes,2100
+L01388,Apex,Apex Go,Budget,Basic,4,128,2.3,82.0,Like New,Yes,21400
+L01574,Zenith,Zenith Plus,Mid-range,Fast,8,128,4.2,85.0,Fair,Yes,11400
+L01881,Vertex,Vertex Pro,Mid-range,Fast,6,128,3.0,88.0,Poor,Yes,8300
+L01314,Zenith,Zenith Flip,Premium,Pro,12,256,2.1,97.0,Good,Yes,86200
+L00526,Vertex,Vertex Go,Budget,Basic,3,64,1.5,88.0,Like New,No,5600
+L01366,Vertex,Vertex Go,Budget,Basic,3,128,4.5,74.0,Good,Yes,2700
+L01433,Vertex,Vertex Go,Budget,Basic,3,64,4.1,76.0,Fair,Yes,2500
+L01012,Orbit,Orbit Lite,Budget,Basic,4,64,1.3,90.0,Like New,Yes,7900
+L01253,Pulse,Pulse Neo,Budget,Basic,4,64,1.0,98.0,Good,Yes,8600
+L01933,Nova,Nova Edge,Mid-range,Fast,8,64,2.1,96.0,Poor,No,15400
+L00814,Apex,Apex Air,Mid-range,Fast,8,64,0.9,87.0,Good,Yes,50700
+L00672,Vertex,Vertex Nano,Budget,Basic,6,128,2.9,93.0,Fair,Yes,3100
+L00370,Apex,Apex Air,Mid-range,Fast,8,128,4.9,90.0,Fair,Yes,17300
+L02512,Pulse,Pulse X,Mid-range,Basic,6,64,3.9,76.0,Poor,Yes,4600
+L02223,Zenith,Zenith Plus,Mid-range,Basic,4,128,5.2,79.0,Good,Yes,9100
+L01628,Nova,Nova Edge,Mid-range,Fast,8,256,0.9,99.0,Like New,No,41000
+L01577,Zenith,Zenith Plus,Mid-range,Fast,8,64,5.2,72.0,Like New,Yes,9600
+L02503,Zenith,Zenith Z,Premium,Pro,8,128,2.5,,Good,Yes,42100
+L00379,Apex,Apex One,Premium,Pro,8,128,1.8,84.0,Fair,Yes,62300
+L01210,Nova,Nova A,Budget,Basic,6,128,2.6,90.0,Like New,Yes,9900
+L02020,Apex,Apex One,Premium,Pro,8,128,1.3,92.0,Like New,No,82200
+L01242,Pulse,Pulse X,Mid-range,Fast,8,128,3.1,83.0,Good,Yes,11400
+L00287,Zenith,Zenith Z,Premium,Pro,12,512,3.2,91.0,Fair,No,40500
+L01735,Apex,Apex One,Premium,Pro,8,256,0.8,94.0,Like New,No,122600
+L00086,Nova,Nova A,Budget,Basic,3,64,3.7,83.0,Fair,Yes,4700
+L00791,Orbit,Orbit 7,Mid-range,Basic,4,256,3.1,86.0,Good,No,10900
+L02363,Vertex,Vertex Nano,Budget,Basic,6,128,0.6,96.0,Like New,No,6700
+L00429,Nova,Nova A,Budget,Basic,3,128,3.9,94.0,Fair,Yes,5600
+L02129,Nova,Nova A,Budget,Basic,4,64,1.0,92.0,Good,Yes,12600
+L00513,Apex,Apex Go,Budget,Fast,6,128,0.8,97.0,Like New,No,38800
+L02525,Apex,Apex Air,Mid-range,Pro,4,64,0.7,91.0,Good,No,59000
+L00248,Zenith,Zenith Plus,Mid-range,Pro,4,256,2.0,92.0,Good,Yes,28300
+L01480,Apex,Apex One,Premium,Pro,12,512,2.9,80.0,Poor,Yes,45900
+L02106,Vertex,Vertex Nano,Budget,Basic,4,64,1.2,,Like New,No,5300
+L00002,Orbit,Orbit 9,Mid-range,Fast,6,64,1.2,99.0,Fair,Yes,21200
+L01174,Nova,Nova Edge,Mid-range,Basic,6,256,4.3,,Fair,Yes,11700
+L01150,Orbit,Orbit Lite,Budget,Basic,4,64,4.2,80.0,Poor,Yes,2100
+L02528,Nova,Nova A,Budget,Basic,6,128,1.4,96.0,Good,No,11800
+L00914,Nova,Nova S,Premium,Pro,12,256,4.8,79.0,Good,Yes,27500
+L00702,Orbit,Orbit 7,Mid-range,Fast,4,64,3.5,84.0,Good,Yes,9600
+L00068,Orbit,Orbit 7,Mid-range,Fast,8,128,5.0,70.0,Fair,Yes,5400
+L02265,Vertex,Vertex Nano,Budget,Basic,6,64,1.3,90.0,Like New,Yes,5500
+L00632,Apex,Apex Air,Mid-range,Fast,6,128,2.2,97.0,Good,Yes,42100
+L02298,Zenith,Zenith Plus,Mid-range,Basic,8,64,4.5,81.0,Good,No,11100
+L02135,Apex,Apex Go,Budget,Basic,4,128,3.5,93.0,Fair,Yes,13500
+L00030,Apex,Apex Air,Mid-range,Fast,4,64,1.1,97.0,Like New,Yes,53800
+L00032,Nova,Nova Edge,Mid-range,Fast,6,128,3.7,79.0,Good,Yes,15800
+L00362,Zenith,Zenith Z,Premium,Pro,12,128,4.5,70.0,Fair,Yes,20100
+L01444,Pulse,Pulse X,Mid-range,Basic,8,64,3.5,83.0,Fair,Yes,6800
+L01669,Orbit,Orbit 7,Mid-range,Fast,4,64,2.3,91.0,Good,No,10400
+L01986,Vertex,Vertex Nano,Budget,Basic,3,64,3.7,83.0,Like New,No,2700
+L00544,Zenith,Zenith Plus,Mid-range,Pro,8,256,2.0,89.0,Like New,No,30100
+L01869,Apex,Apex One Max,Premium,Fast,12,256,2.9,86.0,Poor,Yes,53800
+L01556,Nova,Nova Edge,Mid-range,Pro,8,64,2.3,87.0,Like New,Yes,25300
+L00257,Apex,Apex Go,Budget,Fast,4,64,5.0,77.0,Good,No,9100
+L00164,Orbit,Orbit 7,Mid-range,Fast,4,128,3.8,68.0,Good,Yes,8300
+L00441,Vertex,Vertex Nano,Budget,Fast,4,128,3.8,87.0,Fair,Yes,2400
+L02592,Nova,Nova A,Budget,Basic,4,128,0.6,100.0,Good,Yes,14500
+L01886,Pulse,Pulse X,Mid-range,Fast,6,128,4.5,75.0,Good,Yes,7900
+L02476,Orbit,Orbit 7,Mid-range,Fast,4,64,2.7,87.0,Good,Yes,10300
+L00902,Apex,Apex Go,Budget,Basic,4,128,0.9,89.0,Good,Yes,31000
+L01721,Nova,Nova Edge,Mid-range,Fast,4,256,3.2,82.0,Like New,Yes,19800
+L01489,Orbit,Orbit 7,Mid-range,Fast,6,64,0.8,96.0,Poor,Yes,10700
+L00765,Orbit,Orbit 7,Mid-range,Fast,8,128,2.7,87.0,Good,No,12900
+L01347,Zenith,Zenith Plus,Mid-range,Fast,6,128,1.4,93.0,Good,Yes,29700
+L00569,Vertex,Vertex Pro,Mid-range,Basic,6,256,1.1,88.0,Poor,Yes,14000
+L00451,Pulse,Pulse X,Mid-range,Basic,8,128,2.3,86.0,Good,Yes,12500
+L00556,Vertex,Vertex Pro,Mid-range,Fast,8,128,1.0,90.0,Good,Yes,21700
+L01360,Nova,Nova Edge,Mid-range,Pro,6,128,4.2,74.0,good,Yes,13900
+L02332,Apex,Apex One Max,Premium,Pro,12,128,2.2,82.0,Like New,Yes,89000
+L02134,Apex,Apex Air,Mid-range,Fast,4,64,1.7,88.0,Fair,Yes,36600
+L02309,Apex,Apex Go,Budget,Basic,6,64,1.9,93.0,Good,No,22600
+L02047,Apex,Apex Air,Mid-range,Fast,6,128,3.2,78.0,Fair,Yes,27100
+L01293,Nova,Nova Edge,Mid-range,Fast,4,256,0.9,95.0,Good,Yes,35300
+L00043,Nova,Nova A,Budget,Fast,3,64,2.0,90.0,Good,Yes,9500
+L02405,Apex,Apex One,Premium,Pro,8,256,1.0,100.0,Poor,Yes,613000
+L02151,Vertex,Vertex Go,Budget,Basic,3,128,3.3,85.0,Poor,Yes,2100
+L02100,Apex,Apex Air,Mid-range,Pro,6,256,3.2,90.0,Poor,No,25100
+L01462,Vertex,Vertex Go,Budget,Fast,6,128,5.5,76.0,Good,No,2100
+L02279,Vertex,Vertex Pro,Mid-range,Fast,6,256,4.3,79.0,Good,Yes,8900
+L00727,Nova,Nova Edge,Mid-range,Pro,4,256,0.7,88.0,Like New,No,41800
+L01549,Orbit,Orbit 7,Mid-range,Fast,8,128,1.5,96.0,Good,No,16900
+L00178,Pulse,Pulse Neo,Budget,Basic,3,64,5.3,75.0,Fair,Yes,2200
+L00685,Vertex,Vertex Pro,Mid-range,Fast,4,64,1.9,84.0,Fair,Yes,11500
+L02113,Zenith,Zenith Flip,Premium,Pro,6,512,1.4,94.0,Good,No,84100
+L00142,Zenith,Zenith Plus,Mid-range,Fast,6,128,3.2,,Good,Yes,18700
+L00805,Nova,Nova Ultra,Premium,Fast,12,256,1.6,100.0,Good,Yes,94500
+L02316,Apex,Apex Go,Budget,Basic,4,64,1.4,94.0,Good,Yes,25800
+L00358,Apex,Apex One,Premium,Pro,8,256,4.6,69.0,Good,Yes,31000
+L00989,Pulse,Pulse X,Mid-range,Fast,8,64,5.0,79.0,Like New,Yes,7400
+L02456,Pulse,Pulse Neo,Budget,Basic,3,64,5.1,71.0,Fair,Yes,2600
+L02457,Nova,Nova A,Budget,Fast,3,64,4.8,80.0,Fair,Yes,4000
+L01749,Vertex,Vertex Go,Budget,Basic,6,128,3.7,82.0,Fair,Yes,2800
+L00560,Nova,Nova S,Premium,Pro,8,128,4.0,86.0,Fair,Yes,23500
+L01226,Nova,Nova A,Budget,Basic,6,128,4.9,74.0,Good,No,4000
+L01922,Pulse,Pulse Neo,Budget,Fast,3,64,2.5,80.0,Good,Yes,5900
+L00360,Pulse,Pulse X,Mid-range,Fast,4,128,1.0,96.0,Good,No,18100
+L02052,Nova,Nova S,Premium,Pro,6,256,4.2,83.0,Good,No,28400
+L00813,Nova,Nova Edge,Mid-range,Fast,6,256,1.4,85.0,Fair,Yes,27200
+L01377,Zenith,Zenith Plus,Mid-range,Fast,4,128,2.1,87.0,Like New,No,21200
+L01599,Orbit,Orbit Lite,Budget,Fast,6,64,4.1,82.0,Poor,No,2400
+L02482,Nova,Nova S,Premium,Fast,8,256,5.4,76.0,Good,Yes,19500
+L00456,Pulse,Pulse X,Mid-range,Fast,8,128,3.6,84.0,Like New,Yes,12300
+L02109,Nova,Nova Ultra,Premium,Pro,12,256,0.6,93.0,Like New,Yes,143000
+L00681,Nova,Nova A,Budget,Basic,6,64,2.8,89.0,Fair,Yes,6700
+L02303,Orbit,Orbit 7,Mid-range,Basic,8,256,3.5,85.0,Good,Yes,11300
+L01618,Orbit,Orbit 9,Mid-range,Pro,8,256,1.0,100.0,Good,No,34100
+L00143,Apex,Apex One,Premium,Fast,8,256,1.5,92.0,Fair,Yes,68300
+L01666,Vertex,Vertex Nano,Budget,Basic,4,128,4.6,79.0,Good,No,2100
+L01860,Orbit,Orbit 7,Mid-range,Pro,4,256,4.0,91.0,Good,No,10700
+L00457,Zenith,Zenith Plus,Mid-range,Fast,6,128,3.5,78.0,Good,No,13800
+L00527,Zenith,Zenith Plus,Mid-range,Fast,4,64,1.8,91.0,Fair,Yes,20100
+L01383,Zenith,Zenith Plus,Mid-range,Fast,8,64,2.4,90.0,Good,No,19000
+L01594,Nova,Nova A,Budget,Fast,3,128,2.5,83.0,Fair,No,7000
+L00258,Orbit,Orbit 7,Mid-range,Fast,4,128,4.1,,Good,Yes,9400
+L02221,Orbit,Orbit 7,Mid-range,Pro,6,256,3.2,79.0,Good,No,12100
+L02264,Pulse,Pulse X,Mid-range,Fast,8,64,4.6,75.0,Fair,Yes,5700
+L01477,Zenith,Zenith Plus,Mid-range,Fast,4,64,2.4,92.0,Fair,Yes,17000
+L00948,Pulse,Pulse Neo,Budget,Basic,6,64,2.7,86.0,Poor,Yes,3700
+L00643,Nova,Nova A,Budget,Basic,4,128,4.3,79.0,Good,No,5000
+L02470,Orbit,Orbit Lite,Budget,Fast,4,64,3.5,81.0,Good,No,4100
+L01389,Vertex,Vertex Pro,Mid-range,Pro,4,256,4.4,89.0,Good,No,9100
+L02111,Orbit,Orbit Lite,Budget,Basic,3,128,5.4,78.0, Good,Yes,2600
+L00539,Pulse,Pulse X,Mid-range,Fast,6,128,3.0,82.0,Fair,Yes,9600
+L01791,Orbit,Orbit 7,Mid-range,Fast,8,128,4.3,88.0,Fair,Yes,7300
+L00243,Zenith,Zenith Z,Premium,Pro,12,256,2.4,93.0,Like New,Yes,57100
+L00115,Orbit,Orbit Lite,Budget,Basic,4,64,3.4,85.0,Good,No,3900
+L00202,Apex,Apex Air,Mid-range,Fast,8,256,5.1,73.0,Good,No,19900
+L00606,Apex,Apex Go,Budget,Fast,4,64,4.0,83.0,Like New,Yes,14600
+L02217,Apex,Apex Go,Budget,Basic,6,64,1.3,83.0,Good,No,20800
+L01045,Orbit,Orbit 9,Mid-range,Fast,8,256,1.1,96.0,Like New,Yes,31300
+L01397,Orbit,Orbit Lite,Budget,Basic,3,128,3.9,88.0,Like New,Yes,4700
+L01392,Vertex,Vertex Pro,Mid-range,Fast,4,128,0.7,95.0,Like New,No,22700
+L01533,Orbit,Orbit Lite,Budget,Basic,3,128,3.5,77.0,Good,Yes,4100
+L00678,Pulse,Pulse X,Mid-range,Fast,6,256,0.7,95.0,Fair,Yes,19800
+L00439,Nova,Nova Edge,Mid-range,Pro,6,64,2.9,86.0,Good,No,18400
+L00506,Vertex,Vertex Go,Budget,Basic,4,64,2.4,92.0,Good,No,4200
+L00026,Orbit,Orbit 7,Mid-range,Fast,6,128,4.9,78.0,Fair,Yes,5600
+L01276,Zenith,Zenith Z,Premium,Pro,12,256,3.9,87.0,Fair,Yes,35500
+L01324,Apex,Apex Go,Budget,Basic,4,128,2.6,91.0,Good,No,18700
+L01917,Orbit,Orbit Lite,Budget,Fast,6,64,3.6,82.0,Good,Yes,4600
+L01961,Apex,Apex Air,Mid-range,Fast,6,128,0.7,100.0,Good,No,59600
+L01695,Orbit,Orbit 7,Mid-range,Fast,6,256,3.7,77.0,Fair,Yes,7800
+L01909,Zenith,Zenith Plus,Mid-range,Fast,6,256,3.3,86.0,Poor,Yes,12600
+L00463,Vertex,Vertex Nano,Budget,Basic,3,128,1.3,91.0,Good,Yes,5300
+L00920,Apex,Apex Air,Mid-range,Pro,6,64,1.0,100.0,Like New,Yes,65300
+L01780,Pulse,Pulse Max,Mid-range,Basic,8,256,1.8,95.0,Like New,No,22300
+L02157,Nova,Nova A,Budget,Fast,6,64,1.2,92.0,Poor,Yes,7600
+L01684,Nova,Nova A,Budget,Fast,4,128,0.9,90.0,Fair,Yes,11500
+L00561,Pulse,Pulse Neo,Budget,Basic,6,128,2.7,86.0,Good,Yes,6200
+L01561,Pulse,Pulse Max,Mid-range,Fast,8,128,5.4,69.0,Poor,Yes,4200
+L01350,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.1,97.0,Like New,No,32500
+L00096,Pulse,Pulse X,Mid-range,Fast,6,256,4.5,72.0,Fair,Yes,6900
+L01178,Zenith,Zenith Flip,Premium,Pro,8,256,4.6,74.0,Fair,Yes,28600
+L00839,Nova,Nova A,Budget,Basic,3,128,4.9,78.0,Good,No,4300
+L00517,Pulse,Pulse X,Mid-range,Fast,8,128,5.1,82.0,Good,No,6500
+L01541,Apex,Apex One,Premium,Pro,12,256,3.1,86.0,Fair,No,53200
+L01703,Pulse,Pulse Max,Mid-range,Fast,6,64,4.0,78.0,Fair,Yes,7400
+L01308,Orbit,Orbit Lite,Budget,Basic,6,64,1.3,88.0,Poor,No,4100
+L01817,Pulse,Pulse Neo,Budget,Fast,3,64,1.6,95.0,like new,Yes,8500
+L01018,Nova,Nova Edge,Mid-range,Basic,8,128,4.0,73.0,Good,Yes,13600
+L00301,Apex,Apex One,Premium,Pro,12,128,4.8,77.0,Fair,Yes,27400
+L01618,Orbit,Orbit 9,Mid-range,Pro,8,256,1.0,100.0,Good,No,34100
+L00828,Vertex,Vertex Go,Budget,Basic,6,128,1.9,90.0,Good,Yes,6100
+L00789,Zenith,Zenith Plus,Mid-range,Basic,6,128,1.7,94.0,Fair,Yes,20400
+L01908,Pulse,Pulse X,Mid-range,Basic,8,128,3.0,80.0,Like New,Yes,11200
+L00219,Vertex,Vertex Nano,Budget,Fast,4,128,5.0,83.0,Fair,No,1700
+L00832,Orbit,Orbit Lite,Budget,Fast,6,128,0.6,95.0,like new,Yes,12800
+L00735,Pulse,Pulse Neo,Budget,Basic,3,128,3.2,84.0,Fair,No,4300
+L00407,Pulse,Pulse X,Mid-range,Fast,4,256,2.2,94.0,Fair,No,13100
+L01077,Zenith,Zenith Z,Premium,Pro,6,256,4.3,75.0,Good,Yes,24900
+L00525,Apex,Apex Go,Budget,Basic,4,64,3.5,79.0,Good,Yes,14000
+L00446,Apex,Apex Go,Budget,Basic,3,64,4.9,77.0,Good,Yes,8900
+L00412,Vertex,Vertex Go,Budget,Basic,3,64,1.6,93.0,Like New,No,5200
+L01914,Zenith,Zenith Z,Premium,Pro,12,128,5.4,75.0,Good,Yes,18600
+L01702,Vertex,Vertex Nano,Budget,Basic,4,64,2.4,94.0,Like New,Yes,4100
+L01716,Vertex,Vertex Go,Budget,Basic,3,128,2.2,90.0,Fair,Yes,4200
+L00084,Nova,Nova A,Budget,Basic,4,64,4.6,78.0,Fair,No,3400
+L01180,Vertex,Vertex Pro,Mid-range,Fast,8,256,3.1,81.0,Good,No,12500
+L01233,Zenith,Zenith Plus,Mid-range,Fast,4,256,2.5,89.0, Like New,Yes,25500
+L00041,Apex,Apex One,Premium,Fast,6,256,5.0,73.0,Fair,Yes,27400
+L01545,Orbit,Orbit 7,Mid-range,Basic,8,128,5.5,68.0,Fair,Yes,4700
+L00336,Orbit,Orbit Lite,Budget,Basic,4,128,3.4,83.0,Good,No,4600
+L00165,Pulse,Pulse X,Mid-range,Fast,6,128,1.9,94.0,Good,Yes,16700
+L00655,Pulse,Pulse Neo,Budget,Basic,6,128,1.6,91.0,Good,Yes,8600
+L00598,Apex,Apex Go,Budget,Basic,4,128,0.8,96.0,Fair,Yes,25800
+L02307,Pulse,Pulse Max,Mid-range,Fast,8,128,5.3,71.0,Good,No,6900
+L01495,Orbit,Orbit 9,Mid-range,Fast,6,256,5.0,68.0,Good,No,10400
+L02144,Nova,Nova S,Premium,Pro,8,512,4.3,81.0,Poor,No,20400
+L01103,Vertex,Vertex Pro,Mid-range,Fast,8,64,4.9,75.0,Good,Yes,6100
+L01352,Pulse,Pulse Neo,Budget,Basic,4,64,2.5,93.0,Good,No,6000
+L00950,Nova,Nova Edge,Mid-range,Basic,8,128,1.6,100.0,Like New,Yes,30100
+L02073,Zenith,Zenith Z,Premium,Pro,12,512,1.2,97.0,Like New,Yes,94600
+L00889,Pulse,Pulse Max,Mid-range,Fast,8,128,3.1,84.0,Good,No,13000
+L01244,Vertex,Vertex Nano,Budget,Basic,4,64,2.1,91.0,Like New ,Yes,4100
+L01019,Zenith,Zenith Plus,Mid-range,Pro,6,128,2.7,89.0,Fair,Yes,16100
+L01374,Vertex,Vertex Go,Budget,Basic,6,64,3.7,84.0,Good,Yes,3200
+L00815,Nova,Nova Edge,Mid-range,Pro,4,128,5.2,73.0,Fair,Yes,9200
+L01296,Pulse,Pulse X,Mid-range,Fast,4,128,3.8,74.0,Good,Yes,9400
+L01399,Nova,Nova S,Premium,Pro,8,128,2.5,88.0,Fair,Yes,35600
+L01900,Vertex,Vertex Nano,Budget,Basic,3,64,2.4,94.0,Like New,Yes,3600
+L02333,Pulse,Pulse X,Mid-range,Basic,8,64,0.7,95.0,Good,No,17800
+L00959,Pulse,Pulse Neo,Budget,Fast,3,128,1.4,94.0,Good,Yes,9700
+L00489,Apex,Apex One,Premium,Pro,12,512,4.9,86.0,Fair,Yes,37100
+L01073,Apex,Apex One,Premium,Fast,12,128,4.0,82.0,Good,Yes,41100
+L01978,Pulse,Pulse Neo,Budget,Basic,3,128,2.8,84.0,Fair,No,4600
+L02510,Apex,Apex Air,Mid-range,Pro,4,256,3.2,86.0,Good,Yes,35500
+L00188,Orbit,Orbit 7,Mid-range,Basic,8,128,3.9,,Fair,Yes,7300
+L01196,Orbit,Orbit Lite,Budget,Basic,4,64,2.0,94.0,Good,No,5700
+L00621,Apex,Apex One,Premium,Pro,8,512,2.8,88.0,Poor,Yes,48900
+L02358,Vertex,Vertex Nano,Budget,Basic,6,64,4.0,81.0,Poor,No,1300
+L00576,Orbit,Orbit 7,Mid-range,Fast,8,64,4.7,82.0,Poor,Yes,4500
+L00593,Apex,Apex One Max,Premium,Pro,12,128,3.5,88.0,Fair,Yes,51100
+L02182,Nova,Nova A,Budget,Basic,3,64,3.9,71.0,Good,No,4600
+L00107,Nova,Nova A,Budget,Basic,3,64,3.0,80.0,Like New,Yes,6800
+L02116,Zenith,Zenith Plus,Mid-range,Pro,8,128,2.2,98.0,Good,No,27200
+L01530,Zenith,Zenith Z,Premium,Fast,6,128,3.3,85.0,Good,No,30200
+L01867,Orbit,Orbit 7,Mid-range,Basic,8,128,3.8,86.0,Poor,No,5200
+L00007,Apex,Apex One Max,Premium,Pro,8,256,2.9,93.0,Fair,Yes,62600
+L02102,Vertex,Vertex Pro,Mid-range,Fast,8,128,3.5,91.0,Good,Yes,11700
+L00475,Pulse,Pulse Neo,Budget,Basic,3,128,0.9,98.0,Like New,Yes,11400
+L00731,Pulse,Pulse Max,Mid-range,Fast,8,128,2.4,87.0,Good,Yes,16400
+L00468,Apex,Apex Air,Mid-range,Fast,4,256,4.1,79.0,Good,No,24800
+L01167,Vertex,Vertex Go,Budget,Basic,6,64,3.9,77.0,Fair,Yes,2600
+L00424,Vertex,Vertex Pro,Mid-range,Fast,6,256,4.5,79.0,Fair,No,7100
+L00380,Nova,Nova Ultra,Premium,Pro,8,256,3.9,79.0,Fair,No,36500
+L00565,Vertex,Vertex Go,Budget,Basic,3,128,2.6,89.0,Good,Yes,5000
+L00852,Apex,Apex Air,Mid-range,Fast,4,256,3.8,76.0,Fair,Yes,21400
+L01404,Nova,Nova Edge,Mid-range,Pro,6,256,1.3,92.0,Good,Yes,37700
+L00900,Apex,Apex One,Premium,Pro,8,256,3.4,91.0,Good,Yes,53300
+L00543,Zenith,Zenith Plus,Mid-range,Fast,8,128,5.4,75.0,Good,Yes,9500
+L01203,Orbit,Orbit 9,Mid-range,Pro,4,128,1.6,85.0,Good,No,23600
+L01896,Orbit,Orbit Lite,Budget,Basic,4,128,3.9,79.0,Fair,Yes,3500
+L00139,Pulse,Pulse Max,Mid-range,Fast,8,128,3.7,87.0,Like New,Yes,13000
+L00008,Apex,Apex Air,Mid-range,Basic,8,128,3.2,85.0,Good,Yes,27600
+L01811,Apex,Apex Air,Mid-range,Fast,8,64,1.6,95.0,Like New,Yes,54800
+L01934,Apex,Apex Air,Mid-range,Basic,8,256,4.8,76.0,Fair,Yes,17800
+L00690,Orbit,Orbit Lite,Budget,Basic,3,64,4.6,80.0,Poor,No,1900
+L00342,Nova,Nova S,Premium,Pro,8,256,4.5,,Fair,No,21100
+L01812,Pulse,Pulse Neo,Budget,Basic,4,128,5.1,74.0,Good,Yes,2900
+L01868,Pulse,Pulse Max,Mid-range,Fast,6,64,2.3,86.0,Good,Yes,13800
+L02139,Orbit,Orbit 7,Mid-range,Basic,8,256,0.6,100.0,Like New,No,27000
+L00957,Vertex,Vertex Go,Budget,Basic,6,128,4.9,79.0,Poor ,Yes,1700
+L00779,Nova,Nova Ultra,Premium,Pro,8,128,1.4,90.0,Like New,Yes,95600
+L00152,Zenith,Zenith Z,Premium,Fast,8,256,2.7,90.0,Good,No,40800
+L01169,Nova,Nova A,Budget,Basic,4,128,4.1,,Good,No,5600
+L01337,Zenith,Zenith Plus,Mid-range,Fast,6,128,5.0,73.0,Fair,Yes,8000
+L01328,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.3,94.0,Like New,Yes,36300
+L02380,Apex,Apex Go,Budget,Basic,4,128,3.7,87.0,Good,Yes,14800
+L01119,Orbit,Orbit 9,Mid-range,Fast,8,128,1.3,100.0,Good,No,23900
+L02195,Orbit,Orbit 9,Mid-range,Basic,8,256,2.4,95.0,Good,Yes,20200
+L00327,Nova,Nova A,Budget,Basic,4,64,3.4,85.0,Good,Yes,6100
+L00781,Orbit,Orbit 7,Mid-range,Fast,6,64,3.0,93.0,Poor,Yes,7100
+L01981,Apex,Apex Air,Mid-range,Pro,8,256,0.7,100.0,Like New,Yes,90500
+L00150,Nova,Nova Edge,Mid-range,Fast,6,128,4.1,84.0,Poor,Yes,10300
+L00052,Pulse,Pulse X,Mid-range,Fast,4,256,1.0,93.0,Poor,No,13600
+L01843,Apex,Apex Go,Budget,Basic,3,128,4.5,85.0,Good,Yes,11300
+L02150,Pulse,Pulse Neo,Budget,Basic,3,128,4.0,80.0,Fair,Yes,3800
+L01888,Apex,Apex One Max,Premium,Pro,6,128,2.8,83.0,Like New,No,68400
+L00759,Pulse,Pulse Neo,Budget,Basic,4,64,4.6,86.0,Good,No,3500
+L00664,Nova,Nova A,Budget,Fast,4,128,4.2,86.0,Fair,Yes,5300
+L01635,Zenith,Zenith Plus,Mid-range,Pro,8,128,1.6,96.0,good,No,28800
+L01756,Vertex,Vertex Go,Budget,Basic,4,64,3.4,81.0,Good,Yes,3100
+L02269,Nova,Nova S,Premium,Pro,12,128,4.9,75.0,Fair,No,19400
+L02320,Pulse,Pulse Max,Mid-range,Pro,4,128,3.0,88.0,Like New,Yes,17300
+L00818,Zenith,Zenith Flip,Premium,Fast,8,512,3.5,84.0,Good,Yes,46500
+L02557,Orbit,Orbit 9,Mid-range,Pro,4,128,4.6,72.0,Fair,Yes,9200
+L01841,Zenith,Zenith Flip,Premium,Pro,8,512,1.7,90.0,GOOD,No,783000
+L00996,Apex,Apex One,Premium,Pro,12,128,5.4,77.0,Good,No,26100
+L01454,Apex,Apex Go,Budget,Basic,4,128,1.9,79.0,Good,Yes,22200
+L01819,Apex,Apex Go,Budget,Fast,3,128,1.0,100.0,Good,Yes,34300
+L00121,Apex,Apex One,Premium,Pro,8,128,1.8,93.0,Good,Yes,81700
+L01194,Nova,Nova A,Budget,Fast,6,128,0.6,92.0,Fair,No,13400
+L00058,Nova,Nova A,Budget,Basic,6,64,2.3,85.0,Good,Yes,8400
+L00558,Vertex,Vertex Go,Budget,Basic,6,128,1.0,100.0,Good,No,6800
+L02257,Pulse,Pulse Max,Mid-range,Fast,8,256,1.2,96.0,Good,Yes,24700
+L00469,Apex,Apex Go,Budget,Basic,3,64,3.7,84.0,Fair ,Yes,11100
+L02415,Apex,Apex Go,Budget,Fast,4,64,3.0,83.0,Poor,Yes,9400
+L01940,Apex,Apex One,Premium,Pro,8,256,4.1,,Fair,Yes,37600
+L01945,Vertex,Vertex Go,Budget,Fast,6,64,1.2,96.0,Fair,No,5000
+L02246,Zenith,Zenith Z,Premium,Pro,8,256,3.0,92.0,Good,Yes,38800
+L02575,Zenith,Zenith Flip,Premium,Pro,8,256,4.4,77.0,Fair,No,28500
+L00023,Orbit,Orbit 7,Mid-range,Pro,4,128,5.3,80.0,Fair,No,5700
+L00251,Nova,Nova A,Budget,Basic,4,64,5.4,69.0,Fair,Yes,2600
+L01368,Pulse,Pulse Neo,Budget,Basic,3,64,3.6,87.0,Good,Yes,4100
+L01967,Apex,Apex Air,Mid-range,Fast,4,256,2.5,,Fair,Yes,36700
+L01512,Apex,Apex Air,Mid-range,Fast,4,64,0.7,99.0,Good,No,47800
+L00907,Orbit,Orbit 7,Mid-range,Pro,4,256,0.6,90.0,Like New,Yes,29200
+L00937,Apex,Apex One Max,Premium,Fast,12,512,2.7,80.0,Good,No,84200
+L01204,Nova,Nova Edge,Mid-range,Fast,8,64,2.2,79.0,Good,Yes,22700
+L02409,Orbit,Orbit Lite,Budget,Basic,6,128,2.6,83.0,Good,No,5500
+L00299,Zenith,Zenith Z,Premium,Pro,6,512,1.4,93.0,Good,Yes,71100
+L00534,Vertex,Vertex Nano,Budget,Basic,3,64,2.4,92.0,Good,Yes,3500
+L01487,Pulse,Pulse Neo,Budget,Basic,6,64,4.2,84.0,Poor,Yes,2400
+L00095,Orbit,Orbit Lite,Budget,Basic,3,64,5.3,84.0,Poor,Yes,1700
+L02493,Apex,Apex One,Premium,Pro,12,256,0.5,100.0,Like New,Yes,144200
+L01279,Orbit,Orbit 9,Mid-range,Pro,6,128,1.4,91.0,Like New,Yes,27100
+L02587,Zenith,Zenith Plus,Mid-range,Fast,4,128,3.7,78.0,Fair,Yes,12100
+L02551,Apex,Apex One,Premium,Pro,12,256,0.9,100.0,Fair,Yes,92300
+L00559,Nova,Nova Ultra,Premium,Pro,8,512,2.3,95.0,Fair,Yes,74200
+L01710,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.5,96.0,Poor,Yes,18700
+L02505,Vertex,Vertex Nano,Budget,Basic,3,128,0.8,100.0,Good,Yes,5900
+L02168,Apex,Apex Air,Mid-range,Fast,4,256,2.0,89.0,Like New,Yes,56000
+L02362,Orbit,Orbit 7,Mid-range,Fast,6,128,2.8,87.0,Fair,Yes,11400
+L01993,Vertex,Vertex Go,Budget,Basic,4,128,3.4,83.0,Fair,Yes,3000
+L01578,Pulse,Pulse X,Mid-range,Fast,8,64,1.0,100.0,Good,No,18900
+L01835,Pulse,Pulse Neo,Budget,Basic,4,64,2.4,84.0,Good,Yes,6000
+L01641,Pulse,Pulse X,Mid-range,Fast,4,128,1.3,100.0,Good,Yes,18900
+L02045,Nova,Nova S,Premium,Fast,8,128,3.7,87.0,Fair,No,21500
+L01652,Apex,Apex One Max,Premium,Pro,12,128,0.7,97.0,Good,Yes,128200
+L02419,Nova,Nova S,Premium,Pro,12,128,5.4,78.0,Fair,Yes,18400
+L00114,Vertex,Vertex Pro,Mid-range,Fast,8,64,4.5,78.0,Good,No,7300
+L00216,Apex,Apex One,Premium,Pro,12,256,1.8,90.0,Poor,Yes,62200
+L01875,Zenith,Zenith Z,Premium,Pro,8,256,3.2,83.0,Fair,Yes,35500
+L01885,Apex,Apex Air,Mid-range,Fast,4,128,1.5,95.0,Good,Yes,51800
+L00261,Pulse,Pulse Max,Mid-range,Fast,6,256,3.6,86.0,Fair,Yes,11100
+L02121,Vertex,Vertex Go,Budget,Basic,3,128,4.6,81.0,Fair,Yes,2300
+L00025,Nova,Nova A,Budget,Fast,6,128,0.8,96.0,Like New,Yes,18800
+L00061,Apex,Apex One,Premium,Fast,12,512,1.7,93.0,Good,Yes,101600
+L02501,Pulse,Pulse X,Mid-range,Fast,8,128,3.0,82.0,Good,Yes,12500
+L00557,Apex,Apex One,Premium,Pro,12,128,3.6,88.0,Good,Yes,54600
+L00066,Nova,Nova S,Premium,Pro,8,256,1.0,100.0,Good,Yes,70700
+L01984,Pulse,Pulse X,Mid-range,Fast,6,256,5.4,,Good,No,6600
+L02302,Vertex,Vertex Go,Budget,Basic,3,128,4.9,72.0,Fair,Yes,2000
+L01706,Pulse,Pulse X,Mid-range,Fast,6,256,3.0,88.0,Good,Yes,12800
+L02256,Pulse,Pulse Neo,Budget,Basic,3,64,3.8,86.0,Fair,Yes,3700
+L01342,Vertex,Vertex Pro,Mid-range,Fast,6,128,0.8,96.0,Good,No,19600
+L01298,Apex,Apex One,Premium,Pro,8,128,2.7,82.0,Good,Yes,57900
+L00432,Orbit,Orbit 9,Mid-range,Pro,6,64,2.7,97.0,Like New,Yes,19800
+L00502,Zenith,Zenith Plus,Mid-range,Basic,6,128,0.9,94.0,Good,Yes,30700
+L00490,Apex,Apex One Max,Premium,Pro,8,128,1.6,86.0,Good,Yes,90600
+L02152,Zenith,Zenith Z,Premium,Pro,6,128,2.6,90.0,Fair,Yes,36400
+L00072,Nova,Nova S,Premium,Pro,8,128,3.4,88.0,Good,Yes,34200
+L00003,Orbit,Orbit Lite,Budget,Basic,4,128,4.9,81.0,Fair,No,2300
+L01093,Orbit,Orbit Lite,Budget,Fast,3,64,5.3,68.0,Fair,Yes,2100
+L00859,Zenith,Zenith Z,Premium,Fast,12,128,4.8,77.0,Fair,Yes,18900
+L00935,Nova,Nova A,Budget,Basic,4,128,1.1,90.0,Good,Yes,12700
+L02328,Apex,Apex Air,Mid-range,Fast,6,256,3.2,82.0,Good,Yes,35800
+L01862,Nova,Nova S,Premium,Pro,8,128,1.2,97.0,Fair,Yes,55800
+L00738,Orbit,Orbit 7,Mid-range,Pro,8,256,5.0,77.0,Poor,No,4900
+L01794,Nova,Nova Edge,Mid-range,Fast,8,128,4.0,85.0,Good,Yes,16200
+L01779,Orbit,Orbit 7,Mid-range,Fast,4,256,4.3,68.0,Good,Yes,7600
+L00224,Zenith,Zenith Flip,Premium,Pro,12,256,1.3,95.0,Poor ,Yes,66500
+L01602,Orbit,Orbit Lite,Budget,Basic,6,64,2.5,95.0,Fair,No,5000
+L01266,Apex,Apex Air,Mid-range,Basic,4,128,3.1,93.0,Good,Yes,31800
+L02209,Vertex,Vertex Go,Budget,Basic,6,64,4.1,88.0,Fair,No,2500
+L00994,Vertex,Vertex Pro,Mid-range,Fast,6,128,0.9,99.0,Like New,No,21800
+L00620,Nova,Nova S,Premium,Fast,12,128,1.1,88.0,Good,No,56200
+L01011,Zenith,Zenith Z,Premium,Pro,6,512,5.4,80.0,Fair,No,20400
+L00825,Orbit,Orbit Lite,Budget,Basic,4,64,1.0,97.0,Good,No,7200
+L02600,Pulse,Pulse X,Mid-range,Pro,6,64,4.8,81.0,Fair,Yes,5700
+L01240,Orbit,Orbit 9,Mid-range,Basic,6,128,0.6,100.0,Fair,No,24500
+L01600,Orbit,Orbit Lite,Budget,Fast,4,64,5.1,75.0,Good,No,2300
+L00917,Orbit,Orbit Lite,Budget,Basic,6,64,3.6,83.0,Poor,No,2500
+L01486,Orbit,Orbit Lite,Budget,Basic,4,128,2.3,95.0,Good,Yes,6400
+L00372,Nova,Nova S,Premium,Fast,12,128,3.7,84.0,Good,No,27100
+L00151,Apex,Apex Go,Budget,Basic,3,64,1.5,94.0,Poor,Yes,15000
+L02546,Vertex,Vertex Pro,Mid-range,Basic,4,64,3.7,83.0,Poor,No,4800
+L01448,Zenith,Zenith Plus,Mid-range,Pro,8,128,5.3,69.0,Fair,No,8600
+L00409,Vertex,Vertex Pro,Mid-range,Pro,8,64,0.7,89.0, Like New,Yes,22200
+L01647,Apex,Apex One,Premium,Pro,12,128,4.0,74.0,Good,Yes,42400
+L02438,Orbit,Orbit 9,Mid-range,Fast,6,128,1.6,92.0,Poor,Yes,14100
+L00196,Pulse,Pulse Max,Mid-range,Basic,4,64,0.6,92.0, Like New,Yes,23800
+L00305,Zenith,Zenith Plus,Mid-range,Basic,6,64,1.9,94.0,Good,Yes,21600
+L00024,Zenith,Zenith Plus,Mid-range,Basic,6,256,4.6,81.0,Good,No,12300
+L00500,Pulse,Pulse Max,Mid-range,Pro,8,128,4.5,79.0,Fair,Yes,8400
+L00858,Nova,Nova Edge,Mid-range,Fast,6,128,0.9,95.0,Like New,Yes,39200
+L00103,Pulse,Pulse Neo,Budget,Basic,6,64,3.4,89.0,Good,No,4600
+L01469,Zenith,Zenith Plus,Mid-range,Fast,4,128,2.5,85.0,Fair,No,16300
+L01738,Nova,Nova S,Premium,Pro,8,512,3.9,80.0,Good,No,36300
+L02382,Orbit,Orbit 7,Mid-range,Fast,4,256,1.9,,Like New,Yes,19200
+L00844,Nova,Nova Edge,Mid-range,Fast,8,64,1.1,100.0,Like New,Yes,34900
+L01251,Vertex,Vertex Go,Budget,Basic,4,64,0.9,89.0,Fair,Yes,5700
+L02451,Apex,Apex Air,Mid-range,Basic,6,128,4.0,77.0,GOOD,Yes,20800
+L00874,Vertex,Vertex Nano,Budget,Basic,3,64,2.9,88.0,Fair,Yes,2700
+L00582,Pulse,Pulse Neo,Budget,Basic,3,64,5.1,80.0,Good,Yes,2500
+L00669,Apex,Apex Air,Mid-range,Fast,4,64,4.1,78.0,Fair,No,18600
+L00244,Pulse,Pulse Neo,Budget,Basic,3,64,4.5,79.0,Fair,Yes,3000
+L02491,Apex,Apex One,Premium,Pro,12,128,1.0,89.0,Good,No,98200
+L00743,Apex,Apex Go,Budget,Basic,3,128,3.6,80.0,Good,No,14000
+L01584,Pulse,Pulse Max,Mid-range,Fast,6,128,5.3,70.0,Fair,Yes,5700
+L00256,Nova,Nova A,Budget,Fast,3,64,4.9,79.0,Fair,Yes,3600
+L02424,Zenith,Zenith Flip,Premium,Pro,8,128,2.1,97.0,Fair,Yes,58300
+L00909,Pulse,Pulse Neo,Budget,Fast,4,128,1.6,92.0,Fair,Yes,7700
+L01995,Zenith,Zenith Plus,Mid-range,Fast,6,128,2.6,82.0,Good,No,19100
+L02471,Vertex,Vertex Go,Budget,Fast,6,128,0.6,100.0,Good,Yes,8400
+L00843,Apex,Apex One,Premium,Fast,8,256,2.8,88.0,Good,Yes,60400
+L02043,Pulse,Pulse X,Mid-range,Pro,4,128,4.8,80.0,Good,Yes,7400
+L02518,Nova,Nova Ultra,Premium,Fast,8,256,1.2,98.0,Like New,Yes,109400
+L00184,Apex,Apex Go,Budget,Fast,4,64,1.0,95.0,Good,Yes,28600
+L01739,Nova,Nova S,Premium,Pro,12,128,4.4,73.0,Poor,Yes,15700
+L00194,Pulse,Pulse Max,Mid-range,Fast,4,256,4.9,74.0,Good,Yes,7700
+L01376,Nova,Nova A,Budget,Fast,4,128,3.4,82.0,Fair,No,5700
+L02542,Apex,Apex Air,Mid-range,Fast,8,128,5.2,71.0,Good,Yes,18200
+L02583,Vertex,Vertex Pro,Mid-range,Fast,6,128,5.4,71.0,Fair,Yes,4800
+L01387,Zenith,Zenith Z,Premium,Fast,8,128,1.9,93.0,Fair,No,38300
+L00303,Nova,Nova Edge,Mid-range,Fast,8,128,2.1,89.0,Like New,Yes,28600
+L00618,Vertex,Vertex Pro,Mid-range,Basic,6,64,0.5,100.0,Like New,No,21700
+L02039,Pulse,Pulse X,Mid-range,Fast,6,128,5.2,70.0,Good,No,6300
+L00280,Orbit,Orbit 9,Mid-range,Fast,4,128,1.0,100.0,Good,Yes,27700
+L01255,Zenith,Zenith Plus,Mid-range,Fast,8,128,2.6,90.0,Like New,Yes,24900
+L01026,Zenith,Zenith Z,Premium,Pro,6,128,1.5,96.0,Like New,Yes,64200
+L00516,Pulse,Pulse X,Mid-range,Fast,6,128,4.4,75.0,Good,Yes,6700
+L00964,Nova,Nova S,Premium,Pro,6,128,0.7,99.0,Fair,Yes,58600
+L01107,Orbit,Orbit 7,Mid-range,Pro,8,128,4.8,77.0,Fair,Yes,6800
+L00726,Apex,Apex One,Premium,Pro,6,256,2.8,85.0,Fair,No,46500
+L02238,Nova,Nova Edge,Mid-range,Fast,8,64,4.2,82.0,Good,No,14300
+L01415,Zenith,Zenith Plus,Mid-range,Basic,6,256,4.1,84.0,Fair,Yes,12000
+L00149,Pulse,Pulse Max,Mid-range,Fast,6,128,3.5,79.0,Fair,No,9500
+L00696,Nova,Nova Edge,Mid-range,Fast,6,128,0.7,100.0,Like New,Yes,43600
+L02277,Apex,Apex Go,Budget,Basic,3,64,1.2,93.0,Good,No,25100
+L01241,Zenith,Zenith Flip,Premium,Fast,6,128,2.8,93.0,Fair,No,41200
+L01907,Pulse,Pulse X,Mid-range,Fast,6,128,3.5,85.0,like new,No,11200
+L02198,Orbit,Orbit Lite,Budget,Basic,4,64,4.2,81.0,Like New,Yes,3700
+L00392,Nova,Nova S,Premium,Pro,8,128,3.1,85.0,Fair,Yes,31900
+L01000,Zenith,Zenith Plus,Mid-range,Fast,8,128,4.9,77.0,Fair,Yes,9100
+L01759,Vertex,Vertex Go,Budget,Basic,3,64,4.9,,Fair,Yes,1700
+L01144,Zenith,Zenith Plus,Mid-range,Fast,4,128,2.8,89.0,Fair,Yes,16900
+L02132,Vertex,Vertex Pro,Mid-range,Fast,4,128,3.3,83.0,Fair,No,8700
+L01188,Orbit,Orbit 7,Mid-range,Fast,4,128,4.7,77.0,Good,No,6200
+L00296,Pulse,Pulse Max,Mid-range,Fast,6,64,2.1,91.0,Like New,Yes,17300
+L02220,Nova,Nova A,Budget,Basic,3,128,3.8,82.0,Good,Yes,6000
+L02346,Pulse,Pulse Max,Mid-range,Fast,4,128,5.2,80.0,Good,Yes,6800
+L00961,Pulse,Pulse X,Mid-range,Pro,4,64,4.7,82.0,Poor,Yes,4500
+L02425,Nova,Nova S,Premium,Pro,12,512,3.7,82.0,Good,No,34800
+L01560,Vertex,Vertex Nano,Budget,Basic,6,64,3.6,83.0,Good,No,2400
+L01478,Vertex,Vertex Pro,Mid-range,Fast,6,256,3.7,84.0,Fair,No,8900
+L01590,Pulse,Pulse Neo,Budget,Fast,4,64,4.5,77.0,Poor,Yes,2300
+L01639,Vertex,Vertex Go,Budget,Basic,4,64,4.4,80.0,Good,No,2300
+L00590,Apex,Apex One,Premium,Fast,12,256,3.5,77.0,Fair,Yes,45400
+L00960,Pulse,Pulse X,Mid-range,Basic,4,64,3.8,73.0,Good,Yes,6900
+L00373,Nova,Nova A,Budget,Fast,3,128,3.3,83.0,Fair,Yes,6600
+L00823,Orbit,Orbit 9,Mid-range,Pro,8,128,3.7,85.0,Fair,No,12700
+L01744,Apex,Apex One,Premium,Fast,12,256,4.0,82.0,Good,No,42400
+L00231,Pulse,Pulse Neo,Budget,Basic,4,128,1.3,91.0,Good,Yes,8100
+L01490,Orbit,Orbit Lite,Budget,Basic,4,64,1.0,95.0,Fair,No,6600
+L01852,Zenith,Zenith Plus,Mid-range,Fast,6,256,4.9,88.0,Fair,No,10600
+L00418,Pulse,Pulse Max,Mid-range,Pro,6,64,3.3,91.0,Good,Yes,11700
+L01649,Apex,Apex Air,Mid-range,Pro,4,128,0.8,98.0,Good,Yes,62200
+L01024,Vertex,Vertex Pro,Mid-range,Fast,4,256,1.3,95.0, Like New,Yes,23700
+L00760,Nova,Nova Ultra,Premium,Pro,6,128,3.1,86.0, Fair,No,42100
+L01637,Zenith,Zenith Plus,Mid-range,Basic,6,256,3.1,83.0,Like New,Yes,20300
+L02282,Zenith,Zenith Z,Premium,Fast,6,256,2.5,86.0,Good,No,39500
+L00384,Pulse,Pulse X,Mid-range,Fast,4,256,4.8,74.0,Good,Yes,8200
+L01163,Pulse,Pulse Neo,Budget,Basic,6,128,5.0,73.0,fair,Yes,2600
+L02075,Pulse,Pulse Neo,Budget,Basic,3,128,4.1,82.0,Fair,Yes,3900
+L00056,Orbit,Orbit 7,Mid-range,Pro,8,64,1.0,91.0,Like New,Yes,23300
+L02533,Nova,Nova A,Budget,Basic,4,64,4.6,79.0,Poor,No,2500
+L00436,Vertex,Vertex Go,Budget,Basic,6,128,1.6,91.0,Fair,No,5300
+L01689,Apex,Apex Air,Mid-range,Fast,8,64,2.1,86.0,Good,Yes,39200
+L02291,Pulse,Pulse Neo,Budget,Basic,3,64,1.0,95.0,Good,Yes,8800
+L00562,Vertex,Vertex Nano,Budget,Basic,4,64,2.1,86.0,like new,Yes,4500
+L00433,Nova,Nova A,Budget,Basic,4,64,1.3,97.0,Like New,Yes,11400
+L00442,Nova,Nova A,Budget,Basic,4,128,3.9,87.0,Good,Yes,5800
+L00706,Orbit,Orbit 9,Mid-range,Fast,4,256,2.7,96.0,Fair,Yes,16300
+L02400,Orbit,Orbit 7,Mid-range,Fast,4,128,1.2,96.0,Good,Yes,19200
+L02468,Nova,Nova Ultra,Premium,Pro,8,512,2.6,84.0,Like New,No,85300
+L02071,Nova,Nova A,Budget,Basic,3,128,1.6,94.0,Like New,Yes,13600
+L00405,Orbit,Orbit 7,Mid-range,Fast,8,64,0.9,93.0,Like New,Yes,20000
+L01040,Vertex,Vertex Nano,Budget,Basic,6,64,4.2,91.0,Good,No,2100
+L00673,Nova,Nova A,Budget,Basic,4,128,2.5,87.0,Fair,Yes,7300
+L02535,Nova,Nova A,Budget,Fast,3,128,5.3,76.0,Fair,No,3400
+L00054,Apex,Apex One,Premium,Pro,12,256,3.2,88.0,Fair,No,52500
+L00159,Nova,Nova A,Budget,Basic,6,64,1.1,96.0,Fair,Yes,10300
+L01436,Apex,Apex One,Premium,Pro,8,128,2.9,93.0,Poor,Yes,39200
+L01604,Zenith,Zenith Z,Premium,Fast,8,128,4.9,84.0,Good,No,21000
+L00793,Apex,Apex Air,Mid-range,Fast,8,128,0.9,92.0,Good,No,57600
+L01345,Orbit,Orbit Lite,Budget,Basic,3,128,5.3,,Fair ,Yes,2500
+L02030,Pulse,Pulse Neo,Budget,Fast,4,64,4.2,79.0,Good,Yes,3700
+L02375,Pulse,Pulse Max,Mid-range,Pro,6,128,2.8,78.0,Good,Yes,14800
+L02160,Zenith,Zenith Z,Premium,Pro,8,256,3.4,85.0,Fair,Yes,32400
+L00226,Pulse,Pulse X,Mid-range,Fast,6,128,2.1,89.0,Poor,No,8600
+L02120,Vertex,Vertex Go,Budget,Fast,4,64,1.7,95.0,Good,No,4800
+L01931,Apex,Apex One Max,Premium,Pro,8,128,4.8,72.0,Good,No,36000
+L02547,Nova,Nova Edge,Mid-range,Pro,6,64,2.3,94.0,Like New,Yes,25700
+L00345,Vertex,Vertex Go,Budget,Basic,4,64,4.3,84.0,Fair,Yes,2200
+L00863,Orbit,Orbit 9,Mid-range,Fast,8,128,2.0,88.0, Fair,No,17500
+L00027,Nova,Nova Ultra,Premium,Pro,12,512,2.3,81.0,Fair,No,67500
+L01665,Pulse,Pulse Max,Mid-range,Fast,4,64,2.0,85.0,Like New,No,15600
+L00564,Pulse,Pulse Neo,Budget,Basic,4,128,4.4,78.0,Poor,No,2400
+L01935,Orbit,Orbit 7,Mid-range,Fast,8,128,4.0,89.0,Fair,Yes,7700
+L01572,Orbit,Orbit Lite,Budget,Basic,6,128,1.7,86.0,Like New,Yes,7700
+L01182,Nova,Nova Edge,Mid-range,Fast,4,128,3.8,83.0,GOOD,No,14400
+L01588,Zenith,Zenith Flip,Premium,Pro,6,256,4.9,77.0,Fair,Yes,26200
+L02239,Vertex,Vertex Nano,Budget,Basic,6,128,1.8,94.0,Fair,Yes,4000
+L01536,Orbit,Orbit 7,Mid-range,Fast,6,256,3.7,84.0,Fair,No,8300
+L00108,Apex,Apex Go,Budget,Basic,3,128,1.9,88.0,Fair,No,20900
+L01283,Orbit,Orbit 7,Mid-range,Fast,8,128,1.0,100.0,Good,No,19600
+L00796,Orbit,Orbit 7,Mid-range,Fast,6,256,4.1,82.0,Good ,Yes,10100
+L01777,Nova,Nova Edge,Mid-range,Basic,8,256,2.3,93.0,Good,Yes,25400
+L00877,Nova,Nova S,Premium,Pro,8,256,4.9,80.0,Poor,Yes,17300
+L00221,Vertex,Vertex Nano,Budget,Basic,4,128,5.0,77.0,Poor,Yes,1300
+L01983,Orbit,Orbit 7,Mid-range,Basic,4,64,4.2,79.0,Fair,Yes,5600
+L00686,Nova,Nova A,Budget,Basic,3,128,4.9,79.0,Fair,No,3800
+L00927,Zenith,Zenith Z,Premium,Pro,8,256,2.6,89.0,Good,Yes,50900
+L00078,Vertex,Vertex Pro,Mid-range,Fast,8,256,2.4,87.0,Like New,Yes,18300
+L00943,Orbit,Orbit 9,Mid-range,Fast,6,128,2.2,93.0,Good,Yes,19800
+L00635,Orbit,Orbit 7,Mid-range,Fast,6,256,3.8,83.0,Poor,Yes,6800
+L01416,Zenith,Zenith Plus,Mid-range,Basic,6,128,5.0,69.0,Fair,No,7900
+L01820,Nova,Nova Edge,Mid-range,Fast,6,128,4.5,78.0,Poor,Yes,8800
+L02337,Orbit,Orbit Lite,Budget,Basic,3,64,3.6,90.0,Good,No,3900
+L01263,Pulse,Pulse Neo,Budget,Basic,4,64,1.6,99.0, Fair,Yes,6200
+L01863,Nova,Nova Edge,Mid-range,Fast,6,128,1.9,90.0,Fair,No,22800
+L00657,Nova,Nova Edge,Mid-range,Fast,8,64,2.0,99.0,Poor,Yes,16800
+L02053,Pulse,Pulse Neo,Budget,Basic,6,64,3.8,86.0,Fair,No,3600
+L01430,Nova,Nova Edge,Mid-range,Pro,4,64,0.9,100.0,Good,No,29300
+L01785,Pulse,Pulse X,Mid-range,Basic,8,128,1.0,95.0,Good,Yes,18500
+L02574,Nova,Nova S,Premium,Pro,8,512,1.9,91.0,Poor,Yes,40300
+L01910,Orbit,Orbit Lite,Budget,Fast,4,128,0.9,100.0,Fair,Yes,9600
+L01615,Orbit,Orbit 9,Mid-range,Basic,4,128,2.9,82.0,Like New,Yes,17000
+L02197,Apex,Apex One,Premium,Pro,8,256,2.6,83.0,Poor,Yes,38300
+L01216,Apex,Apex Go,Budget,Fast,4,128,5.3,78.0,Fair,Yes,8600
+L00020,Orbit,Orbit 7,Mid-range,Basic,6,256,3.1,86.0,Good,Yes,12600
+L01291,Zenith,Zenith Plus,Mid-range,Fast,8,256,4.7,77.0,Fair,Yes,11000
+L01385,Pulse,Pulse Neo,Budget,Basic,4,128,1.4,93.0,Like New,No,8300
+L01043,Pulse,Pulse Neo,Budget,Basic,4,64,2.1,88.0,Fair,Yes,6000
+L01651,Nova,Nova A,Budget,Basic,4,64,4.1,84.0,Good,Yes,5100
+L01930,Vertex,Vertex Nano,Budget,Basic,3,64,0.7,93.0,Good,Yes,5600
+L01766,Zenith,Zenith Plus,Mid-range,Basic,4,128,0.7,96.0,Like New,Yes,35100
+L00837,Vertex,Vertex Pro,Mid-range,Fast,4,128,3.0,91.0,Fair,Yes,9400
+L01400,Orbit,Orbit 7,Mid-range,Fast,6,64,5.0,68.0,Good,Yes,5700
+L00802,Vertex,Vertex Go,Budget,Basic,4,128,5.5,71.0,FAIR,No,1500
+L00699,Nova,Nova A,Budget,Basic,6,128,1.8,92.0,Like New,Yes,11600
+L02511,Apex,Apex One,Premium,Fast,12,256,2.5,91.0,Poor,Yes,43900
+L00203,Orbit,Orbit Lite,Budget,Basic,4,128,3.1,86.0,Good,Yes,5400
+L02427,Apex,Apex One Max,Premium,Pro,8,128,1.5,99.0,Fair,No,88900
+L01864,Nova,Nova S,Premium,Pro,12,128,3.5,75.0,Good,No,31600
+L00029,Vertex,Vertex Pro,Mid-range,Fast,8,128,4.1,84.0,Poor,Yes,6000
+L01607,Apex,Apex One Max,Premium,Pro,8,256,0.8,92.0,Like New,Yes,157600
+L00997,Pulse,Pulse Neo,Budget,Basic,3,128,5.4,76.0,Good,Yes,2900
+L00864,Vertex,Vertex Go,Budget,Basic,4,64,1.4,95.0,Good,Yes,5700
+L00427,Nova,Nova S,Premium,Pro,6,128,3.2,91.0,Good,Yes,33300
+L02285,Nova,Nova Edge,Mid-range,Fast,6,256,2.5,90.0,Good,Yes,24600
+L00423,Apex,Apex Go,Budget,Fast,3,64,5.4,77.0,Poor,Yes,5300
+L01629,Nova,Nova Edge,Mid-range,Pro,6,128,1.4,93.0,Good,No,30900
+L00313,Orbit,Orbit 9,Mid-range,Pro,4,128,2.6,84.0,Fair,No,14900
+L00170,Nova,Nova A,Budget,Basic,6,64,3.2,77.0,Good,Yes,6500
+L01825,Apex,Apex One Max,Premium,Pro,12,256,4.8,79.0,Good,No,41800
+L02180,Pulse,Pulse X,Mid-range,Fast,4,128,1.4,91.0,Fair,Yes,14100
+L01882,Orbit,Orbit Lite,Budget,Basic,6,64,5.0,86.0,Good,Yes,3100
+L01956,Apex,Apex Air,Mid-range,Fast,8,128,3.9,87.0,Fair,No,22000
+L02103,Pulse,Pulse X,Mid-range,Basic,6,256,5.2,77.0,Poor,Yes,4500
+L01622,Apex,Apex Go,Budget,Basic,6,64,4.1,79.0,Fair,No,9600
+L01509,Pulse,Pulse X,Mid-range,Pro,8,256,2.8,81.0,Like New,Yes,16000
+L00938,Pulse,Pulse Neo,Budget,Basic,3,128,5.5,73.0,Good,Yes,2700
+L00523,Orbit,Orbit 9,Mid-range,Fast,6,128,0.6,92.0,Like New,No,32500
+L02532,Vertex,Vertex Nano,Budget,Fast,4,64,1.2,100.0,Like New,Yes,6100
+L00270,Nova,Nova A,Budget,Basic,6,64,3.3,84.0,Fair,Yes,5000
+L00010,Orbit,Orbit Lite,Budget,Basic,6,128,2.9,87.0,Good,Yes,5500
+L00171,Orbit,Orbit 7,Mid-range,Fast,8,64,5.2,75.0,Good,Yes,6100
+L01571,Orbit,Orbit 9,Mid-range,Fast,6,256,1.5,93.0,Fair,Yes,21800
+L01559,Vertex,Vertex Pro,Mid-range,Fast,8,256,4.8,84.0,Fair,Yes,7600
+L02563,Orbit,Orbit 9,Mid-range,Fast,4,128,3.4,88.0,Good,No,14200
+L00868,Pulse,Pulse Neo,Budget,Basic,3,128,2.0,98.0,Like New,Yes,8600
+L01846,Pulse,Pulse Neo,Budget,Basic,3,64,3.5,85.0,Good,No,4400
+L00866,Pulse,Pulse X,Mid-range,Fast,6,64,2.3,86.0,Like New,No,13800
+L00717,Vertex,Vertex Pro,Mid-range,Fast,6,128,2.9,84.0,Poor,No,7900
+L01963,Apex,Apex Air,Mid-range,Basic,8,128,3.9,82.0,Good,Yes,24900
+L02395,Orbit,Orbit 7,Mid-range,Fast,8,128,3.1,82.0,Fair,Yes,9800
+L01126,Apex,Apex Go,Budget,Basic,3,128,4.9,77.0,Fair,Yes,8900
+L00637,Vertex,Vertex Nano,Budget,Basic,4,128,4.3,,Fair,Yes,2100
+L02196,Pulse,Pulse Max,Mid-range,Fast,4,128,2.1,96.0,Fair,Yes,15600
+L02156,Nova,Nova A,Budget,Fast,6,64,2.5,98.0,Good,Yes,8800
+L01412,Nova,Nova Edge,Mid-range,Pro,8,128,3.9,78.0,Good,Yes,18100
+L00629,Orbit,Orbit 7,Mid-range,Pro,4,128,1.9,81.0,Good,Yes,15300
+L02006,Apex,Apex One Max,Premium,Pro,12,128,4.1,77.0,Fair,Yes,42600
+L01422,Orbit,Orbit 7,Mid-range,Fast,8,128,4.3,86.0,Poor,No,5100
+L00036,Apex,Apex Go,Budget,Basic,6,64,2.9,82.0,Like New,Yes,19100
+L00227,Orbit,Orbit 7,Mid-range,Fast,6,256,4.9,79.0,Fair ,No,6600
+L02058,Orbit,Orbit 7,Mid-range,Fast,6,256,1.6,92.0,Good,Yes,19000
+L00333,Zenith,Zenith Z,Premium,Pro,8,512,1.6,86.0,Good,Yes,64400
+L02565,Vertex,Vertex Nano,Budget,Basic,6,64,3.3,82.0,Good,Yes,2700
+L00998,Vertex,Vertex Nano,Budget,Basic,4,128,4.8,,Poor,Yes,1300
+L01460,Zenith,Zenith Plus,Mid-range,Pro,4,64,4.3,80.0,Like New,No,11000
+L00807,Nova,Nova A,Budget,Basic,4,128,1.4,89.0,Good,No,11200
+L01701,Pulse,Pulse Max,Mid-range,Pro,8,128,0.8,99.0,Good,Yes,29100
+L02140,Pulse,Pulse Neo,Budget,Basic,4,128,0.7,100.0,Good,No,10000
+L01078,Vertex,Vertex Pro,Mid-range,Fast,6,64,3.1,90.0,Good,No,10500
+L01099,Nova,Nova Edge,Mid-range,Fast,6,128,0.6,99.0,Good,Yes,37800
+L02498,Pulse,Pulse Neo,Budget,Basic,4,64,3.0,81.0,Fair,No,3900
+L00940,Vertex,Vertex Go,Budget,Basic,6,128,1.8,90.0,Poor,No,3500
+L02459,Nova,Nova Edge,Mid-range,Pro,4,128,5.2,77.0,Fair,Yes,10300
+L00551,Vertex,Vertex Go,Budget,Basic,3,64,4.8,76.0,FAIR,Yes,1800
+L00222,Orbit,Orbit 9,Mid-range,Fast,6,128,3.1,83.0,Good,No,13300
+L00295,Vertex,Vertex Go,Budget,Fast,4,128,5.4,76.0,Good,No,2200
+L00021,Vertex,Vertex Nano,Budget,Fast,4,64,1.8,96.0,Good,Yes,4700
+L00871,Apex,Apex Go,Budget,Basic,6,64,4.3,82.0,Good,No,11000
+L01562,Orbit,Orbit 7,Mid-range,Fast,8,128,2.9,88.0,Poor,Yes,8900
+L00369,Pulse,Pulse Max,Mid-range,Fast,4,256,1.1,91.0,Like New,Yes,27100
+L00701,Vertex,Vertex Pro,Mid-range,Fast,6,128,2.2,90.0,Fair,Yes,13000
+L01555,Nova,Nova A,Budget,Basic,3,128,2.1,97.0,Good,Yes,10200
+L02394,Orbit,Orbit Lite,Budget,Basic,3,64,3.5,82.0,Good,Yes,3800
+L01914,Zenith,Zenith Z,Premium,Pro,12,128,5.4,75.0,Good,Yes,18600
+L02571,Zenith,Zenith Plus,Mid-range,Basic,4,128,2.0,96.0,Like New,No,23200
+L01295,Zenith,Zenith Plus,Mid-range,Fast,4,64,4.6,87.0,Good,Yes,10200
+L02125,Apex,Apex Go,Budget,Basic,4,64,0.5,99.0,Good,Yes,31700
+L02208,Nova,Nova Edge,Mid-range,Pro,8,128,3.9,80.0,Good,Yes,17400
+L00803,Nova,Nova Ultra,Premium,Pro,8,128,3.1,87.0,Poor,Yes,34200
+L01122,Vertex,Vertex Go,Budget,Fast,4,64,2.0,96.0,Like New,Yes,5500
+L02537,Nova,Nova Edge,Mid-range,Fast,6,256,2.5,85.0,Good,Yes,25000
+L00376,Zenith,Zenith Z,Premium,Pro,12,512,1.2,97.0,Good,Yes,83400
+L00881,Nova,Nova A,Budget,Basic,4,64,0.5,95.0,Like New,No,13700
+L00532,Pulse,Pulse X,Mid-range,Fast,6,256,4.5,84.0,Poor,No,5200
+L01472,Vertex,Vertex Go,Budget,Basic,4,64,4.2,71.0,Fair,Yes,2000
+L01049,Orbit,Orbit 7,Mid-range,Fast,6,128,2.8,84.0,Fair,No,10700
+L02364,Nova,Nova A,Budget,Basic,4,128,4.4,80.0,Fair,Yes,4500
+L00318,Apex,Apex One,Premium,Pro,12,256,2.4,92.0,Good,Yes,78000
+L00762,Zenith,Zenith Plus,Mid-range,Fast,6,128,2.1,91.0,Fair,No,18500
+L02591,Nova,Nova S,Premium,Fast,8,256,1.8,94.0,Fair,No,45700
+L01191,Nova,Nova Ultra,Premium,Pro,8,128,2.6,90.0,Fair,Yes,55800
+L00811,Orbit,Orbit 7,Mid-range,Fast,4,256,0.8,93.0,Like New,Yes,25000
+L02068,Zenith,Zenith Flip,Premium,Pro,12,128,0.9,100.0,Good,Yes,102900
+L02569,Orbit,Orbit Lite,Budget,Basic,4,64,2.1,95.0,Good,Yes,6600
+L01659,Pulse,Pulse X,Mid-range,Fast,4,128,0.6,95.0,Like New,Yes,22500
+L01950,Vertex,Vertex Nano,Budget,Basic,4,128,5.4,74.0,Good,Yes,1700
+L00692,Vertex,Vertex Pro,Mid-range,Pro,4,128,5.4,77.0, Fair,No,5500
+L02578,Pulse,Pulse Neo,Budget,Basic,4,128,3.0,87.0,Like New,No,6600
+L01804,Vertex,Vertex Go,Budget,Basic,3,64,0.9,100.0,Like New,No,7700
+L00514,Orbit,Orbit 9,Mid-range,Pro,6,128,2.3,91.0,Fair,Yes,19000
+L01807,Vertex,Vertex Pro,Mid-range,Fast,6,128,1.2,92.0, Good,No,18900
+L00973,Pulse,Pulse Neo,Budget,Basic,3,128,3.4,83.0,Good,No,4400
+L02531,Pulse,Pulse Max,Mid-range,Basic,4,128,4.1,86.0,Fair,Yes,8000
+L02167,Nova,Nova Edge,Mid-range,Pro,6,128,5.0,74.0,Fair,Yes,10500
+L01193,Nova,Nova A,Budget,Fast,3,64,1.5,94.0,Good,No,10900
+L00467,Nova,Nova A,Budget,Basic,6,128,5.3,,Fair,Yes,3200
+L02534,Apex,Apex Air,Mid-range,Fast,6,128,4.1,86.0,Good,Yes,24700
+L00290,Zenith,Zenith Z,Premium,Pro,8,256,3.8,89.0,Poor,No,22700
+L00004,Apex,Apex One,Premium,Pro,8,512,5.4,74.0,Fair,No,286000
+L02434,Zenith,Zenith Flip,Premium,Pro,6,512,1.2,100.0,Good,Yes,99400
+L02308,Vertex,Vertex Pro,Mid-range,Fast,8,64,0.8,94.0,Good,Yes,19900
+L00752,Zenith,Zenith Flip,Premium,Pro,8,256,4.0,83.0,Good,Yes,44100
+L01408,Nova,Nova Edge,Mid-range,Fast,8,256,2.4,82.0,Good,No,24100
+L00057,Nova,Nova A,Budget,Fast,3,64,4.4,84.0,Good,No,4800
+L02550,Apex,Apex One Max,Premium,Pro,6,128,2.4,87.0,Fair,Yes,68700
+L01190,Vertex,Vertex Go,Budget,Basic,6,64,4.7,84.0,Poor,No,1600
+L01992,Nova,Nova Edge,Mid-range,Fast,8,256,3.2,88.0,Good,No,21800
+L02187,Zenith,Zenith Plus,Mid-range,Basic,8,256,3.0,85.0,Good,No,18600
+L00321,Apex,Apex One Max,Premium,Fast,12,128,2.9,89.0,Good,Yes,62600
+L01975,Apex,Apex One,Premium,Fast,12,128,2.4,90.0,Good,Yes,62500
+L00916,Zenith,Zenith Z,Premium,Pro,6,512,2.0,99.0,Good,Yes,65000
+L01511,Apex,Apex One Max,Premium,Pro,12,256,1.5,93.0,Like New,Yes,121200
+L01375,Zenith,Zenith Flip,Premium,Fast,8,256,3.0,91.0,Poor,No,31800
+L00016,Pulse,Pulse Neo,Budget,Basic,4,128,4.0,83.0,Fair,Yes,3500
+L01720,Nova,Nova Edge,Mid-range,Fast,6,64,2.4,,Like New,Yes,23400
+L01810,Nova,Nova S,Premium,Pro,8,128,0.6,95.0,Good,Yes,68800
+L00763,Apex,Apex One Max,Premium,Fast,8,512,3.5,85.0,Fair,Yes,54200
+L00930,Pulse,Pulse X,Mid-range,Fast,6,64,3.4,77.0,Poor,No,5400
+L02165,Pulse,Pulse Neo,Budget,Fast,6,64,4.3,90.0,Fair,Yes,3700
+L02539,Nova,Nova S,Premium,Pro,12,256,2.8,90.0,good,Yes,48400
+L00854,Zenith,Zenith Plus,Mid-range,Pro,6,64,3.8,84.0,Poor,Yes,9700
+L02041,Orbit,Orbit Lite,Budget,Basic,6,64,3.3,93.0,Fair,No,3900
+L01662,Pulse,Pulse X,Mid-range,Fast,6,128,3.2,85.0,Fair,Yes,8900
+L00592,Zenith,Zenith Plus,Mid-range,Fast,6,256,3.9,77.0,Good,Yes,15000
+L01690,Nova,Nova Edge,Mid-range,Fast,6,128,0.7,98.0,Like New,No,39100
+L00912,Orbit,Orbit 7,Mid-range,Pro,4,128,4.8,76.0,Fair,Yes,6200
+L01803,Zenith,Zenith Flip,Premium,Pro,8,128,3.2,,Good,Yes,49300
+L01715,Apex,Apex One,Premium,Pro,8,256,4.1,84.0,Fair,No,37200
+L01044,Vertex,Vertex Go,Budget,Basic,3,64,1.9,90.0,Fair,Yes,4000
+L02561,Apex,Apex Go,Budget,Basic,3,64,1.6,90.0,Good,Yes,23300
+L01358,Apex,Apex Air,Mid-range,Fast,4,128,4.1,77.0,Poor,Yes,15200
+L00176,Orbit,Orbit Lite,Budget,Fast,3,64,2.2,94.0,Like New,No,7300
+L00065,Pulse,Pulse Neo,Budget,Basic,6,64,0.9,96.0,Like New,Yes,10400
+L00924,Pulse,Pulse X,Mid-range,Pro,6,128,2.4,96.0,Like New,Yes,16700
+L00882,Vertex,Vertex Nano,Budget,Basic,4,128,3.2,86.0,Fair,No,2600
+L00034,Vertex,Vertex Go,Budget,Basic,3,64,3.8,79.0,Fair,Yes,2600
+L01505,Vertex,Vertex Pro,Mid-range,Pro,6,256,2.1,91.0,Fair,Yes,16300
+L00515,Orbit,Orbit 7,Mid-range,Fast,6,256,4.9,82.0,Good,Yes,7700
+L01438,Apex,Apex Go,Budget,Fast,4,128,3.1,82.0,Good,Yes,17900
+L02515,Nova,Nova Edge,Mid-range,Fast,4,128,0.7,95.0,Good,Yes,33500
+L02530,Orbit,Orbit 9,Mid-range,Fast,4,128,2.2,87.0,Like New,Yes,23100
+L02174,Nova,Nova Edge,Mid-range,Fast,6,64,4.6,69.0,Fair,Yes,10200
+L01272,Nova,Nova A,Budget,Fast,4,64,5.1,76.0,Poor,Yes,2800
+L00918,Apex,Apex One Max,Premium,Pro,12,256,0.6,93.0,Like New,No,154500
+L00845,Zenith,Zenith Z,Premium,Fast,12,256,3.5,80.0,Good,Yes,34100
+L01143,Apex,Apex Go,Budget,Basic,3,128,3.7,75.0,Good,No,13500
+L00887,Nova,Nova Edge,Mid-range,Fast,4,256,4.4,78.0,Good,Yes,13700
+L02237,Pulse,Pulse X,Mid-range,Fast,8,256,3.8,77.0,Good,Yes,10200
+L01395,Nova,Nova Edge,Mid-range,Fast,4,64,4.7,70.0,Good,No,10400
+L00775,Orbit,Orbit 7,Mid-range,Fast,4,128,5.3,72.0,Fair,Yes,5200
+L01319,Nova,Nova Edge,Mid-range,Fast,6,128,2.3,90.0,Like New,Yes,25800
+L01876,Vertex,Vertex Go,Budget,Basic,3,128,1.1,95.0,Good,No,6000
+L01097,Nova,Nova Ultra,Premium,Pro,8,256,3.9,80.0,Fair,Yes,41200
+L02162,Orbit,Orbit 7,Mid-range,Pro,6,256,4.8,78.0,Good,Yes,8300
+L00639,Pulse,Pulse Neo,Budget,Fast,3,128,2.4,94.0,Good,No,6500
+L02076,Orbit,Orbit 7,Mid-range,Fast,6,128,1.9,93.0,Good,Yes,16400
+L01451,Apex,Apex Go,Budget,Basic,4,64,2.7,85.0,Fair,Yes,14300
+L02082,Pulse,Pulse X,Mid-range,Pro,8,128,1.1,100.0,Good,No,21400
+L00474,Zenith,Zenith Plus,Mid-range,Basic,8,128,3.5,74.0,Good,Yes,14500
+L02572,Orbit,Orbit Lite,Budget,Fast,4,128,1.8,95.0,Good,Yes,6900
+L01142,Zenith,Zenith Flip,Premium,Pro,6,512,5.0,79.0,Fair,Yes,29700
+L00546,Nova,Nova Edge,Mid-range,Fast,8,64,5.3,72.0,Good,No,8800
+L00878,Vertex,Vertex Go,Budget,Basic,4,64,3.3,90.0,Poor,Yes,2200
+L01027,Vertex,Vertex Nano,Budget,Basic,3,64,4.3,82.0,Good,Yes,2200
+L02336,Vertex,Vertex Nano,Budget,Basic,3,128,5.0,70.0,Fair,Yes,1600
+L01801,Nova,Nova S,Premium,Pro,8,512,5.4,67.0,Good,No,22700
+L01928,Vertex,Vertex Go,Budget,Basic,3,64,3.1,86.0,Like New,No,3900
+L00195,Pulse,Pulse X,Mid-range,Fast,6,128,1.5,92.0,Good,Yes,17700
+L00687,Apex,Apex Air,Mid-range,Fast,4,128,5.0,76.0,Fair,Yes,16500
+L01730,Apex,Apex One,Premium,Pro,12,256,1.4,93.0,Poor,Yes,61700
+L01524,Nova,Nova A,Budget,Basic,3,64,4.9,80.0,Fair,Yes,3400
+L00406,Zenith,Zenith Plus,Mid-range,Fast,8,256,3.6,89.0,Good,Yes,18900
+L02089,Nova,Nova Ultra,Premium,Pro,8,512,1.5,98.0,Good,Yes,99900
+L00044,Zenith,Zenith Plus,Mid-range,Fast,6,128,0.9,100.0,Good,No,31100
+L02485,Apex,Apex One Max,Premium,Pro,6,512,2.7,84.0,Fair,No,69300
+L01496,Pulse,Pulse X,Mid-range,Basic,8,128,4.4,,Good,Yes,7600
+L01246,Orbit,Orbit Lite,Budget,Basic,4,64,5.0,76.0,Poor,No,1500
+L00471,Vertex,Vertex Go,Budget,Basic,3,128,5.0,75.0,Fair,No,1900
+L01326,Pulse,Pulse Neo,Budget,Basic,3,64,1.6,87.0,Poor,Yes,4400
+L02163,Apex,Apex One Max,Premium,Pro,12,128,2.1,,Poor,No,52700
+L01050,Nova,Nova Ultra,Premium,Pro,8,128,3.1,86.0,Poor,Yes,32800
+L00136,Vertex,Vertex Go,Budget,Basic,4,64,4.6,80.0,Fair,No,1900
+L01518,Pulse,Pulse Max,Mid-range,Basic,6,64,2.5,92.0,Good,Yes,14800
+L02263,Orbit,Orbit 9,Mid-range,Fast,8,64,4.0,86.0,Fair,Yes,10500
+L02262,Pulse,Pulse Max,Mid-range,Fast,6,128,5.5,76.0,Good,Yes,6700
+L01809,Apex,Apex One,Premium,Pro,12,128,3.9,84.0,Poor,No,28800
+L02294,Nova,Nova Edge,Mid-range,Fast,6,256,3.0,83.0,Fair,Yes,17400
+L01514,Orbit,Orbit Lite,Budget,Basic,4,128,1.6,94.0,Good,Yes,7200
+L01287,Pulse,Pulse Neo,Budget,Basic,6,128,4.5,80.0,Good,No,4000
+L00892,Vertex,Vertex Go,Budget,Basic,4,128,3.5,93.0,Good,No,4000
+L01595,Zenith,Zenith Z,Premium,Pro,12,512,3.6,85.0,Good,Yes,44400
+L02222,Nova,Nova Ultra,Premium,Pro,12,256,0.9,95.0,Good,No,108500
+L01966,Zenith,Zenith Plus,Mid-range,Basic,6,128,2.0,91.0,Like New,No,25800
+L00511,Vertex,Vertex Nano,Budget,Basic,4,128,4.5,80.0,Poor,No,1400
+L01318,Orbit,Orbit Lite,Budget,Basic,4,128,1.0,88.0,Good,Yes,9000
+L00553,Nova,Nova Edge,Mid-range,Fast,4,64,0.7,98.0, Good,No,31400
+L01805,Orbit,Orbit Lite,Budget,Basic,3,64,1.2,92.0,Good,No,7200
+L00730,Orbit,Orbit 7,Mid-range,Pro,6,128,1.5,85.0,Good,Yes,18500
+L00712,Vertex,Vertex Go,Budget,Fast,4,64,2.1,93.0,Good,Yes,5100
+L02028,Apex,Apex One,Premium,Pro,8,256,2.9,90.0,Poor,No,37100
+L01687,Apex,Apex One Max,Premium,Pro,8,128,1.4,,Like New,Yes,113400
+L01300,Apex,Apex One Max,Premium,Pro,8,128,0.9,100.0,Like New,Yes,135600
+L01141,Vertex,Vertex Go,Budget,Basic,6,128,2.0,93.0,Good,No,5000
+L00351,Zenith,Zenith Flip,Premium,Pro,8,128,4.8,71.0,Like New,Yes,31400
+L01854,Zenith,Zenith Flip,Premium,Pro,8,256,2.9,89.0,Good,No,55500
+L00320,Nova,Nova Ultra,Premium,Pro,6,128,5.3,71.0,Fair,Yes,23100
+L02029,Apex,Apex One,Premium,Pro,8,256,3.5,81.0,like new,Yes,61100
+L01076,Zenith,Zenith Plus,Mid-range,Pro,8,128,3.6,92.0,Poor,No,11400
+L02344,Apex,Apex Air,Mid-range,Fast,4,64,4.0,,Good,No,20700
+L00594,Nova,Nova Edge,Mid-range,Fast,6,256,3.5,80.0,Fair,Yes,16000
+L01453,Zenith,Zenith Plus,Mid-range,Basic,4,256,4.4,84.0,Good,No,12600
+L00275,Pulse,Pulse X,Mid-range,Fast,8,128,4.3,80.0,Poor,No,5200
+L01997,Orbit,Orbit 7,Mid-range,Basic,8,128,1.9,88.0,Good,Yes,14000
+L01072,Vertex,Vertex Go,Budget,Fast,6,128,0.9,100.0,Good,Yes,8400
+L00083,Vertex,Vertex Go,Budget,Basic,3,128,5.2,71.0,Good,Yes,2200
+L01386,Apex,Apex One,Premium,Pro,8,128,3.5,89.0,Fair,Yes,42400
+L00349,Apex,Apex One,Premium,Pro,8,512,2.4,83.0,Good,No,65500
+L00364,Pulse,Pulse Max,Mid-range,Fast,6,128,4.8,78.0,Good,No,7900
+L00122,Apex,Apex Air,Mid-range,Pro,8,256,1.5,92.0,Good,Yes,63500
+L00191,Orbit,Orbit 7,Mid-range,Fast,6,64,1.2,88.0,Fair,Yes,12700
+L00225,Nova,Nova S,Premium,Pro,8,256,1.6,91.0,Good,No,57900
+L01640,Zenith,Zenith Plus,Mid-range,Fast,6,128,2.4,86.0,Fair,No,16400
+L00157,Nova,Nova Ultra,Premium,Pro,8,512,2.7,90.0,Fair,No,60900
+L00755,Apex,Apex Air,Mid-range,Fast,6,256,4.0,77.0,Poor,Yes,17900
+L00274,Nova,Nova A,Budget,Fast,6,128,1.7,94.0,Fair,Yes,9800
+L02183,Nova,Nova A,Budget,Fast,4,128,3.7,82.0,Fair,Yes,5400
+L00190,Zenith,Zenith Plus,Mid-range,Fast,6,64,2.7,90.0,Like New,Yes,21000
+L01755,Nova,Nova Edge,Mid-range,Fast,6,128,4.3,78.0,Good,No,13300
+L01158,Pulse,Pulse Neo,Budget,Fast,3,64,1.4,88.0,Like New,No,7800
+L02541,Pulse,Pulse X,Mid-range,Fast,6,128,4.3,77.0,Good,No,7900
+L01884,Nova,Nova Edge,Mid-range,Pro,6,128,2.4,88.0,Fair,No,20900
+L00955,Vertex,Vertex Go,Budget,Fast,4,64,2.2,98.0,Good,Yes,5300
+L00097,Pulse,Pulse Neo,Budget,Basic,6,64,5.0,78.0,Good,Yes,3200
+L00965,Orbit,Orbit 7,Mid-range,Fast,8,128,1.2,98.0,Like New,No,21400
+L00234,Pulse,Pulse Neo,Budget,Fast,4,128,2.9,85.0,Like New,No,5900
+L02559,Orbit,Orbit 7,Mid-range,Fast,6,64,5.4,71.0,Good,No,4600
+L01307,Apex,Apex Go,Budget,Basic,3,128,1.6,95.0,Poor,No,15800
+L00722,Nova,Nova A,Budget,Basic,6,64,5.0,83.0,Fair,Yes,3400
+L01309,Apex,Apex Go,Budget,Basic,4,128,3.4,91.0,Like New,Yes,18200
+L01209,Orbit,Orbit 7,Mid-range,Pro,8,128,1.3,88.0,Like New,No,20100
+L01743,Vertex,Vertex Go,Budget,Basic,4,64,4.4,80.0,Fair,Yes,2000
+L02588,Apex,Apex Air,Mid-range,Fast,4,128,4.5,83.0,Fair,Yes,17700
+L01856,Pulse,Pulse X,Mid-range,Fast,8,128,1.2,97.0,Good,No,20800
+L02487,Zenith,Zenith Z,Premium,Fast,8,128,3.7,82.0,Good,Yes,30100
+L01325,Orbit,Orbit 7,Mid-range,Fast,4,128,4.6,85.0,Good,Yes,7500
+L00263,Zenith,Zenith Plus,Mid-range,Fast,8,64,3.4,80.0, Good,Yes,13600
+L01034,Nova,Nova A,Budget,Basic,4,128,2.4,90.0,Like New,No,9400
+L02555,Apex,Apex Go,Budget,Basic,6,128,3.3,89.0,Fair,Yes,14500
+L01889,Zenith,Zenith Z,Premium,Pro,6,256,2.5,94.0,Good,No,45500
+L01748,Apex,Apex Go,Budget,Basic,6,128,1.8,90.0,Fair,Yes,22400
+L02036,Nova,Nova S,Premium,Pro,12,256,3.8,82.0,Fair,No,32300
+L01958,Vertex,Vertex Go,Budget,Basic,6,128,1.6,87.0,Like New,Yes,6300
+L01892,Pulse,Pulse Neo,Budget,Basic,3,64,3.7,86.0,Fair,No,3500
+L01162,Vertex,Vertex Nano,Budget,Basic,4,128,4.4,74.0,Poor,Yes,1400
+L02423,Apex,Apex One,Premium,Pro,8,128,4.8,85.0,Good,No,32000
+L01084,Zenith,Zenith Z,Premium,Pro,12,512,0.9,100.0,Fair,No,75700
+L01225,Vertex,Vertex Pro,Mid-range,Basic,6,128,1.7,97.0,Like New,No,16100
+L01916,Apex,Apex Air,Mid-range,Basic,6,128,3.2,88.0,fair,Yes,27000
+L01742,Apex,Apex One Max,Premium,Pro,8,512,1.1,93.0,Good,No,131300
+L02459,Nova,Nova Edge,Mid-range,Pro,4,128,5.2,77.0,Fair,Yes,10300
+L01417,Apex,Apex Air,Mid-range,Fast,6,256,1.4,96.0,Fair,Yes,51500
+L01202,Apex,Apex Air,Mid-range,Basic,6,128,5.4,71.0,Poor,Yes,10200
+L01787,Pulse,Pulse X,Mid-range,Pro,8,256,2.6,84.0,Good,No,14800
+L00018,Orbit,Orbit 9,Mid-range,Fast,8,128,4.1,90.0,Good,No,11900
+L00524,Pulse,Pulse Max,Mid-range,Fast,6,64,2.1,94.0,Like New,Yes,20000
+L00012,Orbit,Orbit 9,Mid-range,Basic,6,128,3.4,96.0,Good,No,15300
+L00851,Zenith,Zenith Z,Premium,Pro,6,128,4.8,83.0,Poor,Yes,16200
+L01713,Apex,Apex Air,Mid-range,Fast,6,256,3.6,81.0,Fair,Yes,25500
+L01411,Orbit,Orbit Lite,Budget,Basic,4,64,2.3,93.0,Like New,No,6300
+L00120,Nova,Nova Ultra,Premium,Pro,8,128,3.7,75.0,Good,No,37900
+L00819,Nova,Nova A,Budget,Basic,4,128,5.4,82.0,Fair,Yes,3500
+L00709,Orbit,Orbit Lite,Budget,Basic,4,64,1.7,100.0,Good,No,6900
+L00692,Vertex,Vertex Pro,Mid-range,Pro,4,128,5.4,77.0, Fair,No,5500
+L01517,Orbit,Orbit 9,Mid-range,Pro,6,128,3.9,87.0,Good,No,13900
+L01506,Pulse,Pulse Max,Mid-range,Fast,6,128,2.3,87.0,Poor,Yes,10200
+L00453,Orbit,Orbit Lite,Budget,Basic,3,128,4.2,76.0,Poor,No,2100
+L01683,Pulse,Pulse Neo,Budget,Basic,6,64,5.1,77.0,Good,No,2900
+L01762,Zenith,Zenith Plus,Mid-range,Basic,4,128,5.3,74.0,Fair,Yes,7800
+L02417,Apex,Apex One Max,Premium,Pro,12,512,1.9,88.0,Good,No,108600
+L02250,Orbit,Orbit 7,Mid-range,Fast,8,128,2.4,82.0,Fair,No,10600
+L02215,Nova,Nova Edge,Mid-range,Fast,6,64,3.6,87.0,Good,Yes,16000
+L00140,Pulse,Pulse X,Mid-range,Basic,6,128,1.7,90.0,Fair,Yes,13700
+L00308,Nova,Nova A,Budget,Basic,3,64,4.9,84.0,Fair,Yes,3600
+L00853,Orbit,Orbit Lite,Budget,Basic,3,64,3.1,82.0,Fair,No,3500
+L01183,Apex,Apex One,Premium,Pro,6,128,5.4,71.0,Good,No,22100
+L01520,Zenith,Zenith Z,Premium,Pro,8,256,0.6,96.0,LIKE NEW,Yes,88800
+L02326,Apex,Apex One,Premium,Pro,8,128,5.4,85.0,Good,No,28800
+L00040,Nova,Nova S,Premium,Fast,6,128,4.5,75.0,Good,No,17800
+L02031,Nova,Nova A,Budget,Fast,4,128,4.8,85.0,Good,Yes,5300
+L01504,Zenith,Zenith Plus,Mid-range,Pro,8,256,3.4,84.0, Good,No,17700
+L00624,Nova,Nova A,Budget,Basic,3,128,4.4,76.0,Poor,Yes,3400
+L00899,Orbit,Orbit 7,Mid-range,Fast,6,128,0.9,100.0,Like New,Yes,25400
+L00496,Vertex,Vertex Go,Budget,Fast,6,64,2.9,87.0,Poor,No,2800
+L00302,Pulse,Pulse Max,Mid-range,Fast,6,128,3.1,86.0,Like New,Yes,13400
+L00542,Zenith,Zenith Plus,Mid-range,Fast,6,64,4.9,84.0,Fair,Yes,9000
+L01007,Nova,Nova Ultra,Premium,Pro,12,128,3.7,82.0,Good,No,45300
+L02118,Pulse,Pulse Max,Mid-range,Fast,6,64,2.9,79.0,Good,Yes,12200
+L01147,Pulse,Pulse Max,Mid-range,Basic,8,128,4.9,80.0,Poor,Yes,5200
+L01002,Apex,Apex One,Premium,Pro,8,512,4.6,80.0,Good,Yes,44400
+L00393,Pulse,Pulse Neo,Budget,Basic,6,64,3.2,76.0,Good,No,5200
+L01581,Pulse,Pulse Max,Mid-range,Fast,6,128,1.8,96.0,Good,Yes,20600
+L02297,Zenith,Zenith Plus,Mid-range,Fast,8,256,2.9,86.0,Good,Yes,20300
+L01425,Vertex,Vertex Nano,Budget,Basic,3,128,5.3,72.0,Fair,No,1500
+L01316,Apex,Apex One,Premium,Fast,8,128,1.8,89.0,Good,Yes,72200
+L02562,Vertex,Vertex Go,Budget,Basic,3,128,3.2,89.0,Fair,Yes,3200
+L02304,Pulse,Pulse X,Mid-range,Fast,6,128,4.7,72.0,good,Yes,6500
+L01839,Orbit,Orbit 7,Mid-range,Fast,8,128,0.9,100.0,Like New,Yes,26700
+L01446,Orbit,Orbit Lite,Budget,Basic,3,128,4.8,75.0,Good,No,2900
+L02161,Vertex,Vertex Pro,Mid-range,Basic,6,64,1.2,93.0,Like New,Yes,19100
+L01965,Pulse,Pulse Neo,Budget,Fast,6,64,1.9,98.0,Good,Yes,8100
+L01249,Vertex,Vertex Go,Budget,Fast,3,64,3.4,76.0,Like New,Yes,3200
+L01069,Orbit,Orbit Lite,Budget,Fast,3,64,2.0,85.0,Fair,Yes,5500
+L01982,Pulse,Pulse Neo,Budget,Basic,6,64,1.4,90.0,Like New,Yes,9100
+L00721,Nova,Nova S,Premium,Pro,8,512,3.2,81.0,Poor,No,25800
+L00934,Orbit,Orbit 9,Mid-range,Fast,4,256,3.0,85.0,Fair,Yes,14400
+L01538,Pulse,Pulse X,Mid-range,Fast,6,64,3.8,87.0,Good,Yes,8700
+L00608,Nova,Nova S,Premium,Pro,8,256,1.8,87.0,Like New,No,54000
+L01220,Nova,Nova Edge,Mid-range,Fast,4,128,1.8,96.0,Good,No,28400
+L02272,Zenith,Zenith Plus,Mid-range,Fast,8,64,2.5,89.0,Good,No,17500
+L02213,Orbit,Orbit 7,Mid-range,Fast,6,64,2.4,97.0,Good,Yes,13100
+L00064,Apex,Apex Air,Mid-range,Fast,6,64,5.4,68.0,Good,No,13700
+L02108,Nova,Nova A,Budget,Basic,4,64,5.2,67.0,Poor ,Yes,2500
+L00929,Nova,Nova Ultra,Premium,Fast,12,256,1.7,93.0,FAIR,No,68700
+L01857,Pulse,Pulse X,Mid-range,Basic,8,128,2.2,83.0,Good,No,12200
+L00279,Apex,Apex Go,Budget,Basic,3,128,4.8,78.0,Fair,No,9200
+L01769,Vertex,Vertex Go,Budget,Basic,4,64,1.8,87.0,Poor ,Yes,3300
+L01335,Apex,Apex Air,Mid-range,Fast,8,256,5.4,70.0,Fair,Yes,16100
+L02577,Zenith,Zenith Plus,Mid-range,Fast,4,128,3.0,81.0,Good,Yes,17400
+L01951,Apex,Apex Air,Mid-range,Pro,6,128,3.0,77.0,Fair,Yes,25800
+L01281,Apex,Apex One,Premium,Pro,8,512,1.0,95.0,Good,No,105900
+L02566,Apex,Apex One Max,Premium,Fast,12,256,4.1,86.0,Fair,Yes,48500
+L01289,Nova,Nova Edge,Mid-range,Fast,8,256,1.7,91.0,Fair,Yes,28500
+L01003,Apex,Apex One Max,Premium,Pro,8,128,4.1,83.0,Fair,Yes,42000
+L02184,Zenith,Zenith Z,Premium,Pro,8,256,5.0,79.0,Fair,Yes,20800
+L00438,Zenith,Zenith Plus,Mid-range,Fast,6,128,4.0,78.0,Good,Yes,13400
+L01688,Vertex,Vertex Pro,Mid-range,Fast,8,128,1.5,100.0,Good,No,16900
+L02170,Vertex,Vertex Go,Budget,Basic,4,64,4.8,,Fair,Yes,1800
+L01824,Apex,Apex Go,Budget,Basic,3,64,1.2,92.0,Good,Yes,24500
+L02340,Orbit,Orbit 9,Mid-range,Basic,6,256,5.2,76.0,Fair,Yes,7700
+L00319,Orbit,Orbit 7,Mid-range,Fast,4,128,4.1,80.0,Good,Yes,8500
+L01304,Nova,Nova S,Premium,Pro,8,512,1.7,93.0,Good,No,59300
+L01339,Vertex,Vertex Nano,Budget,Basic,3,128,2.9,84.0,Fair,Yes,3000
+L02280,Vertex,Vertex Nano,Budget,Basic,3,128,0.6,100.0,Good,No,6100
+L00894,Vertex,Vertex Pro,Mid-range,Fast,6,128,3.6,92.0,Fair,Yes,9700
+L01379,Vertex,Vertex Pro,Mid-range,Fast,4,64,1.1,98.0,Like New,No,18300
+L00850,Orbit,Orbit Lite,Budget,Basic,6,128,4.1,83.0,Fair,No,3400
+L02063,Nova,Nova A,Budget,Basic,6,64,5.1,79.0,Fair,No,3100
+L02443,Orbit,Orbit Lite,Budget,Basic,3,128,0.9,96.0,Good,Yes,8900
+L01870,Nova,Nova Edge,Mid-range,Pro,8,256,4.5,82.0,Poor,Yes,10000
+L00048,Apex,Apex One,Premium,Pro,12,128,2.6,78.0,Fair,Yes,46900
+L00455,Apex,Apex One,Premium,Pro,8,128,5.2,77.0,Good,Yes,28500
+L02458,Vertex,Vertex Go,Budget,Basic,6,128,2.9,86.0,Like New,Yes,4200
+L00518,Apex,Apex One,Premium,Pro,12,128,0.7,96.0,Fair,Yes,94000
+L00705,Pulse,Pulse Max,Mid-range,Fast,8,128,3.3,89.0,Like New,No,15100
+L00416,Zenith,Zenith Plus,Mid-range,Fast,8,256,2.6,83.0,Poor,No,13800
+L01442,Orbit,Orbit 7,Mid-range,Fast,8,256,3.5,88.0,Good,No,11000
+L01792,Apex,Apex Air,Mid-range,Fast,6,256,3.9,80.0,Good,Yes,27900
+L01464,Pulse,Pulse Neo,Budget,Basic,3,128,0.7,98.0,Like New,No,10600
+L02104,Pulse,Pulse X,Mid-range,Fast,4,64,2.2,83.0,Good,No,12100
+L01133,Pulse,Pulse Neo,Budget,Fast,6,128,2.9,95.0,Good,No,6600
+L01677,Nova,Nova A,Budget,Basic,6,64,0.6,100.0,Like New,No,12900
+L00127,Nova,Nova A,Budget,Basic,6,64,5.2,73.0,Good,No,3600
+L01060,Orbit,Orbit 7,Mid-range,Fast,8,64,5.1,75.0,Good,No,5400
+L00252,Vertex,Vertex Go,Budget,Basic,6,64,2.1,92.0,Poor,Yes,3200
+L01631,Vertex,Vertex Nano,Budget,Basic,4,128,3.1,89.0,Good,Yes,3500
+L01926,Orbit,Orbit Lite,Budget,Fast,4,64,2.3,95.0,Good,Yes,6300
+L02352,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.6,89.0,Good,Yes,28300
+L01813,Apex,Apex Go,Budget,Fast,6,64,3.0,84.0,Good,Yes,18000
+L02230,Orbit,Orbit 7,Mid-range,Basic,6,64,1.9,89.0,Like New,Yes,15400
+L00495,Nova,Nova S,Premium,Pro,8,128,4.7,73.0,Good,Yes,21300
+L02593,Apex,Apex Air,Mid-range,Pro,6,128,4.8,81.0,Good,No,19600
+L00443,Vertex,Vertex Pro,Mid-range,Fast,8,64,1.9,88.0,Fair,No,11900
+L00450,Pulse,Pulse X,Mid-range,Pro,6,128,5.4,77.0,Good,Yes,6900
+L01317,Apex,Apex One Max,Premium,Pro,8,128,1.7,92.0,Fair,Yes,84300
+L00404,Nova,Nova A,Budget,Basic,4,64,0.8,98.0,Good,Yes,12100
+L01284,Apex,Apex Go,Budget,Basic,6,64,2.8,87.0,Good,Yes,17600
+L02088,Apex,Apex One,Premium,Pro,8,512,5.0,71.0,Good,Yes,33700
+L01836,Vertex,Vertex Pro,Mid-range,Fast,8,128,0.8,98.0,Fair,Yes,18000
+L00239,Orbit,Orbit 9,Mid-range,Fast,6,64,3.3,88.0,Good,Yes,14200
+L00654,Vertex,Vertex Pro,Mid-range,Fast,8,256,2.7,91.0,Good,No,14700
+L02429,Pulse,Pulse Neo,Budget,Basic,6,64,2.0,97.0,Like New,Yes,8000
+L01660,Pulse,Pulse Neo,Budget,Basic,3,64,3.5,85.0,Poor,No,2800
+L00388,Pulse,Pulse X,Mid-range,Fast,6,128,2.3,96.0,Good,Yes,14300
+L01540,Orbit,Orbit 7,Mid-range,Pro,8,256,3.7,80.0,GOOD,Yes,11600
+L01553,Apex,Apex One,Premium,Pro,8,512,2.8,85.0,Good,No,73300
+L01079,Apex,Apex One Max,Premium,Pro,12,128,3.2,88.0,Like New,Yes,81900
+L02203,Orbit,Orbit 9,Mid-range,Fast,6,128,4.0,82.0,Poor,Yes,7300
+L00926,Zenith,Zenith Z,Premium,Pro,12,128,1.7,,Fair,Yes,52800
+L02149,Pulse,Pulse Max,Mid-range,Fast,8,256,3.3,82.0,Good,No,12000
+L00540,Nova,Nova A,Budget,Basic,6,128,3.7,78.0,Good,Yes,6100
+L00505,Vertex,Vertex Nano,Budget,Fast,3,128,0.8,98.0,Good,No,6200
+L02372,Vertex,Vertex Go,Budget,Basic,4,128,2.0,95.0,Good,Yes,5500
+L01008,Zenith,Zenith Plus,Mid-range,Fast,6,128,2.8,,good,Yes,19900
+L01700,Orbit,Orbit 9,Mid-range,Fast,8,64,5.5,76.0,Fair,No,6400
+L00413,Zenith,Zenith Z,Premium,Fast,12,256,0.8,89.0,Like New,No,72200
+L02381,Orbit,Orbit Lite,Budget,Basic,4,128,4.4,70.0,Fair,No,2600
+L01064,Pulse,Pulse Max,Mid-range,Fast,4,256,1.3,87.0,Poor,Yes,13500
+L00589,Zenith,Zenith Plus,Mid-range,Fast,6,256,3.9,75.0,Fair,No,12400
+L00155,Orbit,Orbit Lite,Budget,Basic,3,64,1.0,99.0,Like New,Yes,9700
+L01256,Apex,Apex One Max,Premium,Pro,8,256,2.8,85.0,Like New,Yes,86700
+L02112,Orbit,Orbit 7,Mid-range,Fast,4,64,2.6,89.0,Like New,Yes,13100
+L00509,Vertex,Vertex Go,Budget,Basic,4,64,2.0,88.0,Good,Yes,4500
+L00660,Orbit,Orbit 9,Mid-range,Pro,4,128,4.4,86.0,Good,No,13100
+L00922,Pulse,Pulse Neo,Budget,Basic,3,128,3.6,83.0,Fair,No,3700
+L01434,Apex,Apex One,Premium,Fast,6,256,3.0,84.0,Good,Yes,58500
+L01372,Vertex,Vertex Nano,Budget,Fast,4,64,3.9,75.0,Poor,No,1500
+L01525,Orbit,Orbit Lite,Budget,Basic,6,128,2.9,92.0,Good,Yes,5700
+L02581,Orbit,Orbit 9,Mid-range,Basic,8,128,2.9,87.0,Good,No,15900
+L01128,Vertex,Vertex Pro,Mid-range,Fast,6,128,0.7,89.0,Like New,No,22700
+L02105,Apex,Apex Go,Budget,Basic,4,128,4.5,81.0,Good,No,11300
+L02357,Pulse,Pulse X,Mid-range,Fast,6,128,2.2,83.0,Like New,Yes,16100
+L00995,Apex,Apex Air,Mid-range,Basic,4,128,4.1,87.0,Good ,Yes,23200
+L02097,Apex,Apex Go,Budget,Basic,4,64,1.5,89.0,Like New,Yes,28000
+L00357,Pulse,Pulse X,Mid-range,Fast,6,256,1.1,96.0,Fair,Yes,17100
+L00074,Apex,Apex One,Premium,Pro,12,512,4.7,73.0,Poor,Yes,25200
+L00135,Vertex,Vertex Nano,Budget,Basic,6,64,2.1,88.0,Like New,Yes,4500
+L00071,Pulse,Pulse Max,Mid-range,Fast,4,64,1.0,98.0,Good,Yes,21200
+L01405,Apex,Apex One Max,Premium,Pro,8,256,5.5,69.0,Fair,No,31100
+L01902,Nova,Nova S,Premium,Pro,8,256,4.0,85.0,Fair,No,26200
+L00591,Orbit,Orbit 7,Mid-range,Fast,6,128,3.3,86.0,Good,No,9700
+L01653,Vertex,Vertex Nano,Budget,Basic,4,64,0.5,100.0,Good,Yes,5600
+L00684,Nova,Nova S,Premium,Pro,8,128,2.2,87.0,Fair,Yes,39700
+L01414,Zenith,Zenith Plus,Mid-range,Fast,8,128,4.5,,Poor,No,6700
+L01727,Orbit,Orbit 7,Mid-range,Pro,4,128,2.2,91.0,Like New,No,16700
+L01476,Orbit,Orbit Lite,Budget,Basic,4,128,1.8,94.0,Good,Yes,7400
+L00942,Zenith,Zenith Flip,Premium,Pro,12,256,3.6,86.0,Good,Yes,49600
+L02274,Zenith,Zenith Plus,Mid-range,Pro,6,256,4.4,82.0,Poor,No,9500
+L02086,Orbit,Orbit 7,Mid-range,Pro,6,64,2.3,88.0,Good,Yes,12600
+L01753,Zenith,Zenith Plus,Mid-range,Fast,4,64,4.6,82.0,Good,No,10300
+L00174,Pulse,Pulse Max,Mid-range,Fast,6,128,5.2,78.0,Good,Yes,7500
+L00403,Zenith,Zenith Z,Premium,Fast,8,512,1.5,93.0,Like New,No,63600
+L00461,Vertex,Vertex Nano,Budget,Basic,6,128,5.5,77.0,Good,Yes,1900
+L02241,Vertex,Vertex Nano,Budget,Fast,6,64,3.8,80.0,Fair,No,2100
+L01063,Pulse,Pulse Neo,Budget,Basic,3,128,2.6,91.0,Fair,No,5500
+L00733,Apex,Apex Air,Mid-range,Fast,8,128,0.6,99.0,Like New,Yes,61000
+L01327,Pulse,Pulse Neo,Budget,Fast,3,128,1.8,86.0,Like New,Yes,9000
+L01938,Zenith,Zenith Plus,Mid-range,Fast,4,256,3.5,85.0,Good,Yes,19200
+L01129,Apex,Apex Go,Budget,Basic,6,128,2.6,89.0,Good,Yes,21700
+L01116,Orbit,Orbit 9,Mid-range,Fast,6,64,2.2,90.0,Fair,No,15500
+L02299,Apex,Apex Go,Budget,Basic,6,128,1.8,96.0,Fair,No,21000
+L02057,Zenith,Zenith Plus,Mid-range,Fast,6,256,2.2,86.0,Good,Yes,26000
+L01217,Orbit,Orbit 7,Mid-range,Pro,4,128,1.5,,Good,No,20400
+L01664,Pulse,Pulse X,Mid-range,Fast,6,128,1.9,97.0,Like New,No,15400
+L00328,Nova,Nova S,Premium,Pro,8,256,3.4,83.0,Fair,No,28300
+L01367,Pulse,Pulse Max,Mid-range,Pro,6,128,0.5,93.0,Like New,Yes,31700
+L01021,Zenith,Zenith Z,Premium,Pro,8,128,1.2,91.0, Good,Yes,56400
+L00704,Zenith,Zenith Z,Premium,Fast,6,128,1.8,96.0,Like New,Yes,54800
+L01897,Apex,Apex Go,Budget,Basic,4,64,1.4,97.0,Good,No,23600
+L02479,Pulse,Pulse X,Mid-range,Fast,4,64,2.1,84.0,Good,Yes,12400
+L00099,Apex,Apex Go,Budget,Basic,4,64,1.8,84.0,Good,Yes,22200
+L00375,Nova,Nova A,Budget,Basic,4,64,2.8,87.0,Good,Yes,6400
+L01452,Vertex,Vertex Pro,Mid-range,Pro,4,128,3.5,80.0,Good,Yes,10000
+L00585,Apex,Apex One Max,Premium,Pro,12,256,4.8,75.0,Good,No,47400
+L00666,Pulse,Pulse X,Mid-range,Pro,8,256,3.0,86.0,Good,No,12900
+L00187,Pulse,Pulse Neo,Budget,Basic,4,64,1.9,100.0,Like New,Yes,8400
+L01996,Apex,Apex Air,Mid-range,Fast,8,256,3.2,83.0,Fair,Yes,28400
+L00129,Nova,Nova A,Budget,Fast,6,64,5.0,76.0,Poor,No,2400
+L01401,Pulse,Pulse Max,Mid-range,Fast,4,256,3.0,87.0,Fair,Yes,12200
+L00402,Pulse,Pulse X,Mid-range,Fast,8,128,1.1,98.0,Good,No,21500
+L00767,Apex,Apex One Max,Premium,Pro,8,256,2.6,88.0,Fair,Yes,62200
+L02000,Nova,Nova Ultra,Premium,Pro,12,256,2.6,92.0,Like New,Yes,83300
+L01186,Apex,Apex One Max,Premium,Pro,6,256,0.6,95.0,Like New,Yes,142100
+L01439,Vertex,Vertex Nano,Budget,Basic,3,128,0.5,97.0,Good,Yes,5700
+L00109,Vertex,Vertex Nano,Budget,Fast,4,128,4.1,85.0,Poor,Yes,1700
+L01939,Nova,Nova Edge,Mid-range,Pro,6,256,1.5,98.0,Like New,Yes,33800
+L01359,Nova,Nova Edge,Mid-range,Fast,8,64,4.6,82.0,Good,No,10700
+L01899,Apex,Apex Go,Budget,Basic,3,64,1.1,100.0,Good,No,25900
+L01526,Vertex,Vertex Pro,Mid-range,Pro,4,64,4.7,73.0,Fair,No,5700
+L01927,Vertex,Vertex Go,Budget,Basic,4,64,5.3,85.0,Good,No,1900
+L01719,Pulse,Pulse Neo,Budget,Basic,4,64,0.7,100.0,Like New,Yes,10700
+L00080,Nova,Nova A,Budget,Basic,4,64,4.2,78.0,Fair,Yes,4300
+L01101,Pulse,Pulse Max,Mid-range,Fast,6,128,4.8,80.0,Good,Yes,9200
+L00602,Apex,Apex Air,Mid-range,Basic,8,64,2.1,89.0,Like New,No,40600
+L00662,Orbit,Orbit 7,Mid-range,Fast,6,128,4.1,81.0,Fair,Yes,7300
+L01990,Orbit,Orbit 7,Mid-range,Fast,6,128,0.9,91.0,Fair,Yes,19000
+L01515,Pulse,Pulse Max,Mid-range,Basic,8,256,1.6,91.0,Good,No,18800
+L00538,Vertex,Vertex Nano,Budget,Basic,6,128,2.7,81.0,Good,No,3800
+L00753,Apex,Apex One Max,Premium,Fast,12,256,1.5,90.0,Good,No,106500
+L00719,Pulse,Pulse Max,Mid-range,Fast,8,256,1.1,99.0,Good,No,24900
+L00597,Pulse,Pulse X,Mid-range,Fast,6,128,0.6,100.0,Good,No,22300
+L02367,Nova,Nova Edge,Mid-range,Pro,8,128,4.9,78.0,Good,No,13900
+L01905,Nova,Nova A,Budget,Basic,3,64,1.4,93.0,Like New,No,9900
+L00860,Vertex,Vertex Go,Budget,Basic,3,64,4.8,79.0,Fair,Yes,1700
+L02235,Orbit,Orbit Lite,Budget,Basic,6,64,0.7,95.0,Like New,Yes,10500
+L00626,Apex,Apex One Max,Premium,Pro,6,128,4.5,76.0,Good,Yes,42200
+L01617,Pulse,Pulse Max,Mid-range,Fast,6,128,3.1,93.0,Good,Yes,12100
+L02064,Zenith,Zenith Plus,Mid-range,Basic,6,128,2.1,91.0,Good,Yes,22100
+L02490,Orbit,Orbit Lite,Budget,Fast,4,64,2.1,93.0,Fair,Yes,6100
+L01171,Orbit,Orbit Lite,Budget,Fast,4,128,3.1,85.0,Like New,Yes,5900
+L00399,Vertex,Vertex Go,Budget,Basic,3,128,2.8,92.0,Good,Yes,4200
+L01973,Pulse,Pulse Neo,Budget,Fast,3,128,5.2,77.0,Fair,Yes,2700
+L02293,Apex,Apex Air,Mid-range,Fast,4,128,2.7,88.0,Good,No,33700
+L02200,Orbit,Orbit 7,Mid-range,Fast,8,128,4.2,85.0,Good,Yes,9100
+L02211,Pulse,Pulse Neo,Budget,Basic,4,128,0.6,87.0,Good,Yes,9500
+L02543,Nova,Nova Edge,Mid-range,Fast,8,256,4.4,76.0,Poor,Yes,9900
+L01605,Apex,Apex One Max,Premium,Pro,8,128,1.4,88.0,Good,Yes,110100
+L02347,Apex,Apex Go,Budget,Basic,3,64,3.2,89.0,Good,Yes,14500
+L01165,Apex,Apex One Max,Premium,Pro,8,256,1.6,88.0,Good ,No,96200
+L00764,Zenith,Zenith Plus,Mid-range,Fast,8,256,3.9,72.0,Good,Yes,15100
+L00401,Orbit,Orbit 7,Mid-range,Pro,6,256,3.2,78.0,Fair,No,10800
+L02233,Orbit,Orbit Lite,Budget,Basic,3,64,2.1,90.0,Good,No,5900
+L01145,Nova,Nova A,Budget,Basic,4,128,4.8,76.0,Poor,Yes,2900
+L00218,Zenith,Zenith Plus,Mid-range,Basic,8,64,3.0,90.0,Fair,Yes,13300
+L00134,Orbit,Orbit 7,Mid-range,Fast,8,128,2.1,82.0,Like New,No,15000
+L00116,Apex,Apex Go,Budget,Basic,4,64,1.1,91.0,Like New,No,28200
+L01616,Nova,Nova S,Premium,Pro,12,256,2.6,88.0,Good,No,43600
+L02311,Zenith,Zenith Plus,Mid-range,Fast,8,64,3.6,84.0,Fair,No,12700
+L01124,Apex,Apex Go,Budget,Basic,6,128,5.3,75.0,Good,Yes,8900
+L00075,Nova,Nova Edge,Mid-range,Fast,4,64,4.6,84.0,Fair,Yes,10000
+L01270,Nova,Nova Edge,Mid-range,Fast,8,64,1.9,88.0,Fair,Yes,21500
+L00772,Vertex,Vertex Pro,Mid-range,Fast,8,128,3.5,87.0,Good,Yes,11100
+L01998,Pulse,Pulse X,Mid-range,Fast,4,64,2.8,88.0,Good,No,10700
+L00549,Apex,Apex Air,Mid-range,Fast,6,256,4.9,83.0,Good,No,21100
+L00410,Zenith,Zenith Z,Premium,Pro,6,128,5.4,64.0,Good,No,15400
+L00269,Pulse,Pulse X,Mid-range,Fast,6,256,2.0,93.0,Like New,Yes,19500
+L01582,Apex,Apex Air,Mid-range,Pro,8,128,1.2,99.0,Good,Yes,62900
+L00459,Nova,Nova Edge,Mid-range,Fast,8,128,4.3,80.0,Fair,Yes,12600
+L01071,Orbit,Orbit 9,Mid-range,Fast,6,256,2.6,82.0,Good,No,16700
+L00268,Orbit,Orbit 7,Mid-range,Fast,8,256,2.1,84.0,Poor,Yes,11100
+L01029,Apex,Apex One,Premium,Fast,12,256,1.1,93.0,Like New,Yes,114900
+L01189,Nova,Nova Edge,Mid-range,Fast,6,128,1.8,94.0,Poor,No,17300
+L02385,Apex,Apex Air,Mid-range,Fast,6,128,5.2,67.0,Fair,Yes,14400
+L01274,Vertex,Vertex Go,Budget,Basic,6,64,0.9,97.0,Fair,No,5800
+L00667,Zenith,Zenith Plus,Mid-range,Fast,6,64,4.5,76.0,Good,Yes,9800
+L02178,Zenith,Zenith Plus,Mid-range,Fast,8,128,0.5,99.0,Good,No,36200
+L00715,Nova,Nova Ultra,Premium,Pro,6,256,4.1,79.0,Good,Yes,44900
+L02325,Pulse,Pulse X,Mid-range,Fast,8,64,5.5,74.0,Good,Yes,5300
+L00284,Nova,Nova A,Budget,Basic,4,128,1.8,88.0,Good,Yes,10300
+L00117,Orbit,Orbit 9,Mid-range,Fast,8,256,0.9,96.0,Like New,Yes,38400
+L01781,Apex,Apex Go,Budget,Fast,6,64,3.9,77.0,Fair,Yes,12100
+L02576,Nova,Nova Edge,Mid-range,Fast,4,128,2.6,90.0,Like New,No,23700
+L01297,Nova,Nova S,Premium,Fast,12,128,1.8,100.0,Poor,Yes,31000
+L02004,Pulse,Pulse Neo,Budget,Basic,4,64,2.7,85.0,Fair,Yes,4500
+L01853,Pulse,Pulse Neo,Budget,Basic,4,64,2.0,93.0,Like New,No,7800
+L00587,Nova,Nova S,Premium,Pro,8,128,2.5,89.0,Like New,Yes,47300
+L01306,Apex,Apex Air,Mid-range,Fast,4,128,1.5,89.0,Good,No,45000
+L01872,Apex,Apex One,Premium,Pro,12,256,4.0,82.0,Like New,Yes,54700
+L01962,Apex,Apex Air,Mid-range,Fast,8,64,4.4,78.0,Good,Yes,20600
+L00849,Apex,Apex One,Premium,Fast,8,512,1.1,100.0,Like New,Yes,113600
+L01356,Orbit,Orbit Lite,Budget,Basic,3,128,0.7,87.0,Good,Yes,8800
+L01198,Zenith,Zenith Z,Premium,Pro,12,128,4.5,82.0,Fair,Yes,21100
+L00842,Vertex,Vertex Nano,Budget,Basic,4,128,2.8,84.0,Good,Yes,3600
+L01508,Nova,Nova S,Premium,Pro,12,256,2.1,94.0,Good,No,55800
+L00653,Orbit,Orbit Lite,Budget,Basic,3,128,1.0,97.0,Fair,No,7100
+L01842,Vertex,Vertex Pro,Mid-range,Basic,6,128,3.5,90.0,Poor,Yes,6800
+L02219,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.4,,Fair,No,21500
+L02397,Orbit,Orbit 7,Mid-range,Fast,6,128,4.4,77.0,Good,Yes,7900
+L01751,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.4,100.0,Like New,Yes,34100
+L00783,Orbit,Orbit Lite,Budget,Basic,6,128,2.1,,Poor,No,4600
+L00111,Nova,Nova Edge,Mid-range,Fast,8,128,2.8,89.0,Fair,Yes,16700
+L01470,Orbit,Orbit Lite,Budget,Fast,3,64,2.5,98.0,Like New,No,6200
+L02408,Nova,Nova S,Premium,Pro,12,128,2.1,82.0,Good,Yes,45500
+L01564,Nova,Nova A,Budget,Fast,4,128,4.1,77.0,Like New,Yes,7200
+L00045,Vertex,Vertex Go,Budget,Basic,3,128,1.0,100.0,Good,No,7100
+L00033,Apex,Apex One Max,Premium,Fast,8,128,1.9,92.0,Like New,Yes,93300
+L02369,Pulse,Pulse Neo,Budget,Basic,4,64,0.7,97.0,Good,Yes,10700
+L02018,Apex,Apex One,Premium,Pro,12,128,1.1,93.0,Poor,No,59100
+L00009,Vertex,Vertex Nano,Budget,Basic,3,64,4.3,84.0,Good,Yes,2200
+L00209,Zenith,Zenith Flip,Premium,Fast,8,128,5.3,72.0,Poor,No,13900
+L01382,Nova,Nova Ultra,Premium,Pro,8,256,2.4,87.0,Good,Yes,67700
+L02305,Pulse,Pulse Neo,Budget,Basic,4,128,2.3,77.0,Like New,Yes,7200
+L02292,Apex,Apex One,Premium,Pro,12,512,0.6,94.0,Good,Yes,139700
+L02065,Nova,Nova S,Premium,Pro,8,128,5.3,64.0,good,No,14700
+L00307,Zenith,Zenith Plus,Mid-range,Fast,6,64,5.0,73.0,Fair,No,7000
+L00110,Apex,Apex Go,Budget,Fast,4,64,2.2,88.0,Fair,No,17400
+L01946,Apex,Apex One,Premium,Fast,12,128,3.3,82.0,Fair,Yes,37900
+L02473,Orbit,Orbit Lite,Budget,Basic,4,64,2.1,85.0,Good,No,5700
+L00204,Zenith,Zenith Plus,Mid-range,Pro,4,256,4.7,70.0,Fair,Yes,10900
+L00332,Nova,Nova A,Budget,Basic,4,128,5.1,81.0,Good,No,4000
+L01499,Vertex,Vertex Pro,Mid-range,Fast,8,64,2.4,94.0,Like New,Yes,14200
+L01393,Apex,Apex Go,Budget,Fast,4,128,5.4,78.0,Fair,Yes,8400
+L01121,Vertex,Vertex Nano,Budget,Basic,4,64,3.9,87.0,POOR,Yes,1500
+L01208,Nova,Nova Edge,Mid-range,Fast,8,64,2.6,84.0,Good,Yes,20900
+L00156,Orbit,Orbit Lite,Budget,Basic,3,128,2.8,88.0,Fair,Yes,4900
+L02015,Nova,Nova S,Premium,Pro,6,256,4.0,85.0,Good,No,30600
+L02115,Zenith,Zenith Plus,Mid-range,Pro,4,256,1.5,95.0,Like New,No,32400
+L00530,Orbit,Orbit Lite,Budget,Fast,6,128,3.7,84.0,Fair,No,3900
+L00665,Nova,Nova A,Budget,Basic,6,64,0.7,94.0,Good,No,12600
+L00848,Zenith,Zenith Flip,Premium,Pro,12,128,3.9,90.0,Good,No,42300
+L00281,Apex,Apex Go,Budget,Basic,3,64,2.1,90.0,Like New,Yes,23500
+L00939,Zenith,Zenith Flip,Premium,Pro,12,256,5.1,80.0,Poor,No,22500
+L00335,Orbit,Orbit 7,Mid-range,Fast,6,128,1.1,100.0,Like New,Yes,21200
+L01420,Apex,Apex One,Premium,Pro,6,128,2.1,91.0,Good,Yes,69300
+L01583,Nova,Nova S,Premium,Pro,6,256,5.3,76.0,Like New,Yes,24300
+L00237,Apex,Apex Go,Budget,Basic,4,64,1.1,96.0,fair,Yes,21800
+L01516,Nova,Nova S,Premium,Fast,12,128,1.4,98.0,Good,No,52000
+L01654,Orbit,Orbit Lite,Budget,Basic,3,128,3.4,84.0,poor,No,2900
+L01110,Nova,Nova Edge,Mid-range,Fast,4,64,1.5,88.0,Good,No,22600
+L00249,Vertex,Vertex Pro,Mid-range,Fast,6,64,1.9,90.0,Like New,Yes,15100
+L00411,Nova,Nova A,Budget,Basic,3,128,4.6,83.0,Good,Yes,5100
+L00235,Vertex,Vertex Nano,Budget,Basic,3,128,3.0,91.0,Fair,No,2700
+L02402,Vertex,Vertex Pro,Mid-range,Fast,6,128,4.0,81.0,Good,Yes,9100
+L01131,Nova,Nova A,Budget,Fast,6,128,2.8,86.0,Like New,Yes,10000
+L00183,Zenith,Zenith Z,Premium,Fast,8,256,4.6,81.0,Fair,Yes,21600
+L01195,Vertex,Vertex Pro,Mid-range,Pro,8,256,3.2,85.0,Good,Yes,14200
+L02273,Vertex,Vertex Nano,Budget,Basic,6,64,1.9,97.0,good,No,4400
+L00610,Zenith,Zenith Plus,Mid-range,Fast,8,128,2.2,93.0,Good,Yes,22600
+L02462,Pulse,Pulse X,Mid-range,Fast,4,64,0.6,95.0,Like New,Yes,22300
+L00365,Nova,Nova Edge,Mid-range,Fast,4,64,3.4,89.0,Good,Yes,15600
+L01238,Nova,Nova A,Budget,Basic,3,64,4.9,80.0,Good,No,3700
+L01463,Orbit,Orbit 7,Mid-range,Fast,6,128,5.3,77.0,Fair,Yes,5200
+L01475,Orbit,Orbit 9,Mid-range,Fast,8,128,3.0,91.0,Fair,Yes,14900
+L00005,Apex,Apex Go,Budget,Basic,4,64,1.1,98.0,Like New,No,31000
+L00201,Nova,Nova A,Budget,Basic,4,128,3.6,83.0,Fair,Yes,5100
+L02520,Pulse,Pulse Neo,Budget,Basic,6,128,1.8,86.0,Good,No,7700
+L00255,Pulse,Pulse Neo,Budget,Basic,3,128,0.9,96.0,Good,Yes,10400
+L00166,Orbit,Orbit 9,Mid-range,Fast,8,128,3.0,85.0,Like New,Yes,19600
+L00744,Nova,Nova Edge,Mid-range,Basic,8,256,5.0,74.0,Good,No,11500
+L01184,Vertex,Vertex Pro,Mid-range,Fast,6,128,1.1,100.0,Fair,Yes,17500
+L00694,Vertex,Vertex Pro,Mid-range,Fast,8,128,1.6,95.0,Fair,Yes,14100
+L00720,Orbit,Orbit 7,Mid-range,Fast,6,128,2.1,90.0,Fair,No,11900
+L00085,Zenith,Zenith Plus,Mid-range,Fast,8,128,4.6,82.0,Good,Yes,11900
+L00449,Orbit,Orbit 7,Mid-range,Fast,6,128,4.7,78.0,Good,Yes,8300
+L02095,Nova,Nova A,Budget,Basic,6,128,4.7,75.0,Good,Yes,4700
+L02166,Nova,Nova A,Budget,Basic,3,128,5.1,80.0,fair,Yes,3600
+L00205,Zenith,Zenith Flip,Premium,Pro,6,128,1.9,88.0,GOOD,Yes,61400
+L00434,Orbit,Orbit 9,Mid-range,Fast,4,256,3.2,93.0,Good,Yes,18000
+L02199,Vertex,Vertex Pro,Mid-range,Fast,4,256,3.8,82.0,Poor,No,6100
+L02266,Pulse,Pulse X,Mid-range,Fast,6,128,4.8,82.0,Good,Yes,7200
+L00740,Apex,Apex Air,Mid-range,Fast,6,64,2.5,87.0,Good,Yes,34500
+L02245,Nova,Nova Edge,Mid-range,Fast,6,256,0.9,99.0,Good,Yes,38600
+L01152,Apex,Apex One Max,Premium,Pro,8,256,1.1,97.0,Like New,No,128600
+L02128,Vertex,Vertex Nano,Budget,Fast,6,128,2.5,88.0,Good,No,3800
+L00240,Apex,Apex One Max,Premium,Pro,12,256,4.1,87.0,Fair,No,50100
+L00144,Pulse,Pulse Max,Mid-range,Fast,6,128,4.4,76.0,Fair,Yes,8600
+L00428,Orbit,Orbit 9,Mid-range,Fast,8,64,4.0,86.0,Poor,No,7700
+L00247,Apex,Apex One,Premium,Pro,6,512,1.4,98.0,Like New,No,107200
+L01566,Apex,Apex Go,Budget,Basic,4,128,4.5,75.0,Fair,Yes,10600
+L01714,Vertex,Vertex Go,Budget,Basic,4,64,4.5,75.0,Fair,Yes,1900
+L02341,Pulse,Pulse Neo,Budget,Fast,4,64,1.0,99.0,Good,No,9300
+L01025,Orbit,Orbit 7,Mid-range,Fast,6,128,1.6,95.0,Like New,Yes,19600
+L01625,Nova,Nova A,Budget,Fast,4,64,3.7,80.0,Good,Yes,6200
+L02084,Zenith,Zenith Z,Premium,Fast,12,256,5.0,73.0,Good,Yes,22600
+L01957,Nova,Nova A,Budget,Basic,3,128,3.4,83.0,Like New,Yes,7700
+L01343,Zenith,Zenith Plus,Mid-range,Fast,6,64,1.8,88.0,Good,Yes,21500
+L00352,Pulse,Pulse X,Mid-range,Fast,4,64,1.4,100.0,Fair,Yes,13400
+L00674,Vertex,Vertex Pro,Mid-range,Fast,4,128,1.5,100.0,Fair,Yes,14900
+L00700,Zenith,Zenith Z,Premium,Pro,8,128,3.1,86.0,Good,Yes,34500
+L02426,Pulse,Pulse Neo,Budget,Fast,4,128,3.3,87.0,Fair,No,4600
+L00577,Pulse,Pulse Neo,Budget,Basic,4,128,4.4,87.0,Good,Yes,4300
+L01096,Zenith,Zenith Flip,Premium,Pro,8,256,2.2,94.0,Good,No,69200
+L02526,Pulse,Pulse Neo,Budget,Basic,6,128,4.1,76.0,Poor,Yes,2600
+L00800,Zenith,Zenith Plus,Mid-range,Fast,6,64,4.2,78.0,Fair,Yes,10000
+L01089,Orbit,Orbit Lite,Budget,Basic,6,128,4.5,84.0,Good,No,3800
+L01081,Vertex,Vertex Go,Budget,Fast,6,64,0.6,96.0,Like New,No,7700
+L00537,Orbit,Orbit 7,Mid-range,Fast,6,256,2.2,85.0,Like New,Yes,16700
+L01212,Orbit,Orbit Lite,Budget,Basic,6,64,5.0,79.0,Poor,No,1900
+L00714,Pulse,Pulse Max,Mid-range,Fast,6,64,1.1,92.0,Like New,Yes,23100
+L01227,Pulse,Pulse Neo,Budget,Fast,3,128,4.6,76.0,GOOD,Yes,3700
+L00324,Nova,Nova A,Budget,Basic,4,64,0.7,98.0,Like New,Yes,12800
+L00933,Apex,Apex One,Premium,Pro,6,512,2.1,87.0,Like New,No,86000
+L02420,Apex,Apex Air,Mid-range,Fast,6,128,4.1,90.0,Good,No,25300
+L01726,Vertex,Vertex Nano,Budget,Basic,6,64,4.4,,Poor,No,1400
+L02278,Zenith,Zenith Z,Premium,Pro,8,512,5.2,69.0,Fair,Yes,21200
+L01127,Pulse,Pulse Neo,Budget,Basic,4,128,2.9,86.0,Like New,Yes,6700
+L00167,Nova,Nova Edge,Mid-range,Fast,6,128,2.4,88.0,Like New,Yes,23400
+L01035,Nova,Nova A,Budget,Basic,4,128,4.2,80.0,Poor,Yes,3400
+L01009,Vertex,Vertex Nano,Budget,Basic,4,128,5.4,69.0,Fair,Yes,1400
+L02130,Nova,Nova A,Budget,Basic,4,64,3.6,75.0,Good,Yes,5900
+L01725,Zenith,Zenith Plus,Mid-range,Fast,8,256,2.4,90.0,Poor,Yes,16200
+L01513,Pulse,Pulse X,Mid-range,Fast,6,128,1.8,93.0,Like New,No,17000
+L00070,Apex,Apex One,Premium,Fast,12,256,1.2,85.0,Like New,Yes,104500
+L00649,Pulse,Pulse Neo,Budget,Fast,4,128,4.9,86.0,Good,Yes,4000
+L00131,Vertex,Vertex Go,Budget,Basic,4,64,2.0,92.0,Good ,Yes,4700
+L00999,Vertex,Vertex Go,Budget,Fast,3,64,3.8,89.0,Good,Yes,3000
+L02034,Nova,Nova Edge,Mid-range,Fast,6,128,1.1,94.0,Like New,No,32800
+L02431,Apex,Apex Air,Mid-range,Fast,6,64,2.8,87.0,Like New,Yes,34500
+L02204,Orbit,Orbit Lite,Budget,Basic,4,64,4.8,84.0,Poor,Yes,1900
+L01959,Zenith,Zenith Plus,Mid-range,Fast,6,256,4.1,90.0,Poor,Yes,9200
+L02345,Nova,Nova Ultra,Premium,Fast,6,256,1.9,88.0,Like New,No,75200
+L02322,Zenith,Zenith Plus,Mid-range,Pro,6,64,4.5,80.0,Fair,No,10100
+L01778,Zenith,Zenith Plus,Mid-range,Fast,6,256,3.5,85.0,Good,Yes,16800
+L00102,Zenith,Zenith Plus,Mid-range,Fast,4,128,0.6,100.0,Like New ,Yes,37600
+L01758,Apex,Apex One,Premium,Pro,6,128,1.6,96.0,Fair,Yes,65600
+L00306,Pulse,Pulse X,Mid-range,Fast,6,128,2.6,96.0,Good,Yes,14200
+L00212,Apex,Apex Air,Mid-range,Fast,8,128,3.1,86.0,Good,No,31500
+L02091,Orbit,Orbit 9,Mid-range,Fast,4,128,3.9,86.0,Like New,Yes,13800
+L00028,Pulse,Pulse Max,Mid-range,Basic,8,128,5.0,82.0,Good,No,7900
+L00769,Orbit,Orbit 7,Mid-range,Pro,4,128,5.3,69.0,Good,Yes,6400
+L01964,Nova,Nova A,Budget,Fast,3,64,0.9,98.0,Like New,Yes,13100
+L00873,Orbit,Orbit Lite,Budget,Basic,6,128,3.2,83.0,Good,No,4600
+L00536,Apex,Apex Air,Mid-range,Basic,8,128,5.5,76.0,Poor,Yes,10400
+L01351,Zenith,Zenith Plus,Mid-range,Fast,4,128,1.8,95.0,Good,Yes,25600
+L01680,Nova,Nova Edge,Mid-range,Fast,8,64,1.8,85.0,Good,No,24900
+L00698,Zenith,Zenith Plus,Mid-range,Basic,6,64,3.7,84.0,Poor,No,7900
+L00628,Pulse,Pulse X,Mid-range,Basic,8,256,4.3,87.0,Good,Yes,9400
+L01023,Orbit,Orbit Lite,Budget,Basic,3,64,2.4,88.0,Poor,Yes,3500
+L00830,Pulse,Pulse X,Mid-range,Fast,8,256,1.2,100.0,Fair,Yes,20100
+L02401,Vertex,Vertex Pro,Mid-range,Fast,6,128,1.2,100.0,Fair,No,17900
+L00161,Nova,Nova Edge,Mid-range,Fast,8,256,3.0,85.0,Fair,Yes,19000
+L02191,Pulse,Pulse X,Mid-range,Fast,4,64,4.3,83.0,Fair,Yes,6400
+L00611,Orbit,Orbit Lite,Budget,Fast,6,64,5.4,65.0,Fair,Yes,2400
+L00448,Pulse,Pulse Neo,Budget,Basic,3,128,4.1,86.0,Good,Yes,4400
+L02578,Pulse,Pulse Neo,Budget,Basic,4,128,3.0,87.0,Like New,No,6600
+L00337,Pulse,Pulse Neo,Budget,Basic,3,64,1.4,98.0,Good,Yes,8100
+L01503,Apex,Apex Air,Mid-range,Fast,4,128,1.4,91.0,Good,No,49800
+L01987,Apex,Apex One,Premium,Pro,6,256,5.5,70.0,Poor,Yes,18800
+L02207,Orbit,Orbit 7,Mid-range,Fast,8,256,1.2,90.0,Like New,No,21000
+L00671,Vertex,Vertex Pro,Mid-range,Pro,4,64,0.9,88.0,Fair,No,14600
+L01724,Pulse,Pulse Neo,Budget,Basic,3,128,1.1,95.0,Fair,Yes,8500
+L00417,Orbit,Orbit 9,Mid-range,Fast,8,128,4.4,81.0,Good,Yes,12100
+L01457,Vertex,Vertex Go,Budget,Basic,4,64,1.6,94.0,Good,Yes,5500
+L01218,Nova,Nova S,Premium,Pro,8,256,1.6,91.0,Like New,Yes,70000
+L02011,Nova,Nova Edge,Mid-range,Fast,8,128,4.7,77.0,Good,No,11700
+L00968,Pulse,Pulse X,Mid-range,Fast,8,64,2.6,87.0,Fair,Yes,10500
+L01692,Nova,Nova A,Budget,Fast,4,128,4.4,80.0,Good,Yes,4900
+L02381,Orbit,Orbit Lite,Budget,Basic,4,128,4.4,70.0,Fair,No,2600
+L02404,Orbit,Orbit 9,Mid-range,Basic,4,128,3.6,81.0,Good,No,12500
+L01013,Vertex,Vertex Nano,Budget,Fast,6,128,4.5,75.0,Good,Yes,2400
+L00047,Nova,Nova A,Budget,Basic,4,64,1.8,87.0,Like New,Yes,10400
+L01609,Pulse,Pulse Max,Mid-range,Basic,6,256,1.1,94.0,Good,Yes,22200
+L02549,Zenith,Zenith Z,Premium,Pro,8,128,4.7,87.0,Good,No,22200
+L01693,Orbit,Orbit 9,Mid-range,Fast,8,128,1.3,91.0,Good,No,25800
+L01585,Apex,Apex Air,Mid-range,Fast,8,128,3.5,86.0,Good,Yes,28400
+L02123,Apex,Apex Go,Budget,Basic,6,128,2.9,83.0,good,Yes,18200
+L02227,Pulse,Pulse Neo,Budget,Basic,6,64,2.4,84.0,Good,Yes,5900
+L00330,Apex,Apex One,Premium,Pro,12,256,3.4,83.0,Good,No,55100
+L01355,Zenith,Zenith Z,Premium,Pro,12,128,2.6,94.0,Good,No,40700
+L00145,Pulse,Pulse X,Mid-range,Pro,6,128,3.1,83.0,Good,No,11800
+L00875,Nova,Nova A,Budget,Basic,4,128,2.1,87.0,Good,No,8700
+L00689,Zenith,Zenith Plus,Mid-range,Fast,6,128,1.7,89.0,Like New,Yes,28200
+L02023,Orbit,Orbit 9,Mid-range,Fast,8,64,0.9,94.0,Poor,No,16200
+L01634,Nova,Nova A,Budget,Fast,4,128,1.1,100.0,Good,Yes,13000
+L02072,Orbit,Orbit 9,Mid-range,Fast,6,128,0.8,,Good,Yes,28000
+L00106,Apex,Apex One,Premium,Pro,6,512,2.6,85.0,Good,No,69600
+L01601,Apex,Apex One,Premium,Pro,12,128,3.7,85.0,Good,Yes,49600
+L02447,Nova,Nova Ultra,Premium,Pro,8,128,4.5,73.0,Good,No,32600
+L02582,Zenith,Zenith Z,Premium,Pro,8,128,2.0,95.0,Poor,Yes,28800
+L00420,Apex,Apex Go,Budget,Basic,4,64,0.9,97.0,Good,No,28300
+L01806,Vertex,Vertex Nano,Budget,Fast,4,64,1.6,87.0,Fair,No,3700
+L00464,Apex,Apex Go,Budget,Basic,3,128,5.1,70.0,Good,No,9400
+L01231,Nova,Nova A,Budget,Basic,4,64,0.6,94.0,Like New,Yes,15800
+L00473,Orbit,Orbit Lite,Budget,Basic,6,128,2.9,79.0,Poor,No,3100
+L00634,Orbit,Orbit 7,Mid-range,Fast,6,128,0.9,,Fair,Yes,18300
+L01632,Orbit,Orbit 7,Mid-range,Fast,8,128,5.5,76.0,Good,Yes,6100
+L00984,Nova,Nova Edge,Mid-range,Fast,4,256,3.8,91.0,Fair,No,14700
+L00314,Vertex,Vertex Pro,Mid-range,Fast,8,128,4.0,78.0,Good,No,7700
+L01589,Pulse,Pulse Max,Mid-range,Fast,4,256,4.2,83.0,Good,Yes,11000
+L01844,Orbit,Orbit 9,Mid-range,Pro,6,64,3.4,85.0,Good,Yes,14100
+L02354,Apex,Apex Air,Mid-range,Pro,8,64,2.7,92.0,Good,No,35700
+L01172,Apex,Apex One,Premium,Pro,8,128,4.3,74.0,Good,No,36500
+L00925,Apex,Apex Air,Mid-range,Fast,6,128,2.6,,Fair,Yes,28200
+L02348,Vertex,Vertex Nano,Budget,Basic,4,128,3.9,79.0,Poor,Yes,1700
+L00466,Nova,Nova Ultra,Premium,Pro,6,256,2.0,96.0,GOOD,No,74700
+L00865,Vertex,Vertex Pro,Mid-range,Pro,6,64,3.7,78.0,Fair,Yes,7400
+L00415,Apex,Apex Air,Mid-range,Fast,6,128,1.5,100.0,Fair,Yes,45900
+L02040,Nova,Nova A,Budget,Basic,3,64,4.4,72.0,Fair,No,3500
+L01215,Pulse,Pulse Neo,Budget,Fast,3,128,4.2,83.0,Poor,No,2800
+L00425,Orbit,Orbit 7,Mid-range,Fast,6,64,5.3,70.0,Good,Yes,4800
+L01445,Nova,Nova Edge,Mid-range,Fast,6,256,4.6,81.0,Poor,Yes,8000
+L01440,Pulse,Pulse Neo,Budget,Fast,3,64,3.5,89.0,Good,No,4500
+L01370,Pulse,Pulse Neo,Budget,Basic,4,64,2.1,89.0, Poor,Yes,4200
+L02481,Nova,Nova A,Budget,Basic,3,64,1.7,99.0,Poor,No,6500
+L00915,Vertex,Vertex Pro,Mid-range,Fast,4,128,2.3,92.0,Like New,Yes,15300
+L02497,Apex,Apex One Max,Premium,Pro,8,256,5.4,73.0,Fair,No,29000
+L01228,Zenith,Zenith Plus,Mid-range,Fast,4,64,4.3,85.0,Fair,Yes,9400
+L02486,Zenith,Zenith Plus,Mid-range,Fast,4,64,2.7,85.0,Poor,Yes,10500
+L01120,Pulse,Pulse X,Mid-range,Pro,8,128,4.4,82.0,Good,Yes,8900
+L01455,Nova,Nova A,Budget,Basic,4,128,2.4,87.0,Good,Yes,8700
+L01282,Vertex,Vertex Nano,Budget,Basic,4,128,5.3,78.0,Fair,No,1400
+L02188,Zenith,Zenith Plus,Mid-range,Fast,6,256,1.2,96.0,Like New,Yes,37400
+L00400,Pulse,Pulse X,Mid-range,Basic,8,256,3.3,90.0,Good,Yes,13600
+L00908,Pulse,Pulse Max,Mid-range,Fast,6,128,2.8,,Good,No,14000
+L00954,Orbit,Orbit 7,Mid-range,Fast,8,64,1.5,84.0,Good,Yes,14500
+L00213,Orbit,Orbit 9,Mid-range,Fast,6,128,5.4,72.0,Good,No,7900
+L00334,Apex,Apex One,Premium,Pro,8,128,4.3,83.0,Good,Yes,35700
+L02509,Vertex,Vertex Pro,Mid-range,Fast,4,256,1.6,96.0,Like New,Yes,21400
+L01130,Apex,Apex One Max,Premium,Pro,6,256,2.7,82.0,GOOD,No,68100
+L01848,Nova,Nova Edge,Mid-range,Fast,6,256,2.5,91.0,Like New,No,26900
+L00822,Apex,Apex Air,Mid-range,Fast,8,128,0.7,100.0,Poor,No,43200
+L01708,Vertex,Vertex Nano,Budget,Fast,6,64,5.0,78.0,Poor,Yes,1200
+L00751,Apex,Apex One Max,Premium,Fast,8,512,3.7,78.0, Fair,Yes,47900
+L02465,Nova,Nova S,Premium,Pro,12,512,3.1,86.0,Fair,No,37400
+L01032,Apex,Apex Go,Budget,Basic,4,64,1.5,93.0,Like New,Yes,25300
+L00652,Apex,Apex Go,Budget,Fast,3,64,2.2,90.0,Fair,No,15600
+L02396,Vertex,Vertex Nano,Budget,Basic,6,128,4.2,82.0,Fair,No,2100
+L00986,Nova,Nova A,Budget,Basic,3,128,4.8,79.0,Fair,No,3600
+L02513,Orbit,Orbit 7,Mid-range,Pro,6,64,3.6,78.0,Poor,No,6100
+L00458,Vertex,Vertex Go,Budget,Fast,4,128,4.7,75.0,Good,Yes,2600
+L01471,Pulse,Pulse Neo,Budget,Fast,3,64,1.9,90.0,Like New,Yes,7200
+L00189,Pulse,Pulse Neo,Budget,Basic,3,64,1.8,94.0,Fair,Yes,6100
+L02190,Pulse,Pulse Max,Mid-range,Fast,8,128,1.6,88.0, Good,Yes,18400
+L00575,Nova,Nova Edge,Mid-range,Fast,6,128,4.6,77.0,Fair,No,10300
+L01645,Zenith,Zenith Plus,Mid-range,Fast,4,128,3.7,83.0,Fair,Yes,13000
+L01535,Orbit,Orbit 9,Mid-range,Fast,4,128,1.1,96.0,Good,No,25700
+L00100,Orbit,Orbit Lite,Budget,Basic,4,128,1.5,86.0,Like New,Yes,7500
+L02025,Apex,Apex One,Premium,Fast,12,128,2.0,89.0,Good,No,61900
+L02406,Orbit,Orbit Lite,Budget,Basic,4,128,3.1,92.0,Good,Yes,5600
+L01161,Vertex,Vertex Pro,Mid-range,Fast,8,128,5.4,74.0,Good,No,5700
+L01402,Vertex,Vertex Nano,Budget,Basic,6,64,5.0,73.0,Fair,No,1600
+L01606,Apex,Apex Air,Mid-range,Pro,6,64,3.3,83.0,Good,Yes,30500
+L00472,Nova,Nova A,Budget,Fast,4,128,3.8,78.0,Good,No,6000
+L00821,Orbit,Orbit 7,Mid-range,Fast,8,256,4.4,79.0,Poor,No,6100
+L00886,Apex,Apex One,Premium,Pro,8,128,0.7,100.0,Good,No,107000
+L01567,Zenith,Zenith Flip,Premium,Fast,8,256,1.3,86.0,Good,No,74200
+L02392,Nova,Nova Ultra,Premium,Fast,12,128,2.3,90.0,Good,Yes,66500
+L01834,Apex,Apex Air,Mid-range,Fast,6,128,0.7,95.0,Like New,No,68200
+L02314,Vertex,Vertex Go,Budget,Basic,3,64,1.3,92.0,Fair,Yes,4800
+L01831,Orbit,Orbit 7,Mid-range,Pro,8,64,1.9,94.0,Like New,Yes,16400
+L02210,Zenith,Zenith Z,Premium,Pro,8,512,2.2,97.0,Good,Yes,59800
+L01398,Nova,Nova A,Budget,Basic,3,128,3.7,86.0,Good,No,6500
+L01871,Orbit,Orbit 9,Mid-range,Fast,6,128,5.2,72.0,Poor,Yes,5800
+L00011,Nova,Nova A,Budget,Basic,3,128,0.6,94.0,Fair,Yes,12500
+L00238,Nova,Nova A,Budget,Fast,6,128,1.7,93.0,Fair,Yes,10800
+L00640,Pulse,Pulse X,Mid-range,Fast,4,256,4.7,80.0,Poor,Yes,5200
+L01717,Vertex,Vertex Go,Budget,Basic,4,64,4.0,78.0,Poor,No,1600
+L02398,Nova,Nova A,Budget,Basic,4,128,5.3,71.0,Good,No,3800
+L01125,Nova,Nova Edge,Mid-range,Basic,6,256,3.2,81.0,Like New,Yes,19500
+L01102,Pulse,Pulse Neo,Budget,Basic,3,64,2.7,85.0,Poor,Yes,3300
+L02317,Apex,Apex Air,Mid-range,Basic,6,64,4.0,79.0,Good,No,19600
+L01790,Vertex,Vertex Pro,Mid-range,Fast,4,256,4.5,81.0,Fair,Yes,6800
+L00787,Apex,Apex One Max,Premium,Pro,8,128,3.9,83.0,Good,No,49800
+L02599,Zenith,Zenith Plus,Mid-range,Pro,8,64,2.1,94.0,Good,Yes,24200
+L01623,Vertex,Vertex Nano,Budget,Fast,4,64,1.2,94.0,Good,No,4900
+L00343,Vertex,Vertex Go,Budget,Fast,4,64,2.2,92.0,Like New,Yes,5300
+L02051,Vertex,Vertex Nano,Budget,Basic,3,64,4.9,71.0,Good,Yes,1600
+L02502,Pulse,Pulse Max,Mid-range,Fast,8,256,5.4,,Good,No,8000
+L01294,Zenith,Zenith Flip,Premium,Fast,12,128,3.6,91.0,Poor,No,26600
+L01140,Pulse,Pulse Neo,Budget,Fast,3,64,2.7,85.0,Like New,Yes,6600
+L00354,Orbit,Orbit 9,Mid-range,Fast,8,128,4.3,79.0,Good,Yes,12100
+L02446,Nova,Nova A,Budget,Fast,6,128,4.6,81.0,Good,Yes,5400
+L02388,Vertex,Vertex Go,Budget,Basic,4,128,5.3,73.0,Poor,No,1300
+L01673,Apex,Apex One Max,Premium,Pro,12,256,2.4,78.0, Good,No,75100
+L00275,Pulse,Pulse X,Mid-range,Fast,8,128,4.3,80.0,Poor,No,5200
+L01066,Nova,Nova Ultra,Premium,Pro,12,256,3.8,81.0,Good,No,51400
+L01139,Pulse,Pulse X,Mid-range,Fast,6,256,0.9,96.0,Like New,Yes,24400
+L02489,Apex,Apex One,Premium,Pro,8,512,4.7,77.0,Poor,Yes,25600
+L01224,Nova,Nova S,Premium,Pro,8,256,5.1,73.0,Fair,Yes,19000
+L00172,Apex,Apex One,Premium,Pro,12,128,1.2,88.0,Fair,Yes,81500
+L01303,Vertex,Vertex Nano,Budget,Basic,4,128,5.0,72.0,Good,Yes,2000
+L01575,Orbit,Orbit 9,Mid-range,Fast,8,256,3.2,90.0,Poor,No,10700
+L00723,Apex,Apex One Max,Premium,Pro,6,256,5.3,76.0,Fair,No,32600
+L02329,Nova,Nova S,Premium,Fast,8,128,2.8,87.0,Like New,Yes,37300
+L01861,Apex,Apex One,Premium,Pro,12,512,1.2,91.0,Fair,No,96600
+L01115,Nova,Nova Edge,Mid-range,Fast,4,128,1.6,95.0,Poor,Yes,19000
+L00651,Zenith,Zenith Flip,Premium,Pro,6,128,4.0,87.0,Poor,No,24400
+L00967,Orbit,Orbit 9,Mid-range,Fast,4,256,0.8,100.0,LIKE NEW,Yes,36500
+L01949,Apex,Apex Air,Mid-range,Pro,6,128,4.4,90.0,Fair,Yes,21900
+L02172,Vertex,Vertex Go,Budget,Basic,3,64,5.3,78.0,Fair,Yes,1700
+L01648,Vertex,Vertex Nano,Budget,Basic,6,64,4.0,87.0,Good,No,2400
+L01488,Orbit,Orbit Lite,Budget,Basic,4,128,3.7,78.0,Good,Yes,4400
+L02301,Nova,Nova Ultra,Premium,Fast,8,256,5.3,74.0,Poor,No,18200
+L00816,Nova,Nova A,Budget,Basic,6,128,3.6,86.0,Good,Yes,6900
+L01754,Nova,Nova S,Premium,Pro,8,256,2.2,97.0,Poor,Yes,31900
+L02594,Vertex,Vertex Go,Budget,Fast,4,128,5.1,69.0,Fair,No,2000
+L02488,Pulse,Pulse Neo,Budget,Fast,6,64,5.1,76.0,Good,Yes,2700
+L01036,Vertex,Vertex Pro,Mid-range,Fast,8,256,2.0,98.0,Fair,Yes,15100
+L01543,Orbit,Orbit Lite,Budget,Basic,4,128,1.1,92.0,Good,Yes,8800
+L01312,Apex,Apex Air,Mid-range,Fast,8,128,2.2,96.0,Good,Yes,45800
+L01030,Vertex,Vertex Go,Budget,Basic,4,128,1.5,89.0,Like New,Yes,6700
+L00262,Vertex,Vertex Go,Budget,Basic,3,64,1.6,82.0,Good,No,4500
+L00867,Vertex,Vertex Go,Budget,Basic,3,64,0.9,88.0,Good,Yes,5900
+L02552,Pulse,Pulse X,Mid-range,Fast,6,128,3.6,83.0,GOOD,No,9900
+L02393,Vertex,Vertex Pro,Mid-range,Fast,6,256,0.8,93.0,Good,No,21800
+L01028,Apex,Apex Go,Budget,Basic,3,128,0.7,,Like New,Yes,36300
+L01082,Apex,Apex One,Premium,Pro,8,256,3.9,,Good,Yes,46700
+L01278,Nova,Nova Edge,Mid-range,Basic,6,64,3.2,82.0,Good ,No,15400
+L02010,Pulse,Pulse Max,Mid-range,Pro,4,128,2.2,93.0,Fair,No,14100
+L00236,Apex,Apex One Max,Premium,Pro,8,512,1.3,,Poor,Yes,80400
+L02062,Apex,Apex Go,Budget,Fast,3,128,3.0,86.0,Poor,Yes,13200
+L01904,Nova,Nova S,Premium,Pro,8,128,5.1,76.0,Good,Yes,18600
+L00367,Nova,Nova Edge,Mid-range,Fast,4,128,3.6,88.0,Good,No,16200
+L01301,Orbit,Orbit Lite,Budget,Basic,4,64,1.7,99.0,Fair,Yes,6000
+L00315,Zenith,Zenith Flip,Premium,Fast,8,512,4.1,76.0,Good,Yes,38000
+L00038,Nova,Nova S,Premium,Fast,8,256,1.1,100.0,Like New,Yes,72500
+L02527,Orbit,Orbit Lite,Budget,Basic,3,128,4.8,79.0,Good,No,3300
+L00757,Pulse,Pulse Neo,Budget,Basic,4,128,2.4,90.0,Good,Yes,6400
+L01670,Pulse,Pulse Neo,Budget,Basic,4,128,2.0,,fair,Yes,6300
+L00363,Nova,Nova Edge,Mid-range,Fast,4,128,3.6,83.0,Good,Yes,17500
+L00347,Vertex,Vertex Go,Budget,Fast,4,128,5.2,73.0,Good,Yes,2300
+L00512,Zenith,Zenith Plus,Mid-range,Fast,6,128,4.8,75.0,Fair,No,9400
+L01775,Nova,Nova Edge,Mid-range,Fast,8,64,4.8,77.0,Poor,No,7300
+L01059,Vertex,Vertex Pro,Mid-range,Basic,8,256,3.4,82.0,Poor,No,6700
+L01723,Vertex,Vertex Go,Budget,Basic,3,64,3.1,87.0,Fair,No,3000
+L00947,Nova,Nova A,Budget,Basic,4,64,3.8,80.0,Good,No,5300
+L01763,Vertex,Vertex Nano,Budget,Basic,4,64,1.2,95.0,Like New,Yes,5600
+L01493,Nova,Nova A,Budget,Fast,4,64,3.7,80.0,Poor,No,3600
+L01890,Pulse,Pulse X,Mid-range,Fast,8,64,3.5,85.0,Poor,No,5900
+L01394,Pulse,Pulse X,Mid-range,Fast,8,64,1.9,97.0,Poor,No,9900
+L01156,Pulse,Pulse Max,Mid-range,Pro,4,64,5.3,79.0,Good,No,6700
+L01441,Vertex,Vertex Go,Budget,Fast,3,128,3.8,77.0,Good,Yes,3500
+L01893,Zenith,Zenith Plus,Mid-range,Fast,6,128,4.0,79.0,Fair,Yes,11900
+L01429,Apex,Apex One,Premium,Fast,6,512,4.5,83.0,Good,Yes,40700
+L01767,Orbit,Orbit 9,Mid-range,Basic,4,128,3.9,80.0,Fair,Yes,10100
+L01465,Nova,Nova Edge,Mid-range,Fast,8,128,4.2,82.0,Poor,Yes,9000
+L00158,Orbit,Orbit Lite,Budget,Basic,3,128,4.5,84.0,Good,No,3600
+L01201,Vertex,Vertex Pro,Mid-range,Fast,4,128,4.4,,Fair,Yes,6700
+L01952,Pulse,Pulse Neo,Budget,Fast,6,128,4.5,74.0,Poor,Yes,2500
+L00923,Nova,Nova A,Budget,Basic,3,64,1.5,94.0,Good,Yes,10500
+L00615,Nova,Nova Edge,Mid-range,Fast,4,128,4.4,79.0,Poor,No,7600
+L01051,Nova,Nova Edge,Mid-range,Fast,4,64,5.4,80.0,Good,Yes,9900
+L02378,Vertex,Vertex Nano,Budget,Fast,3,128,4.3,87.0,Good,Yes,2600
+L01083,Nova,Nova Edge,Mid-range,Fast,6,256,2.0,98.0,Good,Yes,28800
+L00991,Pulse,Pulse Neo,Budget,Basic,4,64,1.1,100.0,Like New,No,8600
+L02155,Nova,Nova S,Premium,Pro,12,256,5.4,69.0,FAIR,No,18000
+L02472,Orbit,Orbit Lite,Budget,Basic,3,128,3.2,,Good,No,5100
+L01250,Pulse,Pulse Max,Mid-range,Fast,8,256,3.3,88.0,Fair,Yes,13500
+L01321,Vertex,Vertex Go,Budget,Fast,6,128,5.3,75.0,Good,Yes,2300
+L01593,Vertex,Vertex Go,Budget,Basic,4,64,4.2,87.0,good,No,2500
+L02147,Zenith,Zenith Z,Premium,Fast,6,128,1.8,94.0,Good,Yes,49000
+L02422,Pulse,Pulse X,Mid-range,Pro,8,256,4.7,82.0,Good,Yes,9600
+L00982,Nova,Nova A,Budget,Basic,4,64,2.9,92.0,Good,Yes,6800
+L01048,Nova,Nova A,Budget,Fast,4,128,4.9,76.0,Fair,Yes,3900
+L01798,Nova,Nova A,Budget,Basic,4,128,1.2,95.0,Good,No,12100
+L00547,Vertex,Vertex Pro,Mid-range,Pro,6,256,2.9,86.0,Like New,No,14500
+L01592,Nova,Nova S,Premium,Pro,8,128,0.6,100.0,Fair,No,58100
+L01980,Vertex,Vertex Go,Budget,Basic,3,64,2.7,83.0,Fair,Yes,3200
+L00931,Vertex,Vertex Pro,Mid-range,Pro,4,128,5.3,73.0,Good,Yes,6600
+L00435,Nova,Nova A,Budget,Fast,4,128,5.3,72.0,Good,Yes,4100
+L00548,Nova,Nova Edge,Mid-range,Fast,6,128,3.2,90.0,Fair,Yes,16400
+L01773,Pulse,Pulse Neo,Budget,Basic,4,64,1.5,86.0,Good,No,6600
+L00445,Vertex,Vertex Nano,Budget,Fast,4,128,2.2,89.0,Good,Yes,4500
+L00394,Pulse,Pulse X,Mid-range,Fast,6,64,4.7,68.0,Poor,Yes,4300
+L00389,Pulse,Pulse Max,Mid-range,Fast,8,128,2.5,90.0,Poor ,Yes,10400
+L02430,Orbit,Orbit 9,Mid-range,Fast,4,128,5.3,73.0,Good,No,7500
+L00325,Orbit,Orbit 7,Mid-range,Fast,4,256,3.8,77.0,Fair,No,7800
+L01979,Zenith,Zenith Plus,Mid-range,Fast,6,128,4.9,73.0,Fair,Yes,8500
+L01672,Apex,Apex One Max,Premium,Pro,8,128,2.1,96.0,GOOD,Yes,75100
+L00503,Apex,Apex One,Premium,Pro,8,512,1.9,96.0,Good,Yes,94500
+L01179,Orbit,Orbit Lite,Budget,Basic,4,64,1.8,93.0,Good,Yes,6600
+L02312,Apex,Apex Air,Mid-range,Basic,8,64,5.3,74.0,Poor,Yes,9900
+L01855,Orbit,Orbit 7,Mid-range,Fast,4,128,2.7,82.0,Fair,Yes,10200
+L00193,Orbit,Orbit 7,Mid-range,Fast,6,128,2.2,91.0,Good,Yes,14800
+L00069,Vertex,Vertex Go,Budget,Basic,3,128,2.3,89.0,Like New,No,5200
+L01542,Zenith,Zenith Z,Premium,Pro,8,128,2.4,98.0,Good,No,44800
+L01332,Nova,Nova S,Premium,Fast,12,128,0.8,90.0,Good,No,64100
+L01230,Pulse,Pulse X,Mid-range,Pro,8,256,3.3,85.0,Fair,Yes,11800
+L01286,Apex,Apex Go,Budget,Basic,4,64,4.4,81.0,Fair,Yes,8500
+L00976,Apex,Apex Air,Mid-range,Fast,4,128,1.2,88.0,Good,Yes,48400
+L00826,Apex,Apex Go,Budget,Fast,4,64,4.1,76.0,Fair,Yes,11200
+L02349,Pulse,Pulse Neo,Budget,Fast,3,64,1.9,84.0,Good,No,6400
+L00186,Pulse,Pulse X,Mid-range,Pro,4,128,1.8,100.0,Poor,No,11600
+L00785,Nova,Nova A,Budget,Basic,3,128,4.7,81.0,Poor,No,3000
+L00921,Nova,Nova A,Budget,Basic,4,128,3.6,80.0,Like New,Yes,6200
+L02271,Apex,Apex One Max,Premium,Pro,8,128,5.3,74.0,Good,Yes,32700
+L01704,Orbit,Orbit 9,Mid-range,Pro,4,64,4.9,76.0,Good,Yes,9200
+L02261,Nova,Nova A,Budget,Basic,3,128,1.0,94.0,Good,Yes,13600
+L02411,Vertex,Vertex Pro,Mid-range,Fast,6,256,1.6,97.0,Good,Yes,18300
+L00226,Pulse,Pulse X,Mid-range,Fast,6,128,2.1,89.0,Poor,No,8600
+L02002,Orbit,Orbit Lite,Budget,Basic,4,128,5.2,76.0,Fair,No,2200
+L00479,Apex,Apex Air,Mid-range,Fast,8,256,3.8,85.0,Poor,Yes,18000
+L02499,Nova,Nova Edge,Mid-range,Fast,8,128,3.6,84.0,Good,No,16900
+L01292,Nova,Nova A,Budget,Basic,4,128,0.6,98.0,Good,Yes,15100
+L02022,Orbit,Orbit Lite,Budget,Basic,6,128,1.2,100.0,Good,No,8400
+L01736,Vertex,Vertex Pro,Mid-range,Pro,6,128,0.6,95.0,Like New,No,23900
+L02038,Orbit,Orbit 9,Mid-range,Fast,8,256,5.2,75.0,Good,Yes,10000
+L01285,Vertex,Vertex Nano,Budget,Fast,6,128,1.6,86.0,Fair,Yes,4400
+L02516,Pulse,Pulse Neo,Budget,Basic,4,128,1.2,90.0,Good,No,8900
+L01407,Apex,Apex One,Premium,Pro,12,512,0.7,100.0,Like New,No,130700
+L00773,Nova,Nova Edge,Mid-range,Fast,6,128,1.9,97.0,Good,No,27200
+L01046,Pulse,Pulse Max,Mid-range,Fast,6,128,1.7,96.0,Good,Yes,18800
+L01091,Orbit,Orbit Lite,Budget,Basic,3,128,1.6,92.0,Fair,Yes,6700
+L02024,Apex,Apex One,Premium,Pro,6,256,5.2,78.0,Good,Yes,34500
+L01041,Zenith,Zenith Flip,Premium,Pro,8,512,5.4,72.0,Fair,Yes,22200
+L01086,Nova,Nova Edge,Mid-range,Fast,4,128,3.8,79.0,Fair,Yes,13600
+L02504,Apex,Apex One Max,Premium,Pro,8,128,2.6,79.0,Fair,No,61800
+L00322,Apex,Apex Air,Mid-range,Basic,8,128,0.6,100.0,Like New,Yes,71000
+L00707,Pulse,Pulse Neo,Budget,Basic,4,64,3.1,88.0,Fair,No,4300
+L00808,Nova,Nova A,Budget,Basic,4,128,1.5,88.0,Fair,No,9000
+L00885,Apex,Apex Air,Mid-range,Fast,8,128,2.2,93.0,Like New,Yes,47000
+L00098,Vertex,Vertex Go,Budget,Basic,6,128,2.3,95.0,Good,Yes,5000
+L02027,Orbit,Orbit 9,Mid-range,Fast,8,128,0.7,96.0,good,No,28900
+L01435,Apex,Apex One,Premium,Pro,8,512,0.9,92.0,Like New,Yes,123500
+L00031,Zenith,Zenith Plus,Mid-range,Fast,4,128,3.7,84.0,Good,Yes,15600
+L02385,Apex,Apex Air,Mid-range,Fast,6,128,5.2,67.0,Fair,Yes,14400
+L01260,Vertex,Vertex Go,Budget,Basic,4,64,2.7,83.0,Fair,Yes,3300
+L00749,Apex,Apex Air,Mid-range,Pro,4,64,1.9,89.0,Good,Yes,47200
+L02519,Nova,Nova A,Budget,Fast,4,64,1.6,92.0,Fair,Yes,9200
+L01075,Apex,Apex One Max,Premium,Pro,8,128,4.0,90.0,Good,Yes,54700
+L00497,Nova,Nova Edge,Mid-range,Pro,6,128,4.3,79.0,Fair,Yes,13300
+L01626,Nova,Nova Ultra,Premium,Pro,6,128,4.8,84.0,Good,Yes,33000
+L01891,Nova,Nova A,Budget,Basic,3,64,1.0,93.0,Good,Yes,12400
+L01691,Pulse,Pulse X,Mid-range,Fast,8,64,3.9,81.0,Poor,No,5200
+L00013,Orbit,Orbit Lite,Budget,Basic,4,128,1.1,100.0,Fair,No,7100
+L02005,Nova,Nova S,Premium,Fast,6,128,2.3,94.0,Good,No,44000
+L00289,Apex,Apex One,Premium,Fast,12,256,4.4,78.0,Fair,Yes,33500
+L01929,Nova,Nova Ultra,Premium,Pro,12,256,3.7,85.0,Fair,Yes,50100
+L00616,Apex,Apex Go,Budget,Basic,6,128,1.9,90.0,POOR,No,15100
+L01151,Apex,Apex Go,Budget,Basic,4,64,3.0,87.0,Good,No,13900
+L02236,Orbit,Orbit 9,Mid-range,Fast,8,256,3.2,83.0,Fair,No,13700
+L00879,Vertex,Vertex Nano,Budget,Basic,4,128,1.2,99.0,Fair,Yes,4700
+L00076,Pulse,Pulse Neo,Budget,Fast,4,128,4.6,85.0,Fair,Yes,3700
+L02177,Vertex,Vertex Nano,Budget,Basic,4,64,2.6,88.0,Good,Yes,3200
+L00951,Vertex,Vertex Go,Budget,Basic,3,64,4.7,73.0,Poor,Yes,1500
+L01200,Pulse,Pulse X,Mid-range,Fast,6,256,1.7,95.0,Good,Yes,17200
+L02466,Orbit,Orbit 7,Mid-range,Fast,4,128,4.4,81.0,Good,No,7900
+L00233,Zenith,Zenith Z,Premium,Pro,12,256,1.0,92.0,Good,Yes,74900
+L00304,Apex,Apex One,Premium,Pro,6,128,4.5,74.0,Good,No,29900
+L00656,Vertex,Vertex Go,Budget,Basic,3,128,1.9,90.0,Good,No,4800
+L01894,Nova,Nova Edge,Mid-range,Fast,6,128,1.9,92.0,Good,Yes,28800
+L01565,Zenith,Zenith Plus,Mid-range,Fast,8,256,3.2,82.0,Fair,Yes,17000
+L01838,Apex,Apex Air,Mid-range,Fast,8,256,2.4,89.0,Fair,No,35300
+L00391,Nova,Nova S,Premium,Pro,8,128,1.4,86.0,Good,No,50800
+L01829,Pulse,Pulse Max,Mid-range,Basic,8,64,4.5,78.0,Good,Yes,7700
+L00949,Zenith,Zenith Flip,Premium,Pro,8,256,2.4,92.0,Good,Yes,63000
+L00104,Vertex,Vertex Go,Budget,Basic,6,128,2.5,87.0,Good,Yes,4100
+L00207,Apex,Apex Go,Budget,Basic,6,128,3.4,82.0,Good,No,14100
+L01232,Pulse,Pulse Neo,Budget,Basic,4,64,2.0,92.0,Good,Yes,6900
+L00232,Zenith,Zenith Plus,Mid-range,Fast,4,128,1.5,97.0,Fair,No,25100
+L01157,Orbit,Orbit Lite,Budget,Basic,4,64,1.9,96.0,Poor,No,3700
+L01865,Orbit,Orbit 9,Mid-range,Fast,6,128,1.7,95.0,Like New,No,23600
+L01740,Nova,Nova S,Premium,Pro,12,128,2.3,83.0,poor,No,26900
+L00904,Apex,Apex Air,Mid-range,Fast,8,64,4.7,84.0,Good,Yes,17100
+L01925,Vertex,Vertex Nano,Budget,Basic,4,128,1.1,96.0,Like New,No,6000
+L01456,Nova,Nova Edge,Mid-range,Basic,4,128,1.2,94.0,Good,Yes,28200
+L02143,Pulse,Pulse Max,Mid-range,Basic,6,256,2.5,87.0,Fair,Yes,14500
+L02569,Orbit,Orbit Lite,Budget,Basic,4,64,2.1,95.0,Good,Yes,6600
+L00644,Nova,Nova A,Budget,Basic,4,64,4.7,,Good,Yes,4100
+L00799,Zenith,Zenith Plus,Mid-range,Fast,8,128,3.1,83.0,Fair,Yes,14200
+L02484,Nova,Nova S,Premium,Pro,8,512,4.9,78.0,Good,Yes,28300
+L01080,Nova,Nova S,Premium,Pro,8,128,1.2,91.0,Good,No,55600
+L01088,Orbit,Orbit Lite,Budget,Fast,4,128,4.3,76.0,Poor,Yes,2500
+L02078,Apex,Apex One,Premium,Pro,12,256,2.4,94.0,Fair,Yes,67900
+L02013,Orbit,Orbit Lite,Budget,Basic,4,64,2.2,88.0,Fair,No,4500
+L01129,Apex,Apex Go,Budget,Basic,6,128,2.6,89.0,Good,Yes,21700
+L00067,Apex,Apex One Max,Premium,Pro,12,256,2.7,84.0,Poor,Yes,509000
+L00533,Orbit,Orbit Lite,Budget,Fast,3,64,4.5,78.0,Fair,Yes,2700
+L00211,Orbit,Orbit 9,Mid-range,Basic,6,256,2.8,91.0,Fair,Yes,15900
+L01633,Nova,Nova S,Premium,Pro,8,128,3.3,91.0,Good,Yes,37300
+L01461,Vertex,Vertex Go,Budget,Basic,3,128,5.2,74.0,Poor,Yes,1500
+L02327,Orbit,Orbit 9,Mid-range,Fast,8,64,2.8,87.0,Good,No,16000
+L00208,Orbit,Orbit Lite,Budget,Fast,4,64,1.5,95.0,Fair,No,6300
+L01920,Pulse,Pulse X,Mid-range,Fast,6,64,3.4,76.0,Good,Yes,9300
+L01155,Orbit,Orbit Lite,Budget,Basic,3,64,2.0,95.0,Like New,Yes,6700
+L02127,Nova,Nova A,Budget,Basic,6,64,3.2,85.0,Poor,Yes,4000
+L00498,Orbit,Orbit 9,Mid-range,Fast,6,128,3.1,78.0,Good,Yes,14900
+L02432,Vertex,Vertex Nano,Budget,Fast,4,128,5.0,81.0,Poor,Yes,1400
+L01895,Orbit,Orbit 9,Mid-range,Fast,6,128,5.4,72.0,Good,Yes,7800
+L00082,Vertex,Vertex Nano,Budget,Basic,3,64,4.2,79.0,good,No,1900
+L01976,Pulse,Pulse Neo,Budget,Basic,6,128,3.8,76.0,Good,Yes,4200
+L00794,Nova,Nova Edge,Mid-range,Fast,8,64,2.9,88.0,Good,No,16900
+L00520,Vertex,Vertex Go,Budget,Fast,4,128,4.9,83.0,Good,Yes,2500
+L00798,Nova,Nova Ultra,Premium,Pro,6,512,1.6,89.0,Like New,Yes,93500
+L01482,Orbit,Orbit Lite,Budget,Basic,3,64,0.9,97.0,Fair,Yes,7800
+L02179,Zenith,Zenith Flip,Premium,Fast,12,128,5.1,75.0,Fair,Yes,24300
+L01845,Orbit,Orbit 7,Mid-range,Fast,6,256,4.7,74.0,Fair,No,6400
+L01547,Orbit,Orbit Lite,Budget,Basic,4,64,1.2,88.0,Like New,Yes,8100
+L00454,Nova,Nova Ultra,Premium,Pro,12,256,4.2,82.0,Fair,No,41100
+L00645,Apex,Apex Go,Budget,Basic,4,64,3.1,90.0,Fair,Yes,11900
+L00112,Nova,Nova A,Budget,Basic,3,128,4.6,83.0,Good,Yes,5100
+L01802,Orbit,Orbit 7,Mid-range,Fast,4,256,4.8,79.0,Good,No,7600
+L00198,Vertex,Vertex Pro,Mid-range,Basic,8,256,1.6,97.0,Like New,No,19400
+L00421,Orbit,Orbit Lite,Budget,Fast,4,128,2.4,91.0,Poor,Yes,4700
+L00130,Zenith,Zenith Z,Premium,Fast,8,512,2.2,81.0,Good,No,46200
+L01570,Orbit,Orbit 7,Mid-range,Fast,8,128,1.0,98.0,Good,No,21800
+L01268,Orbit,Orbit 9,Mid-range,Fast,4,64,2.0,87.0,Good,Yes,19200
+L00381,Vertex,Vertex Go,Budget,Fast,4,64,0.8,100.0,Like New,No,7700
+L00713,Pulse,Pulse Neo,Budget,Basic,3,128,1.8,95.0,Fair,Yes,6700
+L00133,Apex,Apex Air,Mid-range,Pro,4,128,0.9,100.0,Good,No,62800
+L00688,Apex,Apex One,Premium,Pro,8,128,5.3,79.0,Good,No,30000
+L01682,Apex,Apex One,Premium,Pro,8,256,4.0,83.0,Fair,Yes,39200
+L02159,Vertex,Vertex Go,Budget,Basic,4,128,4.2,82.0,Fair,Yes,2300
+L00846,Pulse,Pulse Neo,Budget,Fast,3,64,5.2,75.0,Fair,Yes,2700
+L02296,Apex,Apex One Max,Premium,Pro,8,512,1.4,95.0,Good,Yes,125800
+L01569,Pulse,Pulse X,Mid-range,Fast,4,128,5.4,,Fair,No,4800
+L01795,Nova,Nova S,Premium,Pro,12,256,4.4,83.0,Fair,Yes,24000
+L01213,Apex,Apex Go,Budget,Basic,4,64,1.5,95.0,Like New,Yes,24900
+L00283,Orbit,Orbit 9,Mid-range,Basic,6,64,1.6,88.0, Good,Yes,19900
+L00680,Vertex,Vertex Nano,Budget,Basic,4,64,5.2,77.0,Fair,No,1500
+L02289,Vertex,Vertex Nano,Budget,Basic,6,128,1.9,88.0,Good ,No,4300
+L02338,Nova,Nova A,Budget,Basic,4,128,3.2,85.0,Fair,Yes,6200
+L02050,Pulse,Pulse Neo,Budget,Basic,4,128,1.7,,Like New,Yes,8800
+L01850,Apex,Apex Air,Mid-range,Fast,4,256,2.1,86.0,Fair,Yes,39700
+L02249,Vertex,Vertex Go,Budget,Basic,3,128,4.9,79.0,Fair,No,2100
+L02281,Orbit,Orbit 7,Mid-range,Fast,8,128,3.0,94.0,Like New,Yes,14400
+L01138,Apex,Apex Air,Mid-range,Fast,8,128,2.1,100.0,Fair,Yes,40900
+L01799,Zenith,Zenith Flip,Premium,Pro,12,256,2.1,91.0,Good,Yes,72500
+L00810,Orbit,Orbit 7,Mid-range,Pro,8,64,4.9,80.0,Good,Yes,7000
+L02232,Vertex,Vertex Go,Budget,Fast,3,64,2.4,87.0,Good,No,4500
+L01188,Orbit,Orbit 7,Mid-range,Fast,4,128,4.7,77.0,Good,No,6200
+L00977,Nova,Nova A,Budget,Basic,4,128,1.1,91.0,Good,Yes,13000
+L02568,Nova,Nova Edge,Mid-range,Fast,6,128,2.0,90.0,Poor,No,15200
+L02192,Nova,Nova A,Budget,Fast,6,128,2.6,85.0,Good,Yes,9000
+L00272,Nova,Nova Edge,Mid-range,Pro,6,128,5.5,74.0,Poor,No,6500
+L00630,Orbit,Orbit 9,Mid-range,Fast,8,128,1.8,89.0,Fair,Yes,19600
+L00566,Vertex,Vertex Nano,Budget,Fast,3,128,3.2,91.0,Good,Yes,3600
+L01364,Zenith,Zenith Flip,Premium,Pro,12,128,4.0,81.0,Fair,Yes,35900
+L00437,Zenith,Zenith Plus,Mid-range,Basic,8,256,3.4,91.0,Poor,Yes,12000
+L01760,Vertex,Vertex Go,Budget,Basic,4,128,1.1,89.0,Poor,Yes,4000
+L01901,Orbit,Orbit 9,Mid-range,Fast,6,64,0.6,98.0,Like New,Yes,30200
+L00206,Vertex,Vertex Pro,Mid-range,Fast,6,128,3.3,83.0,Good,Yes,10300
+L01705,Orbit,Orbit Lite,Budget,Basic,3,128,4.0,76.0,Good,No,3700
+L00124,Orbit,Orbit Lite,Budget,Basic,6,64,5.0,72.0,Good,No,2800
+L01087,Orbit,Orbit Lite,Budget,Basic,6,64,5.0,76.0,Fair,Yes,2500
+L02014,Pulse,Pulse Neo,Budget,Basic,3,128,3.8,77.0,Fair,Yes,3800
+L01696,Nova,Nova A,Budget,Basic,4,64,5.1,74.0,Good,Yes,4100
+L01068,Orbit,Orbit Lite,Budget,Fast,3,64,5.2,67.0,Fair,No,2200
+L00264,Apex,Apex Air,Mid-range,Basic,6,128,4.3,86.0,Fair,No,17700
+L00285,Apex,Apex Go,Budget,Basic,4,128,4.6,80.0,Poor,Yes,7700
+L01426,Nova,Nova A,Budget,Basic,4,128,4.3,78.0,Fair,No,3900
+L01972,Pulse,Pulse X,Mid-range,Pro,8,64,4.6,78.0,Fair,No,6100
+L02096,Apex,Apex One Max,Premium,Pro,12,256,4.4,84.0,Good,No,50700
+L01826,Nova,Nova A,Budget,Basic,3,128,2.9,90.0,Poor,No,5100
+L01501,Pulse,Pulse X,Mid-range,Basic,8,64,4.4,84.0,Poor,Yes,4500
+L02101,Apex,Apex Go,Budget,Basic,6,128,3.1,93.0,Good,No,19500
+L00267,Vertex,Vertex Nano,Budget,Basic,4,64,4.2,71.0,Good,Yes,2100
+L01047,Nova,Nova Edge,Mid-range,Fast,8,256,4.8,85.0,Fair,No,12400
+L00835,Orbit,Orbit 7,Mid-range,Basic,8,128,4.0,82.0,Good,Yes,8500
+L00510,Nova,Nova A,Budget,Basic,4,64,2.8,88.0,Fair,Yes,6400
+L02300,Vertex,Vertex Nano,Budget,Basic,6,128,4.5,,Fair,No,1700
+L02412,Pulse,Pulse Neo,Budget,Basic,3,64,1.7,98.0,Like New,No,8300
+L00741,Apex,Apex Air,Mid-range,Fast,6,128,1.9,90.0,Fair,Yes,38300
+L02114,Pulse,Pulse X,Mid-range,Basic,4,128,0.8,93.0,Like New,Yes,22600
+L00484,Orbit,Orbit 7,Mid-range,Basic,6,64,4.9,77.0,Fair,No,4900
+L00494,Vertex,Vertex Nano,Budget,Fast,3,64,0.7,100.0,Like New,No,6700
+L01596,Vertex,Vertex Go,Budget,Basic,3,64,1.7,93.0,Good,Yes,5500
+L00123,Orbit,Orbit 7,Mid-range,Fast,8,64,1.7,92.0,Good,Yes,14300
+L00650,Nova,Nova Edge,Mid-range,Fast,8,128,4.8,77.0,Good,No,11500
+L02267,Pulse,Pulse Neo,Budget,Basic,4,128,1.5,90.0,Fair,Yes,7800
+L00397,Zenith,Zenith Flip,Premium,Fast,8,256,5.4,75.0,Good,Yes,27100
+L02206,Pulse,Pulse Max,Mid-range,Fast,8,128,5.3,76.0,Fair,Yes,7600
+L01320,Zenith,Zenith Z,Premium,Fast,12,128,2.0,91.0,Like New,Yes,55600
+L00861,Zenith,Zenith Plus,Mid-range,Fast,6,64,2.7,83.0,Like New,Yes,21300
+L01264,Pulse,Pulse X,Mid-range,Basic,8,128,2.9,89.0,Like New,Yes,12100
+L00579,Pulse,Pulse Max,Mid-range,Fast,6,64,4.9,76.0,Good,Yes,8100
+L02046,Apex,Apex One Max,Premium,Pro,12,256,4.3,66.0,Poor,Yes,29600
+L00350,Nova,Nova S,Premium,Fast,8,128,2.6,92.0,Like New,Yes,41500
+L01017,Zenith,Zenith Z,Premium,Pro,8,512,3.9,86.0,Fair,Yes,28700
+L00572,Orbit,Orbit 9,Mid-range,Fast,6,128,4.7,80.0,Good,Yes,10400
+L00670,Nova,Nova Edge,Mid-range,Basic,8,256,5.4,74.0,Poor,No,6600
+L01123,Nova,Nova S,Premium,Fast,8,256,2.0,91.0,Fair,No,40500
+L02558,Nova,Nova S,Premium,Pro,8,128,1.9,,Fair,Yes,42200
+L02586,Apex,Apex One Max,Premium,Pro,8,128,3.7,82.0,Fair,Yes,45000
+L00604,Nova,Nova S,Premium,Pro,8,256,3.7,89.0,Fair,Yes,29900
+L02171,Apex,Apex One,Premium,Pro,12,256,1.6,98.0,Fair,No,75600
+L00831,Zenith,Zenith Plus,Mid-range,Basic,6,64,5.2,78.0,Like New,No,9600
+L01529,Orbit,Orbit Lite,Budget,Basic,3,64,3.4,82.0,Good,No,4200
+L00658,Pulse,Pulse X,Mid-range,Fast,4,256,0.5,93.0,Like New,Yes,28400
+L00568,Apex,Apex Go,Budget,Basic,4,64,1.5,85.0,Poor,No,14100
+L02142,Orbit,Orbit 7,Mid-range,Fast,6,128,3.3,87.0,Fair,Yes,9300
+L00323,Nova,Nova A,Budget,Basic,6,128,3.1,82.0,Good,Yes,6900
+L01971,Orbit,Orbit Lite,Budget,Basic,4,64,4.2,81.0,Fair,No,2700
+L02368,Zenith,Zenith Plus,Mid-range,Fast,8,128,5.3,75.0,FAIR,Yes,8400
+L01466,Apex,Apex Air,Mid-range,Fast,6,128,5.2,,Good,Yes,19400
+L00091,Nova,Nova Edge,Mid-range,Basic,8,128,3.8,83.0,Poor,No,8400
+L02205,Apex,Apex One Max,Premium,Fast,8,128,2.7,,Fair,No,54200
+L01534,Pulse,Pulse Max,Mid-range,Basic,8,64,1.3,96.0,Like New ,Yes,23300
+L01285,Vertex,Vertex Nano,Budget,Fast,6,128,1.6,86.0,Fair,Yes,4400
+L00293,Vertex,Vertex Go,Budget,Basic,4,64,5.4,70.0,Good,Yes,1600
+L01170,Apex,Apex Air,Mid-range,Pro,6,256,3.0,88.0,Fair,Yes,34900
+L01106,Zenith,Zenith Plus,Mid-range,Pro,4,128,3.6,87.0,Fair,Yes,14200
+L00491,Vertex,Vertex Pro,Mid-range,Basic,6,128,3.1,85.0,Good,Yes,11300
+L01528,Nova,Nova A,Budget,Basic,3,64,1.2,81.0,Good,No,9100
+L01837,Pulse,Pulse Neo,Budget,Basic,4,128,4.9,82.0,Fair,No,3000
+L01921,Pulse,Pulse Max,Mid-range,Fast,4,128,4.4,83.0,Fair,Yes,7800
+L01866,Nova,Nova S,Premium,Pro,8,512,1.2,100.0,Good,Yes,77400
+L01821,Vertex,Vertex Go,Budget,Basic,6,128,4.4,81.0,Poor,No,1600
+L02099,Orbit,Orbit 9,Mid-range,Fast,8,256,1.0,99.0,Poor,Yes,21500
+L00341,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.5,,Good,Yes,29800
+L01428,Orbit,Orbit Lite,Budget,Basic,6,64,0.5,93.0,Good,No,8200
+L01988,Apex,Apex Go,Budget,Basic,6,64,4.2,80.0,Poor,No,7000
+L00215,Apex,Apex Go,Budget,Basic,4,128,2.2,93.0,Fair,Yes,19200
+L00993,Pulse,Pulse Neo,Budget,Basic,4,64,1.1,96.0,Like New,Yes,9700
+L02365,Apex,Apex Go,Budget,Basic,6,64,3.3,85.0,Like New,No,15400
+L01105,Zenith,Zenith Flip,Premium,Pro,12,256,2.6,89.0,Fair,Yes,60200
+L00035,Zenith,Zenith Flip,Premium,Pro,8,256,0.6,95.0,Fair,No,97400
+L02469,Apex,Apex One,Premium,Pro,8,512,1.1,90.0,Like New,Yes,126700
+L00790,Nova,Nova S,Premium,Pro,8,128,4.3,82.0, Good,No,24600
+L01918,Apex,Apex One,Premium,Pro,8,256,0.8,100.0,Fair,Yes,97000
+L00200,Vertex,Vertex Pro,Mid-range,Fast,6,64,2.4,93.0,Good,No,13300
+L02286,Pulse,Pulse Neo,Budget,Basic,4,128,3.4,82.0,Fair,Yes,4100
+L01611,Zenith,Zenith Z,Premium,Pro,12,512,1.4,85.0,Like New,No,79900
+L00276,Orbit,Orbit 9,Mid-range,Fast,4,64,0.5,96.0,Fair,Yes,22700
+L01883,Vertex,Vertex Go,Budget,Fast,3,64,1.2,100.0,Like New,Yes,7700
+L00596,Nova,Nova A,Budget,Basic,6,64,4.8,81.0,Good,Yes,4500
+L00872,Pulse,Pulse Neo,Budget,Basic,3,64,1.9,100.0,Fair,Yes,6300
+L00711,Nova,Nova Edge,Mid-range,Pro,8,64,4.4,81.0, Good,Yes,13000
+L01944,Zenith,Zenith Z,Premium,Fast,6,128,2.7,89.0,Good,No,38100
+L00812,Pulse,Pulse X,Mid-range,Fast,8,128,1.5,97.0,Like New,Yes,22300
+L01271,Apex,Apex Air,Mid-range,Fast,8,64,2.7,86.0,Good,No,28700
+L00087,Pulse,Pulse Neo,Budget,Basic,4,128,2.4,,Good,Yes,5500
+L01722,Vertex,Vertex Nano,Budget,Fast,4,128,4.3,75.0,Good,No,2400
+L02536,Orbit,Orbit 7,Mid-range,Fast,8,128,2.8,75.0,Good ,Yes,11400
+L00465,Apex,Apex Go,Budget,Fast,4,128,2.7,85.0,Poor,Yes,14300
+L01610,Apex,Apex One Max,Premium,Pro,8,512,4.8,80.0,Good,No,49500
+L00554,Vertex,Vertex Go,Budget,Basic,3,128,5.2,83.0,Good,Yes,2300
+L00245,Orbit,Orbit Lite,Budget,Fast,4,64,3.1,87.0,Good ,Yes,5100
+L00675,Vertex,Vertex Pro,Mid-range,Pro,6,64,1.6,98.0,Fair,No,15300
+L00809,Zenith,Zenith Plus,Mid-range,Basic,8,64,5.1,77.0,Fair,Yes,8400
+L01406,Nova,Nova S,Premium,Pro,12,128,4.2,90.0,Fair,Yes,24600
+L01638,Orbit,Orbit 9,Mid-range,Fast,4,128,3.0,79.0,Like New,Yes,14400
+L00273,Pulse,Pulse X,Mid-range,Pro,8,64,3.9,83.0,Good,Yes,9900
+L00162,Pulse,Pulse Max,Mid-range,Pro,8,128,4.5,86.0,Fair,No,8700
+L00037,Pulse,Pulse X,Mid-range,Fast,6,64,3.8,81.0,Good,Yes,8600
+L00368,Apex,Apex One,Premium,Pro,12,128,2.9,89.0,Good,Yes,58000
+L00051,Zenith,Zenith Plus,Mid-range,Fast,6,64,4.4,73.0,Fair,No,8500
+L01818,Nova,Nova Edge,Mid-range,Fast,4,64,3.9,81.0, Like New,Yes,14600
+L01906,Orbit,Orbit 7,Mid-range,Fast,6,256,2.9,91.0,Fair,No,11400
+L01149,Pulse,Pulse X,Mid-range,Fast,8,256,3.1,90.0,Good,No,13000
+L00552,Apex,Apex Go,Budget,Basic,6,128,4.9,75.0,Fair,Yes,9200
+L01999,Pulse,Pulse Neo,Budget,Fast,3,64,3.0,83.0,Good,No,4500
+L02545,Apex,Apex Air,Mid-range,Fast,6,256,3.2,84.0,Good,Yes,35300
+L02342,Orbit,Orbit 9,Mid-range,Basic,6,256,5.2,75.0,Fair,Yes,8000
+L02467,Apex,Apex One Max,Premium,Pro,12,256,1.0,98.0,Like New,No,157700
+L00501,Nova,Nova Edge,Mid-range,Basic,6,128,1.7,87.0,Good,Yes,22600
+L01878,Pulse,Pulse Neo,Budget,Fast,6,64,1.5,90.0,Like New,No,8800
+L00638,Orbit,Orbit 7,Mid-range,Basic,6,64,2.4,90.0,Fair,No,10200
+L00625,Pulse,Pulse X,Mid-range,Basic,4,128,4.9,83.0,Good,Yes,5900
+L00619,Pulse,Pulse X,Mid-range,Basic,6,128,3.6,82.0,Poor,No,5900
+L01058,Pulse,Pulse X,Mid-range,Fast,4,128,1.9,94.0,Good,Yes,15500
+L02507,Apex,Apex One,Premium,Pro,6,128,1.1,93.0,Like New,No,88100
+L00891,Pulse,Pulse Neo,Budget,Basic,4,64,5.2,81.0,Fair,Yes,2500
+L00855,Nova,Nova A,Budget,Basic,4,128,1.6,99.0,Fair,No,9900
+L01788,Zenith,Zenith Plus,Mid-range,Fast,4,256,2.7,93.0,FAIR,Yes,18800
+L00710,Zenith,Zenith Plus,Mid-range,Fast,4,128,4.4,73.0,Good,Yes,11400
+L00001,Apex,Apex Air,Mid-range,Fast,4,128,0.5,95.0,Like New,Yes,73200
+L00426,Vertex,Vertex Nano,Budget,Basic,4,128,3.8,77.0,Poor,No,1500
+L00571,Nova,Nova A,Budget,Basic,4,64,4.3,,Fair,Yes,4400
+L02133,Orbit,Orbit 9,Mid-range,Fast,6,128,4.1,85.0,Fair,Yes,9600
+L01484,Apex,Apex Air,Mid-range,Pro,8,64,4.6,84.0,Good,Yes,21900
+L02560,Vertex,Vertex Pro,Mid-range,Fast,6,64,0.7,99.0,Fair,No,16500
+L01970,Zenith,Zenith Plus,Mid-range,Basic,6,256,5.4,77.0,Good,Yes,9800
+L02185,Apex,Apex One,Premium,Pro,8,256,3.6,86.0,Like New,Yes,59400
+L00903,Pulse,Pulse Neo,Budget,Basic,3,64,4.7,79.0,Good,Yes,3300
+L02131,Pulse,Pulse X,Mid-range,Fast,6,256,4.0,76.0,Poor,No,5700
+L00824,Pulse,Pulse X,Mid-range,Fast,8,128,2.3,86.0,Good,No,13200
+L00676,Nova,Nova S,Premium,Pro,12,512,1.3,91.0,Good,Yes,73000
+L01323,Apex,Apex One,Premium,Pro,6,512,2.3,83.0,Like New,Yes,85600
+L02060,Orbit,Orbit 7,Mid-range,Fast,6,64,4.8,79.0,Good,Yes,6100
+L00612,Nova,Nova A,Budget,Basic,6,64,2.1,83.0,Good,No,7900
+L00661,Apex,Apex Air,Mid-range,Basic,6,64,2.7,95.0,Good,Yes,31500
+L01699,Apex,Apex One,Premium,Fast,12,256,3.2,84.0,Good,Yes,55100
+L02169,Zenith,Zenith Plus,Mid-range,Fast,8,128,5.4,73.0,fair,No,7700
+L02319,Pulse,Pulse Neo,Budget,Fast,4,128,1.5,89.0,Fair,No,7000
+L00718,Nova,Nova Edge,Mid-range,Fast,8,64,2.3,81.0,Good,Yes,19500
+L00039,Vertex,Vertex Go,Budget,Basic,4,64,4.6,81.0,Good,Yes,2200
+L01576,Apex,Apex Air,Mid-range,Fast,6,128,2.1,88.0,Good,Yes,410000
+L01784,Pulse,Pulse Max,Mid-range,Pro,8,64,1.3,91.0,Good,No,21200
+L00242,Nova,Nova S,Premium,Fast,12,128,2.2,88.0,Good,Yes,42200
+L02313,Orbit,Orbit 7,Mid-range,Pro,6,256,5.4,84.0,Fair,Yes,6400
+L01923,Pulse,Pulse X,Mid-range,Fast,8,128,4.3,87.0,Poor,No,5000
+L02012,Apex,Apex Air,Mid-range,Fast,6,128,2.8,89.0,Good,Yes,33000
+L02154,Vertex,Vertex Go,Budget,Basic,3,64,2.3,91.0, Good,No,4100
+L02141,Pulse,Pulse X,Mid-range,Fast,8,128,3.1,90.0,Fair,Yes,10600
+L01898,Orbit,Orbit 7,Mid-range,Basic,6,128,2.1,99.0,Like New,Yes,16800
+L00827,Nova,Nova A,Budget,Basic,3,128,1.9,96.0,Fair,Yes,7700
+L02359,Orbit,Orbit 7,Mid-range,Fast,6,128,1.0,100.0,Fair,Yes,17000
+L02258,Orbit,Orbit 7,Mid-range,Pro,8,128,5.4,76.0,Fair,Yes,5800
+L00485,Nova,Nova A,Budget,Fast,3,128,5.1,77.0,Fair,Yes,3900
+L02442,Nova,Nova Edge,Mid-range,Fast,8,128,0.9,93.0,Good,No,36700
+L00729,Nova,Nova S,Premium,Pro,8,128,2.8,94.0,Like New,No,44500
+L02335,Nova,Nova S,Premium,Pro,8,512,2.9,85.0,Poor,No,27900
+L00220,Apex,Apex One,Premium,Pro,12,128,1.1,91.0,Good,Yes,97800
+L01847,Zenith,Zenith Flip,Premium,Fast,8,256,4.5,74.0,Like New,No,38700
+L00338,Vertex,Vertex Nano,Budget,Basic,6,128,3.0,81.0,Good,Yes,3100
+L00254,Zenith,Zenith Z,Premium,Pro,12,512,1.0,99.0,Good ,Yes,83100
+L01770,Apex,Apex One Max,Premium,Pro,12,512,4.1,82.0,Poor,Yes,39500
+L00482,Nova,Nova A,Budget,Basic,4,128,5.3,80.0,Good,Yes,4000
+L00311,Apex,Apex One,Premium,Pro,8,128,1.9,85.0,Fair,No,54300
+L01010,Nova,Nova Edge,Mid-range,Basic,4,128,5.0,71.0,GOOD,Yes,9400
+L00734,Vertex,Vertex Go,Budget,Basic,4,64,5.4,79.0,Poor,Yes,1300
+L01371,Nova,Nova A,Budget,Fast,6,64,4.9,75.0,Fair,No,3200
+L02069,Apex,Apex Air,Mid-range,Fast,4,64,1.0,93.0,Fair,No,42400
+L01315,Vertex,Vertex Nano,Budget,Basic,4,64,3.9,76.0,Fair,Yes,1800
+L01166,Apex,Apex One,Premium,Fast,8,128,2.4,87.0,Good,No,54600
+L01176,Vertex,Vertex Go,Budget,Basic,4,64,5.2,75.0,Fair,Yes,1600
+L00945,Pulse,Pulse Neo,Budget,Basic,6,128,0.5,98.0,Good,No,11300
+L01146,Zenith,Zenith Z,Premium,Pro,8,128,3.0,94.0,Fair,No,32000
+L00081,Nova,Nova Edge,Mid-range,Basic,8,256,2.5,94.0,Like New,Yes,26100
+L02376,Pulse,Pulse X,Mid-range,Basic,8,128,4.0,85.0,Fair,No,7300
+L00880,Apex,Apex One,Premium,Pro,8,512,2.6,83.0,Good,Yes,67600
+L02371,Nova,Nova Edge,Mid-range,Fast,8,256,5.3,77.0,Good,Yes,11500
+L02242,Nova,Nova Edge,Mid-range,Fast,6,256,3.7,85.0,Fair,Yes,15800
+L01712,Nova,Nova S,Premium,Pro,12,256,4.6,73.0,Good,Yes,26100
+L02323,Vertex,Vertex Pro,Mid-range,Fast,4,128,5.2,79.0,Good,Yes,6200
+L02260,Pulse,Pulse X,Mid-range,Pro,6,128,1.8,95.0,Good,No,16000
+L01209,Orbit,Orbit 7,Mid-range,Pro,8,128,1.3,88.0,Like New,No,20100
+L01365,Zenith,Zenith Z,Premium,Pro,12,256,4.7,71.0,Fair,Yes,22700
+L01683,Pulse,Pulse Neo,Budget,Basic,6,64,5.1,77.0,Good,No,2900
+L02597,Orbit,Orbit Lite,Budget,Fast,4,128,1.8,86.0,Fair,Yes,6500
+L02189,Orbit,Orbit Lite,Budget,Fast,3,64,4.6,74.0,Good,No,2700
+L00260,Pulse,Pulse X,Mid-range,Fast,6,128,1.4,96.0,Like New,Yes,20000
+L02122,Orbit,Orbit 9,Mid-range,Fast,4,64,4.4,76.0,Good,Yes,9400
+L01132,Pulse,Pulse X,Mid-range,Fast,6,128,4.8,88.0,Fair,Yes,6500
+L01502,Nova,Nova A,Budget,Basic,3,64,3.1,80.0,Good,Yes,6100
+L01546,Nova,Nova Edge,Mid-range,Basic,6,128,4.1,72.0,Good,Yes,11700
+L01953,Nova,Nova Edge,Mid-range,Fast,6,256,5.4,65.0,Good,No,10400
+L01384,Apex,Apex One Max,Premium,Pro,8,256,3.7,80.0,Good,Yes,61600
+L00063,Zenith,Zenith Plus,Mid-range,Pro,8,64,1.0,96.0,Like New,Yes,32700
+L01643,Apex,Apex Go,Budget,Basic,6,128,3.1,83.0,Like New,Yes,19600
+L00387,Nova,Nova A,Budget,Basic,6,64,4.9,77.0,Fair,Yes,3400
+L01092,Apex,Apex One,Premium,Fast,8,256,0.6,90.0,Good,No,96700
+L02283,Pulse,Pulse Neo,Budget,Fast,6,64,3.4,84.0,Fair,No,4500
+L00377,Apex,Apex Air,Mid-range,Fast,6,256,4.9,78.0,Good,Yes,19500
+L00053,Apex,Apex One Max,Premium,Pro,8,256,0.7,95.0,Good,No,116200
+L01373,Apex,Apex One,Premium,Pro,12,256,1.5,87.0,Like New,Yes,114600
+L01646,Apex,Apex Go,Budget,Basic,6,64,4.4,77.0,Good,Yes,12700
+L01608,Zenith,Zenith Flip,Premium,Fast,8,512,0.5,100.0,Good,No,111500
+L01974,Orbit,Orbit 9,Mid-range,Fast,8,256,2.7,,Poor,Yes,12600
+L02066,Nova,Nova Edge,Mid-range,Basic,4,64,2.7,84.0,Poor,No,10200
+L01380,Pulse,Pulse Max,Mid-range,Basic,8,64,0.9,100.0,Like New,No,23600
+L02448,Pulse,Pulse X,Mid-range,Fast,4,128,1.6,94.0,Good,Yes,17100
+L02452,Pulse,Pulse Max,Mid-range,Fast,8,256,3.3,81.0, Fair,No,11800
+L02158,Nova,Nova S,Premium,Pro,12,256,5.0,83.0,Fair,Yes,22500
+L01603,Pulse,Pulse Max,Mid-range,Fast,8,128,5.0,70.0,Fair,Yes,7100
+L01729,Pulse,Pulse X,Mid-range,Pro,6,256,2.1,92.0,Good,No,19000
+L01774,Zenith,Zenith Flip,Premium,Fast,8,128,2.0,93.0,Good,No,62000
+L01827,Orbit,Orbit Lite,Budget,Basic,6,64,2.9,81.0,Like New,Yes,5700
+L01737,Zenith,Zenith Flip,Premium,Pro,8,512,1.7,94.0,Good,Yes,79500
+L01614,Orbit,Orbit 9,Mid-range,Pro,8,128,1.0,95.0,Like New,No,37100
+L01085,Apex,Apex One,Premium,Pro,8,128,2.2,83.0,Fair,Yes,54600
+L02251,Vertex,Vertex Nano,Budget,Basic,3,64,2.2,98.0,Fair,Yes,3300
+L00682,Pulse,Pulse Neo,Budget,Basic,6,64,1.5,95.0,Like New,No,9100
+L00310,Apex,Apex Go,Budget,Fast,6,128,4.1,75.0,Good,Yes,14200
+L02056,Apex,Apex One Max,Premium,Pro,12,128,4.6,80.0,Fair,Yes,39300
+L01341,Nova,Nova Edge,Mid-range,Fast,8,128,1.5,95.0,Fair,No,25300
+L01108,Orbit,Orbit 7,Mid-range,Fast,6,256,3.1,92.0,Good,Yes,11900
+L00062,Vertex,Vertex Pro,Mid-range,Fast,6,64,4.2,86.0,Fair,No,6300
+L02136,Pulse,Pulse X,Mid-range,Fast,4,64,4.9,77.0,Good,Yes,6100
+L01025,Orbit,Orbit 7,Mid-range,Fast,6,128,1.6,95.0,Like New,Yes,19600
+L02067,Vertex,Vertex Pro,Mid-range,Fast,6,256,2.9,86.0,Good,No,12900
+L01494,Pulse,Pulse Neo,Budget,Basic,6,128,4.6,76.0,Fair,No,3100
+L01403,Nova,Nova A,Budget,Fast,6,128,1.9,93.0,Good,No,11500
+L01481,Pulse,Pulse Max,Mid-range,Basic,4,64,3.0,86.0,Fair,Yes,10000
+L00563,Vertex,Vertex Nano,Budget,Basic,6,128,1.6,,Like New,Yes,6100
+L00440,Nova,Nova Edge,Mid-range,Fast,6,128,4.0,81.0,Good,Yes,14000
+L00223,Apex,Apex Air,Mid-range,Fast,4,128,2.0,80.0,like new,No,41900
+L01067,Apex,Apex One,Premium,Pro,8,128,2.9,82.0,GOOD,Yes,53800
+L01277,Orbit,Orbit 7,Mid-range,Basic,6,256,3.2,85.0,Fair,Yes,9900
+L01636,Apex,Apex One Max,Premium,Fast,8,128,4.4,78.0,Fair,No,35000
+L01095,Nova,Nova S,Premium,Pro,8,256,2.3,81.0,good,No,43000
+L00847,Pulse,Pulse Neo,Budget,Fast,4,128,4.1,79.0,Good,No,4300
+L00941,Apex,Apex One,Premium,Fast,12,256,4.5,84.0,Fair,Yes,36900
+L02126,Pulse,Pulse X,Mid-range,Fast,6,256,1.5,94.0,Like New,Yes,21500
+L00137,Pulse,Pulse X,Mid-range,Fast,6,256,5.5,76.0,Good,Yes,5900
+L00291,Orbit,Orbit 7,Mid-range,Fast,4,128,2.0,95.0,Fair,No,12100
+L00309,Orbit,Orbit Lite,Budget,Basic,3,128,5.5,82.0,Fair,Yes,2300
+L02399,Zenith,Zenith Flip,Premium,Fast,6,512,1.7,95.0,Poor,Yes,46700
+L01006,Pulse,Pulse Max,Mid-range,Fast,8,128,1.4,95.0,Good,Yes,21700
+L01731,Pulse,Pulse Max,Mid-range,Fast,6,128,5.0,67.0,Fair,No,5500
+L01467,Orbit,Orbit Lite,Budget,Fast,3,64,4.4,86.0, Poor,Yes,2200
+L01222,Orbit,Orbit Lite,Budget,Basic,4,128,0.8,95.0,Like New,Yes,10800
+L00784,Orbit,Orbit 7,Mid-range,Fast,6,128,1.0,96.0,Good,Yes,22800
+L01020,Orbit,Orbit 7,Mid-range,Basic,8,128,1.9,87.0,Fair,Yes,12600
+L02092,Apex,Apex Air,Mid-range,Pro,6,128,5.1,84.0,Fair,Yes,18500
+L01450,Nova,Nova S,Premium,Fast,8,256,0.5,91.0,Good,No,70200
+L00486,Nova,Nova A,Budget,Basic,6,128,1.3,86.0,Good,No,11400
+L01004,Orbit,Orbit 7,Mid-range,Fast,6,64,3.4,81.0,Fair,Yes,8700
+L00395,Vertex,Vertex Go,Budget,Basic,6,64,4.3,81.0,Fair,Yes,2300
+L01137,Vertex,Vertex Pro,Mid-range,Basic,8,64,1.1,100.0,Good,No,17300
+L01234,Pulse,Pulse Neo,Budget,Basic,4,64,2.0,94.0,Fair,Yes,5700
+L00975,Apex,Apex One Max,Premium,Pro,12,256,2.6,86.0,Good,Yes,83100
+L00936,Orbit,Orbit 7,Mid-range,Basic,6,256,4.7,79.0,Good,No,7400
+L01016,Zenith,Zenith Flip,Premium,Pro,8,512,1.3,97.0,Fair,Yes,88900
+L00693,Nova,Nova Edge,Mid-range,Fast,4,128,1.6,91.0,Fair,No,22300
+L01273,Nova,Nova S,Premium,Pro,8,128,4.0,80.0,Poor,Yes,16600
+L02107,Nova,Nova Edge,Mid-range,Pro,8,64,1.0,100.0,Fair,Yes,31300
+L01187,Orbit,Orbit 7,Mid-range,Fast,8,128,3.6,77.0,Like New,No,9700
+L00199,Apex,Apex Air,Mid-range,Pro,6,128,2.4,89.0, Like New,No,46900
+L00627,Nova,Nova Edge,Mid-range,Fast,8,128,0.5,98.0,Fair,No,30800
+L00374,Orbit,Orbit 7,Mid-range,Pro,6,64,2.4,96.0,LIKE NEW,No,15600
+L00015,Apex,Apex Go,Budget,Basic,4,128,2.1,90.0,Good,Yes,21600
+L01061,Pulse,Pulse Neo,Budget,Basic,4,64,3.9,,Fair,Yes,3300
+L00022,Nova,Nova S,Premium,Pro,6,512,3.2,85.0,Good,Yes,40100
+L02570,Vertex,Vertex Go,Budget,Basic,3,128,0.9,94.0, Like New,No,8300
+L02464,Vertex,Vertex Pro,Mid-range,Fast,6,128,2.1,94.0,Good,No,15100
+L02418,Pulse,Pulse Max,Mid-range,Fast,4,256,4.5,76.0,Poor,No,6100
+L02441,Vertex,Vertex Pro,Mid-range,Fast,6,128,2.6,97.0,Good,No,14400
+L02003,Vertex,Vertex Nano,Budget,Basic,4,128,5.1,78.0,Good,No,1800
+L02090,Zenith,Zenith Z,Premium,Pro,8,128,1.8,96.0,good,Yes,54500
+L01624,Orbit,Orbit 7,Mid-range,Fast,4,256,0.5,93.0,Like New,No,24600
+L02585,Pulse,Pulse Max,Mid-range,Fast,4,256,3.2,82.0,Fair,Yes,11300
+L02436,Orbit,Orbit 9,Mid-range,Fast,4,128,4.4,76.0,Poor,No,6200
+L02556,Nova,Nova A,Budget,Basic,4,128,0.8,96.0,Like New,Yes,15400
+L02598,Nova,Nova Edge,Mid-range,Fast,8,256,4.3,75.0,Good,Yes,15000
+L00348,Apex,Apex Air,Mid-range,Basic,8,256,4.6,67.0,Fair,Yes,17900
+L02416,Orbit,Orbit 7,Mid-range,Pro,8,128,0.7,93.0,Fair,Yes,19900
+L02255,Apex,Apex One Max,Premium,Pro,12,128,2.3,94.0,Good,No,88300
+L02074,Apex,Apex Air,Mid-range,Fast,6,128,5.2,73.0,Fair,Yes,14600
+L01937,Pulse,Pulse Neo,Budget,Basic,3,64,2.3,86.0,Good,No,5300
+L00228,Nova,Nova Edge,Mid-range,Fast,4,256,3.9,86.0,Good,Yes,17800
+L00447,Vertex,Vertex Go,Budget,Basic,6,128,0.6,98.0,Good,Yes,8100
+L01694,Nova,Nova A,Budget,Basic,3,128,1.1,95.0,Like New,Yes,13000
+L00382,Nova,Nova Edge,Mid-range,Basic,4,128,2.7,89.0,Fair,Yes,15300
+L00180,Orbit,Orbit Lite,Budget,Fast,3,64,0.9,100.0,Good,Yes,9800
+L00444,Orbit,Orbit 7,Mid-range,Fast,4,128,4.5,84.0,Good,Yes,7900
+L00736,Orbit,Orbit 7,Mid-range,Fast,6,256,3.4,90.0,Fair,No,9600
+L01741,Pulse,Pulse Max,Mid-range,Fast,4,128,4.9,88.0,Good,Yes,9000
+L01849,Pulse,Pulse X,Mid-range,Basic,4,128,4.0,80.0,Fair,Yes,7200
+L01786,Orbit,Orbit Lite,Budget,Basic,4,64,0.7,99.0,Like New,No,9800
+L00888,Vertex,Vertex Go,Budget,Basic,4,64,5.0,77.0,Good,Yes,2100
+L00583,Orbit,Orbit 7,Mid-range,Fast,8,256,3.0,81.0,Good,Yes,12300
+L01539,Nova,Nova Edge,Mid-range,Fast,4,256,3.4,87.0,Fair,No,15100
+L01052,Nova,Nova S,Premium,Pro,12,256,3.7,86.0,Fair,Yes,27900
+L00253,Vertex,Vertex Go,Budget,Basic,4,64,4.7,75.0,Poor,Yes,1500
+L01941,Pulse,Pulse X,Mid-range,Fast,6,64,1.1,93.0,Like New,No,20300
+L02175,Vertex,Vertex Go,Budget,Basic,4,128,2.9,94.0,Good,Yes,4200
+L01491,Apex,Apex Go,Budget,Fast,4,64,3.2,76.0,Like New,Yes,16400
+L00603,Apex,Apex One Max,Premium,Fast,8,128,2.4,94.0,Like New,Yes,81300
+L02475,Nova,Nova A,Budget,Fast,4,64,4.0,,Fair,Yes,4400
+L02567,Pulse,Pulse X,Mid-range,Fast,8,256,3.4,84.0,Good,Yes,11800
+L00768,Pulse,Pulse Max,Mid-range,Basic,6,128,1.6,87.0,Like New,Yes,20900
+L00906,Nova,Nova Edge,Mid-range,Fast,8,128,2.9,87.0,Good,Yes,22400
+L00431,Orbit,Orbit Lite,Budget,Basic,3,128,3.3,75.0,Fair,Yes,3800
+L01932,Orbit,Orbit Lite,Budget,Basic,4,64,3.3,79.0,Fair,Yes,3300
+L00928,Orbit,Orbit 9,Mid-range,Fast,6,128,4.4,77.0,Poor,Yes,7200
+L02145,Apex,Apex Go,Budget,Basic,4,128,2.3,91.0,Fair,No,18300
+L02224,Orbit,Orbit 7,Mid-range,Fast,4,64,4.4,82.0,Fair,Yes,5900
+L01113,Nova,Nova S,Premium,Pro,6,128,2.1,97.0,Good,No,43900
+L00913,Nova,Nova A,Budget,Basic,4,128,2.4,85.0,Good,No,8200
+L01361,Zenith,Zenith Plus,Mid-range,Basic,6,128,3.1,85.0,Good,Yes,17200
+L01299,Vertex,Vertex Pro,Mid-range,Fast,6,128,4.3,78.0,Fair,No,6400
+L00953,Nova,Nova A,Budget,Basic,4,128,3.3,75.0,Good,No,5900
+L02033,Nova,Nova S,Premium,Pro,8,128,0.7,100.0,Good,Yes,72900
+L00901,Orbit,Orbit 7,Mid-range,Pro,6,256,1.1,93.0,Good,Yes,22100
+L01776,Nova,Nova A,Budget,Basic,4,64,5.5,74.0,Good,Yes,3300
+L02391,Pulse,Pulse X,Mid-range,Pro,6,128,4.4,78.0,Fair,Yes,7800
+L00750,Zenith,Zenith Z,Premium,Pro,12,128,2.4,89.0,Good,No,42800
+L01621,Pulse,Pulse X,Mid-range,Basic,6,128,2.4,89.0,Good,No,13800
+L00113,Apex,Apex One Max,Premium,Pro,8,128,4.3,77.0,Like New,Yes,50600
+L01378,Zenith,Zenith Z,Premium,Pro,6,128,1.3,91.0,like new,No,63000
+L01746,Nova,Nova Ultra,Premium,Pro,8,512,5.4,78.0,Good,Yes,33700
+L00747,Orbit,Orbit 7,Mid-range,Basic,6,64,5.3,77.0,FAIR,Yes,4500
+L00797,Apex,Apex One Max,Premium,Pro,8,256,1.2,92.0,Good,No,103900
+L01558,Apex,Apex Air,Mid-range,Fast,6,128,2.1,86.0,good,Yes,38100
+L00883,Vertex,Vertex Nano,Budget,Basic,4,128,2.2,93.0,Like New,Yes,4400
+L01747,Orbit,Orbit 9,Mid-range,Fast,8,128,2.3,90.0,Good,No,19100
+L01915,Pulse,Pulse X,Mid-range,Fast,8,64,3.4,88.0,Good,Yes,10000
+L01668,Zenith,Zenith Plus,Mid-range,Fast,8,256,2.2,99.0,Fair,No,21300
+L01650,Vertex,Vertex Go,Budget,Basic,3,64,2.6,95.0,Fair,Yes,3600
+L02252,Nova,Nova Edge,Mid-range,Pro,8,128,5.4,76.0,Fair,No,9700
+L01485,Nova,Nova S,Premium,Pro,12,256,1.0,90.0,Good,No,59200
+L01391,Nova,Nova Edge,Mid-range,Fast,8,256,1.4,87.0,Like New,Yes,34000
+L01793,Zenith,Zenith Flip,Premium,Fast,8,256,3.8,84.0,Poor,No,24900
+L01053,Nova,Nova Edge,Mid-range,Basic,6,128,2.5,92.0,Good,No,20300
+L02194,Nova,Nova A,Budget,Basic,3,64,3.4,89.0,Good,Yes,6400
+L01989,Orbit,Orbit 9,Mid-range,Fast,6,64,0.6,99.0,Fair,Yes,25000
+L02016,Nova,Nova A,Budget,Fast,4,64,1.5,94.0,Like New,Yes,12000
+L01014,Nova,Nova S,Premium,Pro,8,128,0.8,87.0,Like New,Yes,68700
+L00659,Apex,Apex Air,Mid-range,Fast,4,128,2.2,93.0,Good,No,38700
+L01207,Vertex,Vertex Nano,Budget,Fast,6,64,0.8,97.0,Like New,Yes,6600
+L00089,Apex,Apex One Max,Premium,Pro,12,256,1.3,95.0,Good,No,129100
+L01544,Orbit,Orbit Lite,Budget,Basic,3,64,3.1,80.0, Fair,No,3800
+L01134,Zenith,Zenith Plus,Mid-range,Fast,6,128,1.4,87.0,Poor,No,16500
+L01381,Pulse,Pulse Neo,Budget,Basic,3,128,5.5,74.0,Fair,No,2500
+L01288,Zenith,Zenith Plus,Mid-range,Pro,8,256,3.3,86.0,Good,Yes,23000
+L01313,Pulse,Pulse Max,Mid-range,Fast,6,256,5.2,80.0,Poor,Yes,5500
+L00910,Pulse,Pulse Neo,Budget,Basic,3,64,2.2,90.0,Fair,Yes,4900
+L01459,Vertex,Vertex Go,Budget,Fast,3,128,2.2,94.0,Fair,Yes,4600
+L02584,Nova,Nova A,Budget,Basic,4,128,1.3,94.0,Good,Yes,12100
+L01111,Pulse,Pulse Neo,Budget,Basic,4,64,4.0,78.0,Good,No,4000
+L00288,Apex,Apex Air,Mid-range,Fast,8,128,3.9,81.0,Good,Yes,26800
+L00481,Nova,Nova Ultra,Premium,Pro,8,128,3.9,83.0,Fair,Yes,35000
+L00869,Pulse,Pulse X,Mid-range,Fast,6,256,4.2,93.0,Fair,Yes,8100
+L00971,Pulse,Pulse X,Mid-range,Fast,6,64,3.2,86.0,Like New,Yes,10900
+L00154,Nova,Nova Edge,Mid-range,Pro,8,128,1.1,100.0,Like New,Yes,44000
+L01290,Zenith,Zenith Z,Premium,Pro,6,128,5.0,70.0,Poor,No,11500
+L00185,Vertex,Vertex Pro,Mid-range,Fast,4,128,4.8,79.0,Fair,Yes,5700
+L02247,Orbit,Orbit Lite,Budget,Basic,4,128,0.8,95.0,Good,No,9500
+L01887,Apex,Apex Air,Mid-range,Fast,6,128,1.7,94.0,Good,Yes,458000
+L01280,Orbit,Orbit 7,Mid-range,Basic,6,64,3.5,85.0,Like New,Yes,9000
+L02253,Orbit,Orbit Lite,Budget,Fast,4,64,3.8,85.0,Good,Yes,4300
+L02521,Nova,Nova A,Budget,Fast,3,128,4.5,85.0,Good,Yes,5100
+L02276,Nova,Nova Edge,Mid-range,Fast,6,64,2.9,86.0,Fair,Yes,16700
+L00077,Orbit,Orbit 9,Mid-range,Fast,4,128,2.1,96.0,Like New,Yes,22200
+L00829,Apex,Apex Air,Mid-range,Fast,8,64,2.5,81.0,Like New,No,33500
+L01159,Vertex,Vertex Nano,Budget,Basic,4,128,3.1,87.0,Fair,No,2600
+L00522,Vertex,Vertex Nano,Budget,Fast,4,128,2.2,91.0,Poor,No,2600
+L00647,Vertex,Vertex Pro,Mid-range,Fast,6,128,4.4,86.0,Fair,Yes,7500
+L01236,Vertex,Vertex Go,Budget,Basic,4,64,4.8,83.0,Good,Yes,2000
+L00192,Apex,Apex One Max,Premium,Pro,12,128,1.8,89.0,Like New,Yes,95100
+L01329,Nova,Nova Ultra,Premium,Pro,8,512,5.4,70.0,Good,No,34500
+L01199,Apex,Apex Air,Mid-range,Fast,6,128,5.4,73.0,Good,Yes,17400
+L02001,Nova,Nova A,Budget,Basic,4,64,1.4,100.0,Good,No,11100
+L00978,Orbit,Orbit 9,Mid-range,Fast,4,128,0.9,100.0,Like New,Yes,29700
+L01344,Pulse,Pulse X,Mid-range,Fast,4,256,1.3,100.0,Good,Yes,18600
+L00386,Nova,Nova Edge,Mid-range,Basic,8,256,2.5,86.0,Good,No,21200
+L02017,Nova,Nova Edge,Mid-range,Fast,4,256,1.4,94.0,Fair,No,27000
+L01267,Nova,Nova Edge,Mid-range,Basic,6,256,5.1,71.0,Good,Yes,10900
+L02477,Pulse,Pulse Max,Mid-range,Fast,6,128,1.5,95.0,Like New,Yes,23900
+L02423,Apex,Apex One,Premium,Pro,8,128,4.8,85.0,Good,No,32000
+L00214,Vertex,Vertex Pro,Mid-range,Fast,4,128,4.4,75.0,Good,No,7700
+L00093,Pulse,Pulse Neo,Budget,Basic,6,64,0.9,96.0,Like New,Yes,10300
+L01497,Pulse,Pulse X,Mid-range,Fast,6,256,0.7,100.0,like new,No,25500
+L01711,Pulse,Pulse Neo,Budget,Basic,4,64,5.1,71.0,Fair,Yes,2400
+L00477,Zenith,Zenith Z,Premium,Pro,12,128,4.4,77.0,Good,Yes,23700
+L01851,Nova,Nova A,Budget,Basic,4,64,4.1,81.0, Good,Yes,4800
+L01783,Orbit,Orbit 9,Mid-range,Fast,8,64,5.1,74.0,Good,No,7700
+L00641,Apex,Apex Air,Mid-range,Fast,6,128,5.2,85.0,Poor,Yes,12700
+L02318,Orbit,Orbit 9,Mid-range,Fast,8,64,4.0,83.0,Good,Yes,11400
+L01968,Nova,Nova A,Budget,Basic,4,128,0.7,93.0,like new,No,14200
+L00754,Apex,Apex One Max,Premium,Fast,8,512,1.6,93.0,Good,No,111700
+L01630,Nova,Nova A,Budget,Basic,6,64,1.0,93.0,Good,Yes,12200
+L01492,Zenith,Zenith Plus,Mid-range,Fast,6,128,0.6,97.0,Like New,Yes,36600
+L00422,Orbit,Orbit Lite,Budget,Basic,6,64,3.2,80.0,Fair,Yes,3800
+L02387,Vertex,Vertex Go,Budget,Basic,6,64,4.4,72.0,Fair,No,2100
+L02390,Pulse,Pulse Max,Mid-range,Fast,8,128,5.1,79.0,Poor,Yes,5100
+L00728,Pulse,Pulse Neo,Budget,Basic,6,128,2.3,90.0,good,Yes,7200
+L01259,Apex,Apex One,Premium,Pro,8,256,0.9,100.0,Fair,Yes,99400
+L01037,Nova,Nova Edge,Mid-range,Fast,4,64,1.1,91.0,Good,Yes,31700
+L00019,Pulse,Pulse Max,Mid-range,Fast,8,128,4.6,77.0,Like New,No,9500
+L00493,Pulse,Pulse Neo,Budget,Fast,4,128,5.3,73.0,Good,Yes,3200
+L01074,Apex,Apex Go,Budget,Fast,3,128,4.3,81.0,Good,Yes,14700
+L00230,Vertex,Vertex Pro,Mid-range,Fast,4,64,2.6,96.0,Fair,No,10200
+L02494,Vertex,Vertex Go,Budget,Fast,4,64,4.9,75.0,Good,Yes,2000
+L02514,Nova,Nova Edge,Mid-range,Fast,6,256,2.1,85.0,Like New,Yes,30400
+L01109,Vertex,Vertex Go,Budget,Basic,3,128,2.5,87.0,Like New,Yes,4600
+L02193,Nova,Nova Edge,Mid-range,Fast,6,256,1.0,99.0,Like New,Yes,44200
+L00346,Pulse,Pulse Max,Mid-range,Fast,6,128,0.8,90.0,Like New,Yes,28300
+L00963,Orbit,Orbit 7,Mid-range,Fast,8,128,4.0,72.0,Good,Yes,7800
+L02070,Pulse,Pulse X,Mid-range,Fast,8,128,4.7,75.0,Good,No,6800
+L00893,Nova,Nova Edge,Mid-range,Fast,8,256,1.7,92.0,Fair,No,24500
+L01833,Pulse,Pulse Max,Mid-range,Fast,6,64,3.4,82.0,Poor,Yes,7000
+L01550,Nova,Nova A,Budget,Basic,4,128,3.6,86.0,Poor,Yes,4600
+L00983,Vertex,Vertex Pro,Mid-range,Fast,8,256,0.5,99.0,Like New,Yes,29100
+L00046,Pulse,Pulse X,Mid-range,Basic,8,64,0.9,100.0,Poor,No,12900
+L02540,Vertex,Vertex Pro,Mid-range,Fast,8,256,1.5,97.0,Poor,Yes,12300
+L01118,Orbit,Orbit Lite,Budget,Fast,6,128,4.5,74.0,Fair,Yes,3100
+L01333,Vertex,Vertex Go,Budget,Fast,4,64,5.1,69.0,Fair,Yes,1600
+L00241,Apex,Apex One Max,Premium,Fast,8,512,3.3,,Good,No,70600
+L00414,Pulse,Pulse Max,Mid-range,Fast,6,64,0.6,93.0,Like New,No,25800
+L01579,Nova,Nova Ultra,Premium,Pro,6,256,2.0,91.0,Good,No,76200
+L01782,Zenith,Zenith Plus,Mid-range,Fast,6,256,2.7,90.0,Like New,No,24900
+L00355,Pulse,Pulse Neo,Budget,Fast,3,64,5.3,69.0,Fair,Yes,2400
+L02496,Zenith,Zenith Plus,Mid-range,Basic,4,128,4.9,75.0,Poor ,Yes,6100
+L01211,Apex,Apex One Max,Premium,Pro,12,512,0.9,98.0,Like New,Yes,176600
+L00055,Vertex,Vertex Pro,Mid-range,Fast,4,64,4.5,76.0,Fair,Yes,5600
+L01814,Orbit,Orbit Lite,Budget,Basic,4,64,3.1,86.0,Fair,Yes,3900
+L00462,Vertex,Vertex Go,Budget,Basic,3,128,5.2,75.0,GOOD,No,2000
+L01057,Nova,Nova A,Budget,Basic,3,64,5.4,85.0,Good,Yes,3800
+L00905,Nova,Nova S,Premium,Pro,8,256,0.7,99.0,Like New,Yes,78500
+L02234,Apex,Apex Air,Mid-range,Fast,8,256,4.0,92.0,Fair,Yes,28400
+L00988,Orbit,Orbit Lite,Budget,Fast,4,64,5.1,73.0,Fair,No,2100
+L02523,Pulse,Pulse Neo,Budget,Basic,6,128,2.1,95.0,Good,No,7200
+L02019,Pulse,Pulse X,Mid-range,Pro,4,256,1.0,98.0,Fair,No,19900
+L00049,Apex,Apex Go,Budget,Basic,3,128,2.3,97.0,Poor,Yes,13300
+L01768,Orbit,Orbit 7,Mid-range,Fast,8,128,3.1,90.0,Poor,No,6600
+L01734,Orbit,Orbit Lite,Budget,Basic,4,64,3.7,,Fair,No,3300
+L01055,Pulse,Pulse Max,Mid-range,Fast,6,128,2.6,88.0,Fair,No,13200
+L02244,Pulse,Pulse X,Mid-range,Fast,8,256,3.5,80.0,Good,Yes,11600
+L02361,Vertex,Vertex Nano,Budget,Basic,6,128,3.5,87.0,Like New,Yes,3600
+L02240,Nova,Nova A,Budget,Fast,4,128,2.2,86.0,Like New,Yes,11900
+L02450,Zenith,Zenith Plus,Mid-range,Fast,8,128,3.5,86.0,Good,Yes,17200
+L02324,Orbit,Orbit 7,Mid-range,Basic,8,64,2.7,88.0,Like New,Yes,11400
+L01474,Vertex,Vertex Pro,Mid-range,Fast,6,64,0.7,99.0,Good,No,21800
+L00182,Pulse,Pulse Neo,Budget,Basic,3,128,5.5,81.0,Fair,No,2400
+L02146,Nova,Nova A,Budget,Basic,4,64,2.0,88.0,Good,No,8300
+L00838,Pulse,Pulse Max,Mid-range,Fast,6,256,2.2,88.0,Good,Yes,17600
+L02373,Orbit,Orbit 7,Mid-range,Fast,4,256,5.1,80.0,Good,No,6600
+L00792,Pulse,Pulse X,Mid-range,Fast,8,64,3.6,86.0,Fair,No,8500
+L00171,Orbit,Orbit 7,Mid-range,Fast,8,64,5.2,75.0,Good,Yes,6100
+L00128,Apex,Apex Air,Mid-range,Fast,4,256,5.0,74.0,Poor,Yes,12800
+L00271,Nova,Nova S,Premium,Pro,12,256,3.9,87.0,Fair,Yes,27900
+L00778,Vertex,Vertex Nano,Budget,Basic,6,128,3.5,77.0,Fair,Yes,2300
+L00857,Orbit,Orbit 9,Mid-range,Fast,6,128,1.0,97.0,Good,Yes,27500
+L02110,Vertex,Vertex Go,Budget,Basic,6,64,3.7,86.0,Good,Yes,3100
+L01031,Nova,Nova Edge,Mid-range,Basic,6,64,3.0,82.0,Poor,Yes,11500
+L02495,Orbit,Orbit 9,Mid-range,Fast,4,128,5.4,74.0,Good,No,8700
+L00488,Apex,Apex One,Premium,Pro,6,256,0.8,100.0,Like New,Yes,128700
+L00339,Nova,Nova A,Budget,Fast,4,128,2.9,83.0,Like New,Yes,8400
+L01757,Apex,Apex Air,Mid-range,Fast,4,256,4.3,70.0,Good,Yes,21400
+L00795,Apex,Apex One Max,Premium,Pro,6,512,4.0,78.0,Good,Yes,54900
+L00146,Pulse,Pulse Max,Mid-range,Fast,8,64,4.9,75.0,Good,Yes,7800
+L01858,Vertex,Vertex Nano,Budget,Basic,4,64,2.3,,Good,No,3200
+L02287,Apex,Apex One Max,Premium,Pro,8,512,5.2,65.0,Poor,Yes,23600
+L00006,Vertex,Vertex Go,Budget,Fast,3,64,1.9,97.0,Fair,Yes,4400
+L01679,Apex,Apex Air,Mid-range,Fast,6,128,2.5,84.0,Poor,Yes,22800
+L01247,Nova,Nova Edge,Mid-range,Fast,6,64,1.3,98.0,Good,No,26900
+L00312,Orbit,Orbit 7,Mid-range,Fast,8,128,5.4,72.0,Like New,No,6500
+L01154,Vertex,Vertex Pro,Mid-range,Basic,8,64,1.4,98.0,Good,Yes,16600
+L02085,Apex,Apex Air,Mid-range,Fast,8,256,1.8,86.0,Like New,Yes,52500
+L02153,Vertex,Vertex Nano,Budget,Basic,6,128,4.2,82.0,Good,Yes,2500
+L02093,Orbit,Orbit Lite,Budget,Fast,4,128,3.6,74.0,Fair,No,3700
+L02343,Nova,Nova A,Budget,Fast,4,128,4.5,77.0,Good,No,4700
+L02148,Vertex,Vertex Nano,Budget,Basic,4,128,0.8,88.0,Good,No,5700
+L01832,Nova,Nova A,Budget,Basic,3,64,1.5,99.0,Good,Yes,9500
+L02595,Vertex,Vertex Go,Budget,Basic,4,64,5.3,72.0,Poor,No,1100
+L01265,Zenith,Zenith Plus,Mid-range,Fast,8,128,1.9,,fair,Yes,22800
+L01686,Nova,Nova A,Budget,Basic,6,128,4.3,83.0,Good,Yes,5500
+L02077,Vertex,Vertex Nano,Budget,Basic,3,64,2.6,90.0,Like New,No,3500
+L00326,Vertex,Vertex Go,Budget,Basic,3,128,5.0,74.0,Good,Yes,2300
+L00614,Apex,Apex Air,Mid-range,Fast,6,128,2.8,88.0,Like New,No,38700
+L01816,Zenith,Zenith Plus,Mid-range,Basic,4,128,3.8,76.0,Good,No,13100
+L01913,Nova,Nova S,Premium,Fast,8,128,3.2,85.0,Good,Yes,34200
+L00766,Pulse,Pulse Max,Mid-range,Fast,8,128,3.1,89.0,Fair,Yes,12800
+L01039,Nova,Nova S,Premium,Pro,12,512,1.2,98.0,Good,Yes,79200
+L02310,Apex,Apex Air,Mid-range,Fast,4,256,2.1,94.0,Good,No,38400
+L01098,Vertex,Vertex Pro,Mid-range,Fast,8,128,4.8,83.0,Poor,No,4900
+L01357,Apex,Apex One Max,Premium,Pro,8,512,5.4,73.0,Fair,Yes,34700
+L00385,Vertex,Vertex Pro,Mid-range,Fast,4,256,4.6,75.0,Like New,No,8700
+L00132,Apex,Apex Air,Mid-range,Fast,6,128,4.1,79.0, Good,Yes,22000
+L00092,Vertex,Vertex Pro,Mid-range,Fast,8,128,1.6,92.0,Good,Yes,15200
+L02229,Vertex,Vertex Nano,Budget,Fast,3,64,1.7,95.0,Like New,Yes,5000
+L01038,Apex,Apex Air,Mid-range,Pro,6,64,1.8,97.0,Good,Yes,44500
+L01948,Pulse,Pulse Neo,Budget,Basic,6,64,2.9,83.0,Good,No,4900
+L01580,Nova,Nova Edge,Mid-range,Basic,8,64,2.0,97.0,Like New,Yes,27500
+L01498,Vertex,Vertex Go,Budget,Basic,3,128,1.6,99.0,Good,No,5800
+L01396,Zenith,Zenith Plus,Mid-range,Fast,8,128,0.7,100.0,Good,No,32900
+L00981,Pulse,Pulse Neo,Budget,Basic,3,64,1.4,93.0,LIKE NEW,No,7600
+L01675,Pulse,Pulse Max,Mid-range,Fast,6,256,3.3,90.0,Good,Yes,14000
+L02437,Pulse,Pulse Max,Mid-range,Fast,8,64,3.5,81.0,Like New,Yes,11600
+L00266,Vertex,Vertex Pro,Mid-range,Basic,6,128,3.7,80.0,Fair,Yes,7700
+L00460,Pulse,Pulse Max,Mid-range,Pro,8,128,0.8,100.0,Good,Yes,28600
+L01257,Orbit,Orbit 7,Mid-range,Fast,4,64,5.5,78.0,Good,Yes,5500
+L02596,Vertex,Vertex Go,Budget,Basic,4,128,2.7,82.0,Like New,Yes,4300
+L01661,Apex,Apex Go,Budget,Basic,3,64,3.6,84.0,Good,Yes,13700
+L01591,Apex,Apex One,Premium,Pro,12,128,4.0,82.0,Fair,No,39600
+L00633,Nova,Nova S,Premium,Pro,8,512,1.8,94.0,Like New,Yes,69500
+L01275,Nova,Nova S,Premium,Fast,12,512,5.3,71.0,Good,No,22200
+L00125,Nova,Nova A,Budget,Basic,4,128,2.3,90.0,Fair,No,8100
+L02061,Nova,Nova Edge,Mid-range,Basic,8,128,4.9,76.0,Good,Yes,10900
+L01531,Vertex,Vertex Pro,Mid-range,Basic,6,256,1.9,85.0,Good,No,16900
+L00294,Vertex,Vertex Go,Budget,Basic,4,128,1.2,94.0,Fair,Yes,5600
+L00168,Vertex,Vertex Nano,Budget,Basic,4,128,5.1,80.0,Good,Yes,2100
+L00962,Orbit,Orbit 7,Mid-range,Basic,8,128,1.1,93.0,like new,Yes,20400
+L00090,Zenith,Zenith Z,Premium,Fast,6,256,5.1,76.0,Fair,No,16900
+L02439,Nova,Nova Edge,Mid-range,Fast,6,128,4.2,82.0,Good,No,15200
+L01587,Vertex,Vertex Go,Budget,Fast,4,128,1.9,94.0,Poor,No,3600
+L00507,Orbit,Orbit 7,Mid-range,Fast,8,128,0.5,100.0,Good,No,23600
+L00160,Pulse,Pulse Neo,Budget,Basic,4,64,1.7,95.0,Like New,Yes,7800
+L01346,Pulse,Pulse Neo,Budget,Basic,4,64,4.4,74.0,Fair,Yes,2800
+L00298,Orbit,Orbit 9,Mid-range,Fast,8,128,2.3,90.0,Good ,No,19000
+L00771,Apex,Apex One,Premium,Pro,12,128,4.7,86.0,Good,No,38300
+L00259,Apex,Apex Air,Mid-range,Fast,8,256,3.6,88.0,Fair,No,26300
+L02449,Vertex,Vertex Pro,Mid-range,Fast,4,128,4.6,78.0,Fair,No,6100
+L00862,Nova,Nova Edge,Mid-range,Fast,4,64,2.2,97.0,Fair,No,19800
+L02059,Pulse,Pulse X,Mid-range,Basic,8,256,0.7,98.0,Fair,No,18000
+L00141,Apex,Apex Go,Budget,Fast,4,128,2.5,91.0,Good,Yes,22200
+L01070,Apex,Apex One,Premium,Pro,8,128,3.1,91.0,Good,Yes,56900
+L00353,Zenith,Zenith Plus,Mid-range,Fast,4,256,0.7,100.0,Good,No,37700
+L00541,Apex,Apex Air,Mid-range,Fast,8,256,2.4,90.0,Poor,No,27700
+L01237,Zenith,Zenith Z,Premium,Pro,6,512,2.9,95.0,Poor,Yes,28300
+L02094,Pulse,Pulse Max,Mid-range,Basic,8,64,2.3,90.0,Fair,Yes,13200
+L00668,Zenith,Zenith Z,Premium,Pro,12,128,4.0,75.0,Fair,Yes,25400
+L00567,Orbit,Orbit 7,Mid-range,Fast,4,256,1.1,87.0,Good,No,16200
+L01507,Apex,Apex Air,Mid-range,Fast,6,64,5.3,,Fair,No,13100
+L00504,Nova,Nova Edge,Mid-range,Fast,8,64,2.3,93.0,Fair,Yes,20500
+L02428,Nova,Nova S,Premium,Pro,8,512,1.9,96.0,Like New,Yes,75700
+L02202,Zenith,Zenith Plus,Mid-range,Fast,8,128,2.9,93.0,Fair,Yes,18200
+L00586,Pulse,Pulse Neo,Budget,Basic,3,64,5.0,82.0,Poor,No,1700
+L02079,Orbit,Orbit 7,Mid-range,Basic,6,128,4.5,78.0,Good,Yes,6600
+L00356,Apex,Apex One Max,Premium,Fast,12,256,1.6,91.0,Like New,No,108400
+L00282,Vertex,Vertex Go,Budget,Basic,6,64,1.1,92.0,Like New,No,6200
+L01796,Nova,Nova Edge,Mid-range,Fast,4,256,2.8,91.0,Poor,Yes,14700
+L01001,Vertex,Vertex Pro,Mid-range,Fast,8,128,4.6,86.0,Fair,No,6900
+L00250,Vertex,Vertex Go,Budget,Basic,3,64,1.6,86.0,Like New,No,4900
+L00521,Pulse,Pulse X,Mid-range,Fast,8,64,4.6,81.0,Fair,No,6000
+L01924,Nova,Nova Edge,Mid-range,Fast,8,128,2.6,89.0,Fair,Yes,19600
+L02383,Nova,Nova Ultra,Premium,Pro,6,256,1.8,90.0,Like New,Yes,85000
+L02517,Apex,Apex One,Premium,Pro,6,256,0.7,92.0,Like New,Yes,121900
+L01994,Nova,Nova A,Budget,Basic,4,128,0.7,100.0,Good,No,13600
+L02524,Pulse,Pulse X,Mid-range,Basic,6,128,3.4,74.0,Good,No,8900
+L01554,Vertex,Vertex Go,Budget,Basic,3,128,0.8,97.0,Good,No,6200
+L00378,Zenith,Zenith Z,Premium,Pro,12,256,4.5,79.0,Good,Yes,29000
+L00890,Zenith,Zenith Flip,Premium,Pro,8,256,3.9,,Poor,No,26100
+L02254,Pulse,Pulse Neo,Budget,Basic,3,64,1.8,93.0,Good,Yes,6300
+L01772,Orbit,Orbit 9,Mid-range,Fast,6,128,1.9,97.0,Good,No,21700
+L02508,Orbit,Orbit Lite,Budget,Fast,4,64,5.1,78.0,Fair,No,2500
+L02370,Zenith,Zenith Plus,Mid-range,Basic,4,128,3.6,85.0,Good,Yes,15800
+L00535,Apex,Apex Air,Mid-range,Fast,4,256,5.2,89.0,Good,Yes,23300
+L02225,Orbit,Orbit Lite,Budget,Fast,6,128,3.0,81.0,Good,No,5300
+L00856,Nova,Nova Edge,Mid-range,Fast,4,64,1.2,88.0,Good,No,27500
+L01619,Nova,Nova A,Budget,Basic,3,64,2.9,92.0,Good,Yes,7300
+L00876,Vertex,Vertex Pro,Mid-range,Fast,6,64,4.8,82.0,Poor,No,3900
+L00683,Pulse,Pulse X,Mid-range,Pro,6,256,2.5,89.0,Good,Yes,15800
+L01056,Apex,Apex Air,Mid-range,Fast,8,256,3.3,88.0,Good,Yes,36700
+L00153,Orbit,Orbit 9,Mid-range,Fast,6,256,3.9,,Poor,No,7800
+L00703,Orbit,Orbit Lite,Budget,Basic,3,128,3.7,83.0,Good,No,4000
+L02216,Nova,Nova A,Budget,Basic,6,128,3.4,89.0,Fair,No,5500
+L00246,Apex,Apex One,Premium,Fast,6,512,4.0,82.0,Good,Yes,45600
+L02356,Apex,Apex One Max,Premium,Pro,8,128,0.6,96.0,Good,Yes,131700
+L01500,Apex,Apex One,Premium,Pro,8,512,5.2,78.0,Poor,Yes,25100
+L01859,Zenith,Zenith Plus,Mid-range,Fast,6,256,4.8,79.0,Fair,No,11400
+L01177,Pulse,Pulse X,Mid-range,Basic,6,64,4.9,69.0,Good,Yes,5100
+L01764,Zenith,Zenith Flip,Premium,Pro,8,256,1.1,99.0,Good,Yes,91800
+L00745,Orbit,Orbit Lite,Budget,Fast,4,64,4.7,72.0,Poor,No,1900
+L01960,Apex,Apex Go,Budget,Fast,3,128,2.0,88.0,Good,Yes,25300
+L02259,Vertex,Vertex Go,Budget,Fast,3,128,4.7,71.0,Good,Yes,2300
+L00979,Nova,Nova A,Budget,Basic,6,64,5.4,77.0,Fair,Yes,3100
+L01153,Zenith,Zenith Z,Premium,Pro,12,128,2.1,82.0,Good,No,44800
+L01597,Apex,Apex Air,Mid-range,Fast,6,64,5.0,78.0,Good,Yes,19300
+L01522,Pulse,Pulse Max,Mid-range,Fast,6,128,5.4,84.0,Poor,Yes,5100
+L00946,Nova,Nova S,Premium,Fast,6,512,0.5,93.0,like new,No,76300
+L01598,Vertex,Vertex Nano,Budget,Basic,3,64,5.2,76.0,Fair,Yes,1500
+L01432,Orbit,Orbit 7,Mid-range,Fast,6,128,5.1,82.0,Poor,No,3900
+L00956,Nova,Nova S,Premium,Pro,8,128,4.3,86.0,Good,Yes,27900
+L00691,Nova,Nova Edge,Mid-range,Fast,6,64,3.9,78.0,Good,Yes,12700
+L00383,Nova,Nova Edge,Mid-range,Fast,8,64,4.2,77.0,Good,No,13300
+L01877,Orbit,Orbit 7,Mid-range,Fast,4,64,3.2,87.0,Good,No,9700
+L02048,Pulse,Pulse Neo,Budget,Fast,4,128,3.2,79.0,Good,Yes,5800
+L01745,Pulse,Pulse X,Mid-range,Fast,8,128,2.2,91.0,Good,Yes,15200
+L00519,Orbit,Orbit Lite,Budget,Basic,3,128,1.0,89.0,Like New,Yes,10000
+L00725,Pulse,Pulse Neo,Budget,Fast,3,64,3.0,88.0,Fair,Yes,4700
+L01828,Zenith,Zenith Plus,Mid-range,Fast,6,64,1.4,84.0,Good,Yes,23700
+L01005,Orbit,Orbit 9,Mid-range,Fast,8,256,2.5,83.0,Good,No,18100
+L00758,Nova,Nova Edge,Mid-range,Fast,8,256,2.5,99.0,Good,No,28700
+L02009,Nova,Nova Edge,Mid-range,Basic,6,128,1.3,90.0,Fair,No,23600
+L00580,Vertex,Vertex Go,Budget,Basic,4,128,2.6,88.0,Good,No,4500
+L01519,Zenith,Zenith Z,Premium,Pro,8,256,2.4,85.0,Good,Yes,44800
+L01254,Vertex,Vertex Pro,Mid-range,Fast,8,64,2.0,86.0,Good,No,14200
+L00776,Vertex,Vertex Go,Budget,Basic,6,64,5.4,68.0,Fair,Yes,1500
+L02444,Orbit,Orbit 7,Mid-range,Fast,4,128,1.3,98.0,Like New,Yes,20700
+L01311,Pulse,Pulse X,Mid-range,Fast,6,256,5.3,72.0,Fair,Yes,5800
+L01175,Pulse,Pulse Neo,Budget,Basic,3,128,1.0,96.0,Like New,Yes,10500
+L00277,Zenith,Zenith Plus,Mid-range,Pro,6,128,1.2,92.0,Poor,Yes,20800
